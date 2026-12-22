@@ -1,0 +1,37 @@
+﻿process_code,process_name,process_group,active_mapping_records,unique_subcategories,total_control_references,crosswalk_found,valid_not_in_crosswalk,not_in_inventory,crosswalk_match_rate,inventory_validity_rate
+SP.1,Executive Governance,Strategic,7,7,52,52,0,0,100.0,100.0
+SP.2,Cybersecurity Planning,Strategic,0,0,0,0,0,0,0,0
+SP.3,Cybersecurity Management System (CSMS) Review,Strategic,0,0,0,0,0,0,0,0
+SP.4,Enterprise Security Architecture (ESA) Maintenance,Strategic,4,4,27,27,0,0,100.0,100.0
+SP.5,Information Sharing,Strategic,2,2,10,10,0,0,100.0,100.0
+SP.6,Cybersecurity Reporting,Strategic,0,0,0,0,0,0,0,0
+TP.1,Security Policy Management,Tactical,2,2,40,40,0,0,100.0,100.0
+TP.2,Security Resources Management,Tactical,4,4,16,16,0,0,100.0,100.0
+TP.3,Security Process Management,Tactical,4,4,120,119,1,0,99.17,100.0
+TP.4,Cyber Risk Management,Tactical,17,17,73,70,3,0,95.89,100.0
+TP.5,Supply Chain Management,Tactical,10,10,82,82,0,0,100.0,100.0
+TP.6,Technology Assets Security Records,Tactical,0,0,0,0,0,0,0,0
+TP.7,Acquisition Management of Security Products/Services,Tactical,0,0,0,0,0,0,0,0
+TP.8,Security Design and Delivery,Tactical,6,6,41,30,11,0,73.17,100.0
+TP.9,Cybersecurity Audits,Tactical,0,0,0,0,0,0,0,0
+TP.10,Identity and Access Management (IAM),Tactical,6,6,47,47,0,0,100.0,100.0
+TP.11,Awareness and Competence Training,Tactical,2,2,3,3,0,0,100.0,100.0
+OP.1,Security Monitoring,Operational,11,11,60,60,0,0,100.0,100.0
+OP.2,Incident Response,Operational,21,21,64,63,1,0,98.44,100.0
+OP.3,Malware Protection,Operational,0,0,0,0,0,0,0,0
+OP.4,Identity Administration,Operational,6,6,47,47,0,0,100.0,100.0
+OP.5,Access Administration,Operational,6,6,47,47,0,0,100.0,100.0
+OP.6,Privilege Administration,Operational,6,6,47,47,0,0,100.0,100.0
+OP.7,Network Zoning,Operational,0,0,0,0,0,0,0,0
+OP.8,Security Systems Operation,Operational,6,6,41,30,11,0,73.17,100.0
+OP.9,Vulnerability Management,Operational,10,10,47,44,3,0,93.62,100.0
+OP.10,Media Sanitisation,Operational,0,0,0,0,0,0,0,0
+OP.11,System Hardening,Operational,0,0,0,0,0,0,0,0
+OP.12,Data Forensics,Operational,4,4,13,12,1,0,92.31,100.0
+OP.13,Maintain Threat Intelligence,Operational,10,10,47,44,3,0,93.62,100.0
+OP.14,Personnel Administration,Operational,0,0,0,0,0,0,0,0
+OP.15,Certificate Administration,Operational,0,0,0,0,0,0,0,0
+OP.16,Third Party Remote Access,Operational,6,6,47,47,0,0,100.0,100.0
+OP.17,Backup and Recovery,Operational,10,10,69,69,0,0,100.0,100.0
+OP.18,Change Control,Operational,10,10,47,44,3,0,93.62,100.0
+OP.19,Data Protection,Operational,4,4,52,52,0,0,100.0,100.0

@@ -1,0 +1,5 @@
+﻿Application Name,Vendor,reporting_years,departments,description,source_records
+CCHRS-Consolidated Criminal History Reporting System (PD/LA Sheriff),LA County Sherrif's Department,2021;2022;2023,Police,Reporting service provided by Los Angeles County Sheriff's Department. Provides consolidated view of a person's criminal justice history.,3
+Housing Authority Waiting List Lookup,Custom/In-House,2021;2022;2023,HEALTH & HUMAN SERVICES,"Public-facing application that allows applicants to check their status on the affortable housing waiting list, and, submit updates to their application,",3
+Long Beach Buys,Periscope,2023,Financial Management,"Procurement tool used to manage vendors, vendor solicitations, and sourcing management.",1
+Sympro Debt and Investment,Emphasys Software,2023,Financial Management,Treasury management software,1

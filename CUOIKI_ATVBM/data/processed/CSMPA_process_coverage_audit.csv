@@ -1,0 +1,37 @@
+﻿process_code,process_name,process_group,active_records,replacement_candidates,unresolved_records,coverage_status,review_status
+SP.1,Executive Governance,Strategic,7,0,0,HAS_ACTIVE_MAPPING,PENDING
+SP.2,Cybersecurity Planning,Strategic,0,0,0,NO_ACTIVE_MAPPING,PENDING
+SP.3,Cybersecurity Management System (CSMS) Review,Strategic,0,0,0,NO_ACTIVE_MAPPING,PENDING
+SP.4,Enterprise Security Architecture (ESA) Maintenance,Strategic,4,0,0,HAS_ACTIVE_MAPPING,PENDING
+SP.5,Information Sharing,Strategic,2,3,0,HAS_ACTIVE_MAPPING,PENDING
+SP.6,Cybersecurity Reporting,Strategic,0,0,0,NO_ACTIVE_MAPPING,PENDING
+TP.1,Security Policy Management,Tactical,2,0,0,HAS_ACTIVE_MAPPING,PENDING
+TP.2,Security Resources Management,Tactical,4,0,0,HAS_ACTIVE_MAPPING,PENDING
+TP.3,Security Process Management,Tactical,4,0,0,HAS_ACTIVE_MAPPING,PENDING
+TP.4,Cyber Risk Management,Tactical,17,0,0,HAS_ACTIVE_MAPPING,PENDING
+TP.5,Supply Chain Management,Tactical,10,0,0,HAS_ACTIVE_MAPPING,PENDING
+TP.6,Technology Assets Security Records,Tactical,0,0,0,NO_ACTIVE_MAPPING,PENDING
+TP.7,Acquisition Management of Security Products/Services,Tactical,0,0,0,NO_ACTIVE_MAPPING,PENDING
+TP.8,Security Design and Delivery,Tactical,6,0,0,HAS_ACTIVE_MAPPING,PENDING
+TP.9,Cybersecurity Audits,Tactical,0,0,0,NO_ACTIVE_MAPPING,PENDING
+TP.10,Identity and Access Management (IAM),Tactical,6,0,0,HAS_ACTIVE_MAPPING,PENDING
+TP.11,Awareness and Competence Training,Tactical,2,3,0,HAS_ACTIVE_MAPPING,PENDING
+OP.1,Security Monitoring,Operational,11,5,1,HAS_ACTIVE_MAPPING,PENDING
+OP.2,Incident Response,Operational,21,8,2,HAS_ACTIVE_MAPPING,PENDING
+OP.3,Malware Protection,Operational,0,0,0,NO_ACTIVE_MAPPING,PENDING
+OP.4,Identity Administration,Operational,6,0,0,HAS_ACTIVE_MAPPING,PENDING
+OP.5,Access Administration,Operational,6,0,0,HAS_ACTIVE_MAPPING,PENDING
+OP.6,Privilege Administration,Operational,6,0,0,HAS_ACTIVE_MAPPING,PENDING
+OP.7,Network Zoning,Operational,0,0,0,NO_ACTIVE_MAPPING,PENDING
+OP.8,Security Systems Operation,Operational,6,0,0,HAS_ACTIVE_MAPPING,PENDING
+OP.9,Vulnerability Management,Operational,10,0,0,HAS_ACTIVE_MAPPING,PENDING
+OP.10,Media Sanitisation,Operational,0,0,0,NO_ACTIVE_MAPPING,PENDING
+OP.11,System Hardening,Operational,0,0,0,NO_ACTIVE_MAPPING,PENDING
+OP.12,Data Forensics,Operational,4,2,2,HAS_ACTIVE_MAPPING,PENDING
+OP.13,Maintain Threat Intelligence,Operational,10,0,0,HAS_ACTIVE_MAPPING,PENDING
+OP.14,Personnel Administration,Operational,0,0,0,NO_ACTIVE_MAPPING,PENDING
+OP.15,Certificate Administration,Operational,0,0,0,NO_ACTIVE_MAPPING,PENDING
+OP.16,Third Party Remote Access,Operational,6,0,0,HAS_ACTIVE_MAPPING,PENDING
+OP.17,Backup and Recovery,Operational,10,5,1,HAS_ACTIVE_MAPPING,PENDING
+OP.18,Change Control,Operational,10,0,0,HAS_ACTIVE_MAPPING,PENDING
+OP.19,Data Protection,Operational,4,5,1,HAS_ACTIVE_MAPPING,PENDING

@@ -1,0 +1,37 @@
+﻿section,metric,value
+Model,Total processes,36.0
+Model,Strategic,6.0
+Model,Tactical,11.0
+Model,Operational,19.0
+Delphi,Published Round 3 process records,36.0
+Standards Mapping,ISM3 mapped processes,23.0
+Standards Mapping,ISM3 coverage percent,63.89
+Standards Mapping,ISO_27022 mapped processes,12.0
+Standards Mapping,ISO_27022 coverage percent,33.33
+Standards Mapping,NIST_CSF mapped processes,24.0
+Standards Mapping,NIST_CSF coverage percent,66.67
+Standards Mapping,COBIT mapped processes,11.0
+Standards Mapping,COBIT coverage percent,30.56
+Appendix Validation,Total comparisons,330.0
+Appendix Validation,Matched fields,330.0
+Appendix Validation,Different or missing fields,0.0
+Formula Verification,Total synthetic tests,23.0
+Formula Verification,Passed tests,23.0
+Formula Verification,Failed tests,0.0
+Maturity,Defined maturity levels,6.0
+Maturity,Defined DR factors,5.0
+Maturity,PM available,0.0
+Maturity,PW available,0.0
+Technology Evidence,Technology products,21865.0
+Technology Evidence,Technology-attribute records,65595.0
+Technology Evidence,Expanded evidence records,1567707.0
+Technology Assessment,BR available,0.0
+Technology Assessment,RR available,0.0
+Technology Assessment,DR available,0.0
+Service Risk,Calculated service risk rows,0.0
+Division Risk,Calculated division risk rows,0.0
+Attribute Risk,Calculated attribute risk rows,0.0
+Control Effectiveness,Calculated controls,0.0
+NIST Extension,Crosswalk records,737.0
+NIST Extension,Exact procedure matches,729.0
+Visualization,Generated figures,6.0

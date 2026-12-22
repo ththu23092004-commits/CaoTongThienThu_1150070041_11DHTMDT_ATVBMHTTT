@@ -1,0 +1,80 @@
+﻿Responsible Department,Application Name,Vendor,Description,reporting_years,source_record_count,collection_frequencies,update_frequencies,data_types,relationship_status
+City Attorney,iVOS,Ventiv Technology,Worker's compensation management software,2021;2022,2,Daily,Daily,Health,SOURCE_RECORDED
+City Auditor,TeamMate,Wolters Kluwer,Audit management software,2021;2022,2,Daily,Daily,Operational,SOURCE_RECORDED
+City Clerk,Granicus,Granicus,Streaming video services.,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+City Clerk,Legistar,Granicus,Used to post public meeting agendas and minutes,2021;2022;2023,3,As-Needed;Daily,Daily;Weekly,Operational,SOURCE_RECORDED
+City Manager,IAPro,CI Technologies,Professional standards and internal investigations software. Utilized by Citizen-Police Complaints Commission.,2021;2022,2,Daily,Daily,Public Safety,SOURCE_RECORDED
+City Manager,Maptitude,Caliper,Manages 2021 citywide redistricting efforts.,2021;2022,2,As-Needed,As-Needed,Operational,SOURCE_RECORDED
+DISASTER PRE & EMR COMM,AlertLB,OnSolve,"Mass communication (sms, email, etc.) used primarily for emergency communications.",2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+DISASTER PRE & EMR COMM,CAD (Computer Aided Dispatch),CentralSquare,Computer Aided Dispatch system used to dispatch Fire and Police.,2021;2022;2023,3,Daily,Daily,"Public Safety, Operational, Health",SOURCE_RECORDED
+Development Services,Dynamic Portal - Code Enforcement,Infor,Code enforcement web portal,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+Development Services,Infor Public Sector,Infor,Permit and license management software,2021;2022;2023,3,Daily,Daily,"Health, Public Safety, Operational",SOURCE_RECORDED
+Development Services,Inspector Gadget Inspection Scheduling,Custom/In-House,Building inspection scheduling software,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+Development Services,Qmatic Ensemble Virtua,Qmatic Support,Queue management software,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+Development Services,Rhythm for Civics,Infor,Permit and license portal,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+Development Services,ePlanCheck,e-PlanSoft,Electronic plan check software,2021;2022,2,Daily,Daily,Operational,SOURCE_RECORDED
+ENERGY RESOURCES,TeleWorks AlertWorks,Paymentus,Auto-dialer software,2023,1,Daily,Daily,Operational,SOURCE_RECORDED
+Financial Management,Data Ticket,Data Ticket Inc.,Parking citation system,2021;2022;2023,3,Daily,Daily,"Operational, Public Safety",SOURCE_RECORDED
+Financial Management,Dynamic Portal - Business License,Infor,Business license web portal,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+Financial Management,Finance - FAMIS,KPMG Peat Marwick LLP,Legacy Accounting System,2023,1,Daily,Daily,,SOURCE_RECORDED
+Financial Management,Garage Sale Permit,Custom/In-House,Online permit application for hosting garage sales.,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+Financial Management,Long Beach Buys,Periscope,"Procurement tool used to manage vendors, vendor solicitations, and sourcing management.",2023,1,Daily,Daily,Operational,SOURCE_RECORDED
+Financial Management,Remittance Processor (RTL),RTL,Remittance processing software,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+Financial Management,RescueNet,Zoll Data Systems,Ambulance billing system,2021;2022;2023,3,Daily,Daily,"Health, Public Safety",SOURCE_RECORDED
+Financial Management,Small Claims Tracker database,Microsoft,Collection management system,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+Financial Management,Sympro Debt and Investment,Emphasys Software,Treasury management software,2023,1,Daily,Daily,Operational,SOURCE_RECORDED
+Financial Management,TowAdmin,XILYXIS,Towing operations  management software.,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+HEALTH & HUMAN SERVICES,ApolloLIMS,ApolloLIMS,Lab information management software (LIMS) utilized by the Public Health Lab to process lab orders and post results.,2021;2022;2023,3,Daily,Daily,Health,SOURCE_RECORDED
+HEALTH & HUMAN SERVICES,Centers for Family and Youth Database,Custom/In-House,Database containing data about the clients of the Centers for Family and Youth,2021;2022;2023,3,Daily,Daily,Health,SOURCE_RECORDED
+HEALTH & HUMAN SERVICES,Clarity HMIS,BitFocus,Homeless Management Information Systems,2021;2022;2023,3,Daily,Daily,"Health, Public Safety, Operational",SOURCE_RECORDED
+HEALTH & HUMAN SERVICES,Emphasys Elite,Emphasys Software,Public Housing Authority software used to manage affortable housing program.,2021;2022;2023,3,Daily,Daily,"Operational, Health",SOURCE_RECORDED
+HEALTH & HUMAN SERVICES,Envision Connect,Accela,Environmental Health inspection and compliance system.,2021;2022;2023,3,Daily,Daily,"Health, Operational",SOURCE_RECORDED
+HEALTH & HUMAN SERVICES,GoScan,"GoScan, Inc.",Scans patient documentation and translate it into text via OCR. Utilized for flu pods and similar events where patients fill out paperwork.,2021;2022;2023,3,Daily,Daily,Health,SOURCE_RECORDED
+HEALTH & HUMAN SERVICES,Housing Authority Waiting List Lookup,Custom/In-House,"Public-facing application that allows applicants to check their status on the affortable housing waiting list, and, submit updates to their application,",2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+HEALTH & HUMAN SERVICES,NextGen,NextGen,Electronic Health Record (EHR) system.,2021;2022;2023,3,Daily,Daily,Health,SOURCE_RECORDED
+HEALTH & HUMAN SERVICES,Unite Us,UniteUs,Provides referral services for Health Department clients.,2023,1,Daily,Daily,Health,SOURCE_RECORDED
+Human Resources,Certifitrac,Certifitrac,Insurance tracking software,2021;2022,2,Daily,Daily,Health,SOURCE_RECORDED
+Human Resources,NeoGov,NeoGov,"Online employment portal. Includes employment opportunties, online job applications, and candidate profiles.",2021;2022,2,Daily,Daily,Operational,SOURCE_RECORDED
+Human Resources,Occupational Health Manager,UL,Occupational Health management software,2021;2022,2,Daily,Daily,"Operational, Health",SOURCE_RECORDED
+"PARKS, RECREATION & MARINE",ActiveNet,ActiveNet,Allows class and activity registrations.,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+"PARKS, RECREATION & MARINE",Caterease,Caterease,Event planning software,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+"PARKS, RECREATION & MARINE",Chameleon (Animal Control),Chameleon Software Products,Manages animal control operations,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+"PARKS, RECREATION & MARINE",MarinaGo,Scribble Software Inc.,Marina property management software,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+"PARKS, RECREATION & MARINE",ePact,ePact Network,"Collects and maintains health and emergency information for programs managed by Parks, Recreation, and Marine.",2021;2022;2023,3,As-Needed,As-Needed,"Health, Operational",SOURCE_RECORDED
+Police,AB953 (State profiling app),Custom/In-House,Web/mobile app that assists officers to collect racial profiling data as required by state law,2021;2022;2023,3,Daily,Daily,Public Safety,SOURCE_RECORDED
+Police,Body Worn Cameras,Axon,Axon Body Worn Cameras (BWC) are issued to all police officers.,2021;2022;2023,3,Daily,Daily,Public Safety,SOURCE_RECORDED
+Police,CARS Data Warehouse,CentralSquare,Data warehouse  for Computer Aided Dispatch (CAD) system.,2021;2022;2023,3,Daily,Daily,"Public Safety, Operational",SOURCE_RECORDED
+Police,CCHRS-Consolidated Criminal History Reporting System (PD/LA Sheriff),LA County Sherrif's Department,Reporting service provided by Los Angeles County Sheriff's Department. Provides consolidated view of a person's criminal justice history.,2021;2022;2023,3,Daily,Daily,Public Safety,SOURCE_RECORDED
+Police,Electronic Probable Cause Declaration System,LA County Sherrif's Department,Allows officers to submit a probable cause declaration in electronic format for review  by a LA County judge,2021;2022;2023,3,Daily,Daily,Public Safety,SOURCE_RECORDED
+Police,Justice Department Information Center,LA County Sherrif's Department,Used to access information from the Juctice Department Information Center database.,2021;2022;2023,3,Daily,As-Needed,Public Safety,SOURCE_RECORDED
+Police,PD IAPro,UL,Internal investigation case management system.,2021;2022;2023,3,Daily,Daily,"Public Safety, Operational",SOURCE_RECORDED
+Police,Palantir,Palantir,Cross-agency data analytics platform,2021;2022;2023,3,Daily,Daily,Public Safety,SOURCE_RECORDED
+Police,Police RMS - Legacy,CentralSquare,Records Management System,2023,1,Daily,Daily,"Health, Public Safety, Operational",SOURCE_RECORDED
+Police,RMS,Tiburon,Records Management System,2021;2022,2,Daily,Daily,"Health, Public Safety, Operational",SOURCE_RECORDED
+Police,evidence.com,Axon,Evidence management system. Includes footage from bodyworn cameras.,2021;2022;2023,3,Daily,Daily,Public Safety,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,AutoPay for Utility Billing,Union Bank,Automatic debit payments for Utilities customers,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,ConstantContact,Constant Contact,Mass email-communication service provider.,2021;2022;2023,3,As-Needed,As-Needed,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Customer Care & Billing (CC&B),"Oracle America, Inc.",Customer care and billing system for Utility accounts,2023,1,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Customer Care & Billing (CC&B),Utility Solutions Partners (USP),Customer care and billing system for Utility accounts,2021;2022,2,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,DataLB,ESRI,Geospatial-focused open data portal.,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,DocuSign,DocuSign,Electronic signature tool.,2021;2022;2023,3,As-Needed,As-Needed,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,GIS,ESRI,Mapping and geospatial analysis tools,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Harris SmartWorks Compass,HarrisComputers,Meter data management system,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Infosend,Infosend,Data and business processing service provider,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,KUBRA EZ-PAY On-Demand Payments,Kubra,Payment processing system,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Laserfiche,Laserfiche,Electronic document management system,2021;2022;2023,3,Daily,Daily,"Health, Public Safety, Operational",SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Mobile Workforce Management (MWM),"Oracle America, Inc.",Utilities mobile workforce management software,2023,1,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Mobile Workforce Management (MWM),Utility Solutions Partners (USP),Utilities mobile workforce management software,2021;2022,2,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Munis ERP,Tyler,Enterprise resource planning software,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Office365,Microsoft,Enterprise communication and collaboration platform.,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,OpenDataSoft,OpenDataSoft,Open data  platform.,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Optimizely (formerly Episerver),EpiServer,Public website and microsites hosted at longbeach.gov.,2023,1,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Oversized Vehicle Permit (PUBLIC),Custom/In-House,Generates oversized vehicle permits.,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Public Website,EpiServer,Public website and microsites hosted at longbeach.gov.,2021;2022,2,As-Needed,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Rapid Pay for Utility Billing,Union Bank,Customer initiated online bill pay service for Utilities customers,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Remote Pay Stations for Utility Customers,Kubra,Remote pay station service for Utility customers,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Salesforce,Salesforce,Powers Go Long Beach mobile application.,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Simpler Systems,Simpler Systems,Reporting software,2021;2022,2,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,Utility Customer Web Portal (MCUES),Meridian,Utility customer engagement system,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,ZenCity,ZenCity,Provides social media sentiment analysis,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED
+TECHNOLOGY AND INNOVATION,iNovah,HarrisComputers,Payment management software,2021;2022;2023,3,Daily,Daily,Operational,SOURCE_RECORDED

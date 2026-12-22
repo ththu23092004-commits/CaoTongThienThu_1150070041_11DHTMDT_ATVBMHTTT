@@ -1,0 +1,6 @@
+﻿maturity_name,dr_percent,dr_factor
+Initial,200,2.0
+Informal,150,1.5
+Defined,100,1.0
+Managed,75,0.75
+Optimized,50,0.5

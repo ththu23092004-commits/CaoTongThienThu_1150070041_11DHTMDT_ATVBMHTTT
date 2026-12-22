@@ -1,0 +1,24 @@
+﻿test_name,expected,actual,status,data_type
+Overall Maturity,3.0,3.0,PASS,SYNTHETIC_UNIT_TEST
+DR Level 1,2.0,2.0,PASS,SYNTHETIC_UNIT_TEST
+DR Level 2,1.5,1.5,PASS,SYNTHETIC_UNIT_TEST
+DR Level 3,1.0,1.0,PASS,SYNTHETIC_UNIT_TEST
+DR Level 4,0.75,0.75,PASS,SYNTHETIC_UNIT_TEST
+DR Level 5,0.5,0.5,PASS,SYNTHETIC_UNIT_TEST
+Technology Attribute Risk,0.15,0.15,PASS,SYNTHETIC_UNIT_TEST
+Technology Risk,0.15,0.15,PASS,SYNTHETIC_UNIT_TEST
+Service Risk,0.14,0.14,PASS,SYNTHETIC_UNIT_TEST
+Division Risk,0.3,0.3,PASS,SYNTHETIC_UNIT_TEST
+Attribute Risk,0.2,0.2,PASS,SYNTHETIC_UNIT_TEST
+Attribute Risk Override,0.4,0.4,PASS,SYNTHETIC_UNIT_TEST
+Control Effectiveness,0.9,0.9,PASS,SYNTHETIC_UNIT_TEST
+Overall Effectiveness,0.95,0.95,PASS,SYNTHETIC_UNIT_TEST
+Potential Cyber Risk Cost,30000,30000.0,PASS,SYNTHETIC_UNIT_TEST
+Reject Missing Maturity,ValueError,ValueError,PASS,SYNTHETIC_UNIT_TEST
+Reject Zero Total Weight,ValueError,ValueError,PASS,SYNTHETIC_UNIT_TEST
+Reject Undefined DR Level 0,ValueError,ValueError,PASS,SYNTHETIC_UNIT_TEST
+Reject Undefined Fractional DR Level,ValueError,ValueError,PASS,SYNTHETIC_UNIT_TEST
+Reject Missing BR,ValueError,ValueError,PASS,SYNTHETIC_UNIT_TEST
+Reject Empty Service Risk,ValueError,ValueError,PASS,SYNTHETIC_UNIT_TEST
+Reject Missing Control Impact,ValueError,ValueError,PASS,SYNTHETIC_UNIT_TEST
+Reject Mismatched Input Lengths,ValueError,ValueError,PASS,SYNTHETIC_UNIT_TEST

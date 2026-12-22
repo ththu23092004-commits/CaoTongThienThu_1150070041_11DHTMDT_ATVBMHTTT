@@ -1,0 +1,13 @@
+﻿validation_item,expected,actual,status
+Total processes,36,36,PASS
+Unique process codes,36,36,PASS
+Duplicate process codes,0,0,PASS
+Strategic processes,6,6,PASS
+Tactical processes,11,11,PASS
+Operational processes,19,19,PASS
+ISM3 mapped processes,23,23,PASS
+ISO_27022 mapped processes,12,12,PASS
+NIST_CSF mapped processes,24,24,PASS
+COBIT mapped processes,11,11,PASS
+Missing process codes,0,0,PASS
+Unexpected process codes,0,0,PASS

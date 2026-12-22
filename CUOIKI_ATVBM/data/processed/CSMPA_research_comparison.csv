@@ -1,0 +1,11 @@
+﻿metric,baseline,proposed,unit
+Total processes,36,36,processes
+Processes with active mapping,24,24,processes
+Processes without active mapping,12,12,processes
+Baseline process coverage,66.67,,percent
+Processes with proposed candidates,0,8,processes
+Processes with rejected candidates,0,4,processes
+Proposed candidate records,0,13,records
+Rejected candidate records,0,20,records
+Not selected candidate records,0,27,records
+Expert validations performed,0,0,records

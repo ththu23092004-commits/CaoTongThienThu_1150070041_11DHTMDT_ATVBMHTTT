@@ -1,0 +1,34 @@
+﻿process_code,process_name,csf_code,csf_title,csf_found,sp80053_code,sp80053_title,mapping_status
+SP.1,Executive Governance,GV.OV,Oversight,True,,,NOT_YET_MAPPED
+SP.1,Executive Governance,GV.RR,"Roles, Responsibilities, and Authorities",True,,,NOT_YET_MAPPED
+SP.4,Enterprise Security Architecture (ESA) Maintenance,PR.IR,Technology Infrastructure Resilience,True,,,NOT_YET_MAPPED
+SP.5,Information Sharing,RS.CO,Incident Response Reporting and Communication,True,,,NOT_YET_MAPPED
+TP.1,Security Policy Management,GV.PO,Policy,True,,,NOT_YET_MAPPED
+TP.2,Security Resources Management,GV.RR,"Roles, Responsibilities, and Authorities",True,,,NOT_YET_MAPPED
+TP.3,Security Process Management,ID.IM,Improvement,True,,,NOT_YET_MAPPED
+TP.4,Cyber Risk Management,ID.RA,Risk Assessment,True,,,NOT_YET_MAPPED
+TP.4,Cyber Risk Management,GV.RM,Risk Management Strategy,True,,,NOT_YET_MAPPED
+TP.5,Supply Chain Management,GV.SC,Cybersecurity Supply Chain Risk Management,True,,,NOT_YET_MAPPED
+TP.8,Security Design and Delivery,PR.PS,Platform Security,True,,,NOT_YET_MAPPED
+TP.10,Identity and Access Management (IAM),PR.AA,"Identity Management, Authentication, and Access Control",True,,,NOT_YET_MAPPED
+TP.11,Awareness and Competence Training,PR.AT,Awareness and Training,True,,,NOT_YET_MAPPED
+OP.1,Security Monitoring,DE.AE,Adverse Event Analysis,True,,,NOT_YET_MAPPED
+OP.1,Security Monitoring,DE.CM,Continuous Monitoring,True,,,NOT_YET_MAPPED
+OP.2,Incident Response,RS.MA,Incident Management,True,,,NOT_YET_MAPPED
+OP.2,Incident Response,RS.CO,Incident Response Reporting and Communication,True,,,NOT_YET_MAPPED
+OP.2,Incident Response,RS.MI,Incident Mitigation,True,,,NOT_YET_MAPPED
+OP.2,Incident Response,RS.AN,Incident Analysis,True,,,NOT_YET_MAPPED
+OP.2,Incident Response,RC.RP,Incident Recovery Plan Execution,True,,,NOT_YET_MAPPED
+OP.2,Incident Response,RC.CO,Incident Recovery Communication,True,,,NOT_YET_MAPPED
+OP.4,Identity Administration,PR.AA,"Identity Management, Authentication, and Access Control",True,,,NOT_YET_MAPPED
+OP.5,Access Administration,PR.AA,"Identity Management, Authentication, and Access Control",True,,,NOT_YET_MAPPED
+OP.6,Privilege Administration,PR.AA,"Identity Management, Authentication, and Access Control",True,,,NOT_YET_MAPPED
+OP.8,Security Systems Operation,PR.PS,Platform Security,True,,,NOT_YET_MAPPED
+OP.9,Vulnerability Management,ID.RA,Risk Assessment,True,,,NOT_YET_MAPPED
+OP.12,Data Forensics,RS.AN,Incident Analysis,True,,,NOT_YET_MAPPED
+OP.13,Maintain Threat Intelligence,ID.RA,Risk Assessment,True,,,NOT_YET_MAPPED
+OP.16,Third Party Remote Access,PR.AA,"Identity Management, Authentication, and Access Control",True,,,NOT_YET_MAPPED
+OP.17,Backup and Recovery,PR.DS,Data Security,True,,,NOT_YET_MAPPED
+OP.17,Backup and Recovery,RC.RP,Incident Recovery Plan Execution,True,,,NOT_YET_MAPPED
+OP.18,Change Control,ID.RA,Risk Assessment,True,,,NOT_YET_MAPPED
+OP.19,Data Protection,PR.DS,Data Security,True,,,NOT_YET_MAPPED

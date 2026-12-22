@@ -1,0 +1,57 @@
+﻿source_file,scenario,domain,rating_level,score_percent,record_type,source_path
+Table B3.docx,Table B3 - Multiple Ratings,Governance and Strategy,Immature,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Governance and Strategy,Developing,35.0,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Governance and Strategy,Mature,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Governance and Strategy,Advanced,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Legal and Compliance,Immature,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Legal and Compliance,Developing,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Legal and Compliance,Mature,90.0,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Legal and Compliance,Advanced,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Cyber Risks,Immature,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Cyber Risks,Developing,60.0,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Cyber Risks,Mature,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Cyber Risks,Advanced,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Frameworks and Regulations,Immature,30.0,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Frameworks and Regulations,Developing,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Frameworks and Regulations,Mature,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Frameworks and Regulations,Advanced,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Incident Management,Immature,10.0,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Incident Management,Developing,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Incident Management,Mature,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Incident Management,Advanced,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Cyber Insurance,Immature,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Cyber Insurance,Developing,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Cyber Insurance,Mature,90.0,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Cyber Insurance,Advanced,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Evolving Technologies,Immature,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Evolving Technologies,Developing,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Evolving Technologies,Mature,,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+Table B3.docx,Table B3 - Multiple Ratings,Evolving Technologies,Advanced,100.0,DOMAIN_RATING_DISTRIBUTION,data\raw\csam\fm5rfj368s-1\Table B3.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Governance and Strategy,,42.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Legal and Compliance,,100.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Cyber Assets,,80.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Cyber Risks,,70.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Frameworks and Regulations,,90.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Architecture and Networks,,80.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,"Information, Systems and Applications",,87.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Vulnerability Identification,,100.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Threat Intelligence,,95.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Incident Management,,92.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Digital Forensics,,85.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Awareness Education,,95.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Cyber Insurance,,85.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Active Cyber Defense,,60.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Evolving Technologies,,80.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Disaster Recovery,,89.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,Personnel,,85.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Multiple Cybersecurity domain score.docx,Multiple Cybersecurity Domain,OVERALL,,83.0,PUBLISHED_OVERALL_SCORE,data\raw\csam\kym459cj6h-1\CSAM_Multiple Cybersecurity domain score.docx
+CSAM_Random Cybersecurity domain score.docx,Random Cybersecurity Domain,Governance and Strategy,,42.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\fbjznmh9h8-1\CSAM_Random Cybersecurity domain score.docx
+CSAM_Random Cybersecurity domain score.docx,Random Cybersecurity Domain,Legal and Compliance,,100.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\fbjznmh9h8-1\CSAM_Random Cybersecurity domain score.docx
+CSAM_Random Cybersecurity domain score.docx,Random Cybersecurity Domain,Cyber Risks,,70.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\fbjznmh9h8-1\CSAM_Random Cybersecurity domain score.docx
+CSAM_Random Cybersecurity domain score.docx,Random Cybersecurity Domain,Frameworks and Regulations,,90.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\fbjznmh9h8-1\CSAM_Random Cybersecurity domain score.docx
+CSAM_Random Cybersecurity domain score.docx,Random Cybersecurity Domain,Incident Management,,92.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\fbjznmh9h8-1\CSAM_Random Cybersecurity domain score.docx
+CSAM_Random Cybersecurity domain score.docx,Random Cybersecurity Domain,Cyber Insurance,,85.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\fbjznmh9h8-1\CSAM_Random Cybersecurity domain score.docx
+CSAM_Random Cybersecurity domain score.docx,Random Cybersecurity Domain,Evolving Technologies,,80.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\fbjznmh9h8-1\CSAM_Random Cybersecurity domain score.docx
+CSAM_Random Cybersecurity domain score.docx,Random Cybersecurity Domain,OVERALL,,80.0,PUBLISHED_OVERALL_SCORE,data\raw\csam\fbjznmh9h8-1\CSAM_Random Cybersecurity domain score.docx
+CSAM_Single Cybersecurity domain score.docx,Single Cybersecurity Domain,Awareness Education,,95.0,PUBLISHED_DOMAIN_SCORE,data\raw\csam\b9j8jkrwts-1\CSAM_Single Cybersecurity domain score.docx
+CSAM_Single Cybersecurity domain score.docx,Single Cybersecurity Domain,OVERALL,,95.0,PUBLISHED_OVERALL_SCORE,data\raw\csam\b9j8jkrwts-1\CSAM_Single Cybersecurity domain score.docx

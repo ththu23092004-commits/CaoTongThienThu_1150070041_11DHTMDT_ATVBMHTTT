@@ -1,0 +1,4 @@
+﻿attribute,technology_instances,assessed_instances,attribute_risk_sum,ar,assessment_status
+Availability,21865,0,,,NOT_CALCULABLE
+Confidentiality,21865,0,,,NOT_CALCULABLE
+Integrity,21865,0,,,NOT_CALCULABLE

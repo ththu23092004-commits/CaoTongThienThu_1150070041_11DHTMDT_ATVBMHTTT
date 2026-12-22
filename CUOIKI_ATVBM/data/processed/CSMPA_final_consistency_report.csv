@@ -1,0 +1,11 @@
+﻿check,status,detail
+Process inventory,PASS,36 processes
+Active mapping count,PASS,174 active records
+Active mapped processes,PASS,Expected 24/36
+Lifecycle mapping count,PASS,212 lifecycle records
+Final audit references,PASS,1139 references
+Crosswalk match count,PASS,1102
+Valid controls outside crosswalk,PASS,37
+Missing inventory controls,PASS,0
+Expert review queue,PASS,60 candidates
+Expert validation not performed,PASS,0 expert decisions

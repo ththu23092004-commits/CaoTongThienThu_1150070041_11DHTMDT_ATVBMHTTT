@@ -1,0 +1,6 @@
+﻿"application_name","application_vendor","technology_vendor","technology_product","candidate_score","match_basis","relationship_status","evidence_limitation"
+"Office365","Microsoft","microsoft","office_365","0.2895","EXACT_VENDOR_AND_NAME_EVIDENCE","CANDIDATE_NOT_CONFIRMED","Vendor match does not prove technology deployment"
+"Office365","Microsoft","microsoft","office","0.26","EXACT_VENDOR_AND_NAME_EVIDENCE","CANDIDATE_NOT_CONFIRMED","Vendor match does not prove technology deployment"
+"Office365","Microsoft","microsoft","office_2016","0.24","EXACT_VENDOR_AND_NAME_EVIDENCE","CANDIDATE_NOT_CONFIRMED","Vendor match does not prove technology deployment"
+"Office365","Microsoft","microsoft","sharepoint_enterprise_server","0.1824","EXACT_VENDOR_AND_NAME_EVIDENCE","CANDIDATE_NOT_CONFIRMED","Vendor match does not prove technology deployment"
+"Small Claims Tracker database","Microsoft","microsoft","azure_sql_database","0.2836","EXACT_VENDOR_AND_NAME_EVIDENCE","CANDIDATE_NOT_CONFIRMED","Vendor match does not prove technology deployment"

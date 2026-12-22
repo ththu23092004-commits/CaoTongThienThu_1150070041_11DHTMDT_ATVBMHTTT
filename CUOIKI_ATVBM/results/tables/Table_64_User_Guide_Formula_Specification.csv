@@ -1,0 +1,10 @@
+﻿component,published_formula_or_rule,variable_definition,source_location,reproduction_limit
+Overall maturity,maturity = sum(pm * pw) / sum(pw),pm: assessor-entered process maturity (0-5); pw: assessor-assigned process weight,User Guide p.15,Cannot calculate without assessed PM and PW.
+Maturity risk adjustment,dr selected from Appendix Table 1,Initial=200%; Informal=150%; Defined=100%; Managed=75%; Optimized=50%,"User Guide p.15, p.18",Appendix D includes level 0 Non-existent; User Guide risk table does not define a factor for level 0. Do not invent one.
+Technology risk,tr = sum(br * dr * rr),br: externally calculated base risk; dr: maturity risk factor; rr: assessor-entered attribute impact on technology,User Guide p.16,NVD CVSS/CIA can support evidence but is not automatically identical to BR or RR.
+Service risk,sr = sum(tr * dt),dt: assessor-entered impact of technology loss on service,User Guide p.16,Requires actual service-technology relationships and DT.
+Division risk,gr = sum(sr) / ns,ns: number of services in the division,User Guide p.16,Requires actual division-service relationships and service risks.
+Attribute risk,ar = sum(br * dr * rr) / na,na: number of technology instances for the attribute; assessor risk override takes precedence,User Guide pp.16-17,Requires technology-attribute instances and valid BR/DR/RR or documented override.
+Control effectiveness,ce = 100% - sum(ar * ir),ir: assessor-entered impact of each attribute on the control,User Guide p.17,"Requires Control-Attribute links, attribute risk and IR."
+Overall effectiveness,effectiveness = sum(ce * cw) / sum(cw),cw: assessor-assigned control weight,User Guide p.17,Requires assessed CE and CW.
+Potential cyber risk cost,sc = sr * (sv + bv),sv: service value; bv: breach cost,User Guide p.17,"Requires assessed service risk, service value and breach cost."

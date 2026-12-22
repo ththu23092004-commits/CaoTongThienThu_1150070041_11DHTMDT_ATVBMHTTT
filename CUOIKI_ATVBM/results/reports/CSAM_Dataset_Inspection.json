@@ -1,0 +1,1388 @@
+[
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Scenario II_CSAM domains_main controls.xlsx",
+    "type": "EXCEL",
+    "sheet": "2-Governance and Strategy",
+    "nonempty_rows": 12,
+    "sample": "[('Reference', 'Sub Area', 'Clause', 'Steps', 'Control Evaluation', None, 'Checklist', 'Comments'), (None, None, None, None, 'Yes ', 'No', None, None), (2.1, 'Governance', '2.1.1', 'Obtain metrics for organizational cybersecurity goals', None, None, 'CSAM-Governance', None), (None, None, '2.1.2', 'Define roles and responsibilities for lines of cybersecurity defense', None, None, None, None), (None, None, '2.1.3', 'Executive management approves annual cybersecurity audits', None, None, None, None), (None, None, '2.1.4', 'Board understands legal implications of cybersecurity risks', None, None, None, None)]"
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Scenario II_CSAM domains_main controls.xlsx",
+    "type": "EXCEL",
+    "sheet": "3-Legal and Compliance",
+    "nonempty_rows": 8,
+    "sample": "[('Reference', 'Sub Area', 'Clause', 'Steps', 'Control Evaluation', None, 'Checklist', 'Comments'), (None, None, None, None, 'Yes ', 'No', None, None), (3.1, 'Legal and Compliance', '3.1.1', 'Cybersecurity matters are in compliance with laws and regulations', None, None, 'CSAM-Legal and Compliance', None), (None, None, '3.1.2', 'The organization has identified all aplicable legislations ', None, None, None, None), (None, None, '3.1.3', 'The organization has implemented measures to protect organizational records', None, None, None, None), (None, None, '3.1.4', 'The organization protects data and privacy of personal information accordingly', None, None, None, None)]"
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Scenario II_CSAM domains_main controls.xlsx",
+    "type": "EXCEL",
+    "sheet": "5-Cyber Risks",
+    "nonempty_rows": 7,
+    "sample": "[('Reference', 'Sub Area', 'Clause', 'Steps', 'Control Evaluation', None, 'Checklist', 'Comments'), (None, None, None, None, 'Yes ', 'No', None, None), (5.1, 'Cyber Risks', '5.1.1', 'The organization has implemented a cyber risk management ', None, None, 'CSAM-Cyber Risks', None), (None, None, '5.1.2', 'The organization has established a clear information asset classification ', None, None, None, None), (None, None, '5.1.3', 'Cybersecurity controls have been implemented to mitigate risks to acceptable levels', None, None, None, None), (None, None, '5.1.4', 'The organization identifies cyber risks by considering ocurrence and impact', None, None, None, None)]"
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Scenario II_CSAM domains_main controls.xlsx",
+    "type": "EXCEL",
+    "sheet": "6-Frameworks and Regulations",
+    "nonempty_rows": 12,
+    "sample": "[('Reference', 'Sub Area', 'Clause', 'Steps', 'Control Evaluation', None, 'Checklist', 'Comments'), (None, None, None, None, 'Yes ', 'No', None, None), (6.1, 'Frameworks and Regulations', '6.1.1', 'The organization has implemented cybersecurity frameworks', None, None, 'CSAM-Frameworks', None), (None, None, '6.1.2', 'The organization must implement specific frameworks because is a industry/sector requirement', None, None, None, None), (None, None, '6.1.3', 'What criteria is/will be used to select a cybersecurity framework compatible with your line of business:', 'None', None, None, None), (None, None, None, None, 'Protection for functional areas', None, None, None)]"
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Scenario II_CSAM domains_main controls.xlsx",
+    "type": "EXCEL",
+    "sheet": "11-Incident Management",
+    "nonempty_rows": 7,
+    "sample": "[('Reference', 'Sub Area', 'Clause', 'Steps', 'Control Evaluation', None, 'Checklist', 'Comments'), (None, None, None, None, 'Yes ', 'No', None, None), (11.1, 'Incident Management', '11.1.1', 'The organization has implemented an Incident Response Management ', None, None, 'CSAM-Incident Management', None), (None, None, '11.1.2', 'The organization has established escalation and communication levels', None, None, None, None), (None, None, '11.1.3', 'The organization knows how to differentiate between cybersecurity events and incidents', None, None, None, None), (None, None, '11.1.4', 'The organization has an incident management policy in place', None, None, None, None)]"
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Scenario II_CSAM domains_main controls.xlsx",
+    "type": "EXCEL",
+    "sheet": "14-Cyber Insurance",
+    "nonempty_rows": 22,
+    "sample": "[('Reference', 'Sub Area', 'Clause', 'Steps', 'Control Evaluation', None, 'Checklist', 'Comments'), (None, None, None, None, 'Yes ', 'No', None, None), (14.1, 'Cyber Insurance', '14.1.1', 'Does the organization have any kind of cyber insurance coverage?', None, None, 'CSAM-Cyber Insurance', None), (None, None, '14.1.2', 'Has the organization considered cyber insurance for the cyberrisks that cannot be mitigated?', None, None, None, None), (None, None, '14.1.3', 'Do you agree that insurance companies should adopt standards and methodologies to offer cyber insurance?', None, None, None, None), (None, None, '14.1.4', \"Insurance companies should prepare and offer cyber insurance policies based on the organization's environment\", None, None, None, None)]"
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Scenario II_CSAM domains_main controls.xlsx",
+    "type": "EXCEL",
+    "sheet": "16-Evolving Technologies",
+    "nonempty_rows": 7,
+    "sample": "[('Reference', 'Sub Area', 'Clause', 'Steps', 'Control Evaluation', None, 'Checklist', 'Comments'), (None, None, None, None, 'Yes ', 'No', None, None), (16.1, 'Evolving Technologies', '16.1.1', 'The organization evaluates cybersecurity in procurement processes', None, None, 'CSAM-Evolving Technologies', None), (None, None, '16.1.2', 'The organization evaluates cybersecurity matters when acquiring goods and services from third party vendors', None, None, None, None), (None, None, '16.1.3', 'The organization follows specific policies when buying cybersecurity products or services', None, None, None, None), (None, None, '16.1.4', 'The organization follows specific policies for implementing new technologies, products or services', None, None, None, None)]"
+  },
+  {
+    "file": "data\\raw\\csam\\b9j8jkrwts-1\\CSAM_Single Cybersecurity domain score.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Single Cybersecurity domain score (1 CSAM domain)"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 5,
+        "data": [
+          [
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)"
+          ],
+          [
+            "No.",
+            "Domain",
+            "Ratings",
+            "Ratings",
+            "Ratings",
+            "Ratings",
+            "Score"
+          ],
+          [
+            "No.",
+            "Domain",
+            "I",
+            "D",
+            "M",
+            "A",
+            "Score"
+          ],
+          [
+            "13",
+            "Awareness Education",
+            "95%"
+          ],
+          [
+            "Final Cybersecurity Maturity Rating (Scenario III)",
+            "Final Cybersecurity Maturity Rating (Scenario III)",
+            "95%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\fbjznmh9h8-1\\CSAM_Random Cybersecurity domain score.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Random Cybersecurity domain score (7 CSAM domains)"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 11,
+        "data": [
+          [
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)"
+          ],
+          [
+            "No.",
+            "Domain",
+            "Ratings",
+            "Ratings",
+            "Ratings",
+            "Ratings",
+            "Score"
+          ],
+          [
+            "No.",
+            "Domain",
+            "I",
+            "D",
+            "M",
+            "A",
+            "Score"
+          ],
+          [
+            "2",
+            "Governance and Strategy",
+            "42%"
+          ],
+          [
+            "3",
+            "Legal and Compliance",
+            "100%"
+          ],
+          [
+            "5",
+            "Cyber Risks",
+            "70%"
+          ],
+          [
+            "6",
+            "Frameworks and Regulations",
+            "90%"
+          ],
+          [
+            "11",
+            "Incident Management",
+            "92%"
+          ],
+          [
+            "14",
+            "Cyber Insurance",
+            "85%"
+          ],
+          [
+            "16",
+            "Evolving Technologies",
+            "80%"
+          ],
+          [
+            "Final Cybersecurity Maturity Rating (Scenario II)",
+            "Final Cybersecurity Maturity Rating (Scenario II)",
+            "80%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Checklists\\Cybersecurity Audit Checklist_CSAM-Cyber Insurance_14.1.1.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Cybersecurity Audit Checklist: CSAM-Cyber Insurance",
+      "Domain: 14-Cyber Insurance"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 8,
+        "data": [
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Findings",
+            "Findings",
+            "Findings",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Compliant",
+            "Minor Nonconformity",
+            "Major Nonconformity",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "14.1.1",
+            "1",
+            "What kind of cyber insurance coverage would your organization seek? Would you include first party and/or third party coverage?",
+            "",
+            ""
+          ],
+          [
+            "14.1.5",
+            "2",
+            "Is your organization aware that cyber insurance cannot offer coverage for weaknesses in your cybersecurity architecture or program?",
+            "",
+            ""
+          ],
+          [
+            "14.1.3",
+            "3",
+            "Are you prepared to fulfill a cybersecurity audit requirement in order to get a cyber insurance policy?",
+            "",
+            ""
+          ],
+          [
+            "14.1.3",
+            "4",
+            "Would you implement a recommended cybersecurity framework, standard or good practice in order to acquire a cyber insurance?",
+            "",
+            ""
+          ],
+          [
+            "14.1.2",
+            "5",
+            "How would you handle your current cybersecurity weaknesses in a potential cyber insurance risk assessment?",
+            "",
+            ""
+          ],
+          [
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "80%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Checklists\\Cybersecurity Audit Checklist_CSAM-Frameworks_6.1.1.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Cybersecurity Audit Checklist: CSAM-Frameworks",
+      "Domain: 6-Frameworks",
+      "6.1.3 Are you interested or planning to implement either partially or completely best practices from the following frameworks?",
+      "ITIL ☐\t\tISO 27001 ☐\t\tNIST SP800-53 ☐\tISC2 CBK ☐\t\tNIST Cybersecurity ☐",
+      "COBIT ☐\tSANS 20 ☐\t\tDHS CRR ☐\t\tAustralian DSD ☐\tPCI DSS ☐",
+      "HIPAA\t☐\tHITRUST CSF ☐\tNERC CIP ☐\t\tISO 27032 ☐\t\tISACA audit and assurance ☐",
+      "NERC ☐\tITAF ☐\t\t\tCOSO ☐\t\tISF ☐                \tOther: __________________"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 5,
+        "data": [
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Findings",
+            "Findings",
+            "Findings",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Compliant",
+            "Minor Nonconformity",
+            "Major Nonconformity",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "6.1.1",
+            "1",
+            "Is your organization following one or more best practices from an IT, information security or cybersecurity framework?",
+            "",
+            "☐",
+            "☐",
+            "",
+            ""
+          ],
+          [
+            "6.1.2",
+            "2",
+            "Is your organization certified on a specific cybersecurity framework? If not, do you consider this approach will be useful to your business?",
+            "☐",
+            "☐",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "43.33%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Checklists\\Cybersecurity Audit Checklist_CSAM-Governance_2.1.1.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Cybersecurity Audit Checklist: CSAM-Governance",
+      "Domain: 2-Governance and Strategy"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 13,
+        "data": [
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Findings",
+            "Findings",
+            "Findings",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Compliant",
+            "Minor Nonconformity",
+            "Major Nonconformity",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "2.1.1",
+            "1",
+            "Is there a valid metric framework in place?",
+            "",
+            ""
+          ],
+          [
+            "2.1.2",
+            "2",
+            "Are the roles and responsibilities for each line of defense clearly described?",
+            "",
+            ""
+          ],
+          [
+            "2.1.4",
+            "3",
+            "The organization has defined a taxonomy for cybersecurity risks?",
+            "",
+            ""
+          ],
+          [
+            "2.1.2",
+            "4",
+            "Have the organization clearly defined responsibilities to support cybersecurity governance?",
+            "",
+            ""
+          ],
+          [
+            "2.1.4",
+            "5",
+            "Management actions are in accordance with the organization’s governance?",
+            "",
+            ""
+          ],
+          [
+            "2.1.2",
+            "6",
+            "Do staff support the organization’s strategy and objectives?",
+            "",
+            ""
+          ],
+          [
+            "2.1.3",
+            "7",
+            "Does management encourage periodical cybersecurity reviews?",
+            "",
+            ""
+          ],
+          [
+            "2.1.4",
+            "8",
+            "Are the external contracting practices evaluated based on the organization’s strategies and objectives?",
+            "",
+            ""
+          ],
+          [
+            "2.1.1",
+            "9",
+            "Do the organization’s policies, standards and procedures support the governance and strategy?",
+            "",
+            ""
+          ],
+          [
+            "2.1.5",
+            "10",
+            "Are the cybersecurity risk management practices properly managed?",
+            "",
+            ""
+          ],
+          [
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "20%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Checklists\\Cybersecurity Audit Checklist_CSAM-Legal & Compliance_3.1.1.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Cybersecurity Audit Checklist: CSAM-Legal and Compliance",
+      "Domain: 3-Legal and Compliance"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 9,
+        "data": [
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Findings",
+            "Findings",
+            "Findings",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Compliant",
+            "Minor Nonconformity",
+            "Major Nonconformity",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "3.1.1",
+            "1",
+            "The organization is complying with statutory, regulatory and contractual requirements?",
+            "",
+            ""
+          ],
+          [
+            "3.1.2",
+            "2",
+            "What legislations are applicable to your institution?",
+            "",
+            ""
+          ],
+          [
+            "3.1.3",
+            "3",
+            "What are the measures to protect your business records?",
+            "",
+            ""
+          ],
+          [
+            "3.1.4",
+            "4",
+            "Provide proof of protection controls for data and privacy of personal information",
+            "",
+            ""
+          ],
+          [
+            "3.1.5",
+            "5",
+            "List controls to avoid misuse of information and premises",
+            "",
+            ""
+          ],
+          [
+            "3.1.6",
+            "6",
+            "What methodologies of cybersecurity frameworks are you following?",
+            "",
+            "0.8"
+          ],
+          [
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "96.67%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Checklists\\Cybersecurity Audit Checklist_CSAM-Strategy_2.2.1.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Cybersecurity Audit Checklist: CSAM-Strategy",
+      "Domain: 2-Governance and Strategy"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 13,
+        "data": [
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Findings",
+            "Findings",
+            "Findings",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Compliant",
+            "Minor Nonconformity",
+            "Major Nonconformity",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "2.2.1",
+            "1",
+            "The organization has established a cybersecurity policy?",
+            "",
+            ""
+          ],
+          [
+            "2.2.2",
+            "2",
+            "Is the organization implementing a cybersecurity strategy aligned with IT and InfoSec strategies?",
+            "",
+            ""
+          ],
+          [
+            "2.2.2",
+            "3",
+            "The scope of the cybersecurity strategy reflects the size and the sector/industry of the organization?",
+            "",
+            ""
+          ],
+          [
+            "2.2.1",
+            "4",
+            "Is the cybersecurity strategy aligned with the organization governance?",
+            "",
+            ""
+          ],
+          [
+            "2.2.1",
+            "5",
+            "Is the cybersecurity strategy linked to other relevant organizational policies?",
+            "",
+            ""
+          ],
+          [
+            "2.2.5",
+            "6",
+            "Has the organization defined strategic, tactical and operational plans for cybersecurity initiatives?",
+            "",
+            "0.2"
+          ],
+          [
+            "2.2.4",
+            "7",
+            "The organization encourages monitoring and reporting of preventive, detective and corrective measures",
+            "",
+            ""
+          ],
+          [
+            "2.2.1",
+            "8",
+            "Do you ensure that cybersecurity is incorporated with the organization’s values and objectives?",
+            "",
+            ""
+          ],
+          [
+            "2.2.1",
+            "9",
+            "Does your organization adopt cybersecurity governance rules?",
+            "",
+            ""
+          ],
+          [
+            "2.2.3",
+            "10",
+            "Does cybersecurity governance include continual improvement practices and progress monitoring?",
+            "",
+            ""
+          ],
+          [
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "20.2%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Checklists\\Cybersecurity Audit Checklist_Cyber Risks_5.1.1.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Cybersecurity Audit Checklist: CSAM-Cyber Risks",
+      "Domain: 5-Cyber Risks"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 13,
+        "data": [
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Findings",
+            "Findings",
+            "Findings",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Compliant",
+            "Minor Nonconformity",
+            "Major Nonconformity",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "5.1.1",
+            "1",
+            "Does the organization define risk scope and boundaries?",
+            "",
+            ""
+          ],
+          [
+            "5.1.1",
+            "2",
+            "What criteria is used to assess cyber risks?",
+            "",
+            "0.5"
+          ],
+          [
+            "5.1.1",
+            "3",
+            "What methodology is used to deal with identified risks?",
+            "",
+            ""
+          ],
+          [
+            "5.1.3",
+            "4",
+            "How do you manage residual risks?",
+            "",
+            ""
+          ],
+          [
+            "5.1.4",
+            "5",
+            "What procedures are in place to manage risk acceptance?",
+            "",
+            ""
+          ],
+          [
+            "5.1.1",
+            "6",
+            "Are there any risk communication and consultation processes?",
+            "",
+            ""
+          ],
+          [
+            "5.1.1",
+            "7",
+            "Do you have procedures for risk monitoring?",
+            "",
+            ""
+          ],
+          [
+            "5.1.1",
+            "8",
+            "How often do you review your risk management processes?",
+            "",
+            "0.5"
+          ],
+          [
+            "5.1.2",
+            "9",
+            "What criteria was used to define your cyber asset classification?",
+            "",
+            ""
+          ],
+          [
+            "5.1.5",
+            "10",
+            "What are the goals and objectives of your cyber risk management?",
+            "",
+            ""
+          ],
+          [
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "60%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Checklists\\Cybersecurity Audit Checklist_Evolving Technologies_16.1.1.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Cybersecurity Audit Checklist: CSAM-Evolving Technologies",
+      "Domain: 16- Evolving Technologies"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 13,
+        "data": [
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Findings",
+            "Findings",
+            "Findings",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Compliant",
+            "Minor Nonconformity",
+            "Major Nonconformity",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "16.1.1",
+            "1",
+            "Do you consider security when buying new assets for your organization?",
+            "",
+            ""
+          ],
+          [
+            "16.1.1",
+            "2",
+            "Do you evaluate cybersecurity matters with external stakeholders, outsourcing companies and vendors?",
+            "",
+            ""
+          ],
+          [
+            "16.1.4",
+            "3",
+            "Do you follow a specific procedure for acquiring/hiring new security technologies, products or services?",
+            "",
+            ""
+          ],
+          [
+            "16.1.4",
+            "4",
+            "What measures do you adopt when implementing new digital technologies?",
+            "",
+            ""
+          ],
+          [
+            "16.1.4",
+            "5",
+            "Do you have a policy to manage mobile technology vulnerabilities, threats and risks?",
+            "",
+            "0.9"
+          ],
+          [
+            "16.1.4",
+            "6",
+            "Do you encourage a Bring-Your-Own-Device (BYOD) policy at your workplace?",
+            "",
+            ""
+          ],
+          [
+            "16.1.5",
+            "7",
+            "Do you allow telework, work from home and digital collaborations?",
+            "",
+            ""
+          ],
+          [
+            "16.1.4",
+            "8",
+            "Do you manage any kind of cloud computing?",
+            "",
+            ""
+          ],
+          [
+            "16.1.4",
+            "9",
+            "Have you enforced policies to hardening security for social networks?",
+            "",
+            ""
+          ],
+          [
+            "16.1.4",
+            "10",
+            "Do you assess associated cybersecurity issues, vulnerabilities and risks when acquiring a new technology?",
+            "",
+            ""
+          ],
+          [
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "99%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Checklists\\Cybersecurity Audit Checklist_Incident Management_11.1.1.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Cybersecurity Audit Checklist: CSAM-Incident Management",
+      "Domain: 11-Incident Management"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 13,
+        "data": [
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Findings",
+            "Findings",
+            "Findings",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "Clause",
+            "No.",
+            "Checklist Questions",
+            "Compliant",
+            "Minor Nonconformity",
+            "Major Nonconformity",
+            "Supporting Evidence",
+            "Comments"
+          ],
+          [
+            "11.1.1",
+            "1",
+            "Do you have a cybersecurity incident response plan in place?",
+            "",
+            ""
+          ],
+          [
+            "11.1.5",
+            "2",
+            "Have you implemented processes for detection, identification, analysis and response to cybersecurity incidents?",
+            "",
+            ""
+          ],
+          [
+            "11.1.2",
+            "3",
+            "Have you established escalation and communication processes to handle incidents?",
+            "",
+            ""
+          ],
+          [
+            "11.1.4",
+            "4",
+            "Do you have formal plans to respond and document cybersecurity breaches?",
+            "",
+            ""
+          ],
+          [
+            "11.1.2",
+            "5",
+            "Have you developed processes to communicate with internal parties and external stakeholders in case of a security incident?",
+            "",
+            ""
+          ],
+          [
+            "11.1.1",
+            "6",
+            "Do you have a plan to organize and train teams to respond to cybersecurity incidents?",
+            "",
+            ""
+          ],
+          [
+            "11.1.5",
+            "7",
+            "Do your conduct continuous reviews to your incident handling processes?",
+            "",
+            ""
+          ],
+          [
+            "11.1.5",
+            "8",
+            "Do you keep record of all cybersecurity incidents?",
+            "",
+            ""
+          ],
+          [
+            "11.1.5",
+            "9",
+            "Do you identify lessons learned and review incident response handling?",
+            "",
+            ""
+          ],
+          [
+            "11.1.1",
+            "10",
+            "Have you categorized cybersecurity and reporting time frames for your organization?",
+            "",
+            ""
+          ],
+          [
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "Total",
+            "20%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\fm5rfj368s-1\\Table B3.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "The general evaluation of the multiple cybersecurity domains is contained in Table B3."
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 44,
+        "data": [
+          [
+            "Table B3- Multiple Cybersecurity domain ratings",
+            "Table B3- Multiple Cybersecurity domain ratings",
+            "Table B3- Multiple Cybersecurity domain ratings",
+            "Table B3- Multiple Cybersecurity domain ratings"
+          ],
+          [
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)"
+          ],
+          [
+            "Domain",
+            "2-Governance and Strategy",
+            "2-Governance and Strategy",
+            "2-Governance and Strategy"
+          ],
+          [
+            "Control Evaluation",
+            "Ratings",
+            "Ratings",
+            "Score"
+          ],
+          [
+            "",
+            "Immature",
+            ""
+          ],
+          [
+            "",
+            "Developing",
+            "35%"
+          ],
+          [
+            "",
+            "Mature",
+            ""
+          ],
+          [
+            "",
+            "Advanced",
+            ""
+          ],
+          [
+            "Domain",
+            "3-Legal and Compliance",
+            "3-Legal and Compliance",
+            "3-Legal and Compliance"
+          ],
+          [
+            "",
+            "Ratings",
+            "Ratings",
+            "Score"
+          ],
+          [
+            "",
+            "Immature",
+            ""
+          ],
+          [
+            "",
+            "Developing",
+            ""
+          ],
+          [
+            "",
+            "Mature",
+            "90%"
+          ],
+          [
+            "",
+            "Advanced",
+            ""
+          ],
+          [
+            "Domain",
+            "5-Cyber Risks",
+            "5-Cyber Risks",
+            "5-Cyber Risks"
+          ],
+          [
+            "",
+            "Ratings",
+            "Ratings",
+            "Score"
+          ],
+          [
+            "",
+            "Immature",
+            ""
+          ],
+          [
+            "",
+            "Developing",
+            "60%"
+          ],
+          [
+            "",
+            "Mature",
+            ""
+          ],
+          [
+            "",
+            "Advanced",
+            ""
+          ],
+          [
+            "Domain",
+            "6-Frameworks and Regulations",
+            "6-Frameworks and Regulations",
+            "6-Frameworks and Regulations"
+          ],
+          [
+            "",
+            "Ratings",
+            "Ratings",
+            "Score"
+          ],
+          [
+            "",
+            "Immature",
+            "30%"
+          ],
+          [
+            "",
+            "Developing",
+            ""
+          ],
+          [
+            "",
+            "Mature",
+            ""
+          ],
+          [
+            "",
+            "Advanced",
+            ""
+          ],
+          [
+            "Domain",
+            "11-Incident Management",
+            "11-Incident Management",
+            "11-Incident Management"
+          ],
+          [
+            "",
+            "Ratings",
+            "Ratings",
+            "Score"
+          ],
+          [
+            "",
+            "Immature",
+            "10%"
+          ],
+          [
+            "",
+            "Developing",
+            ""
+          ],
+          [
+            "",
+            "Mature",
+            ""
+          ],
+          [
+            "",
+            "Advanced",
+            ""
+          ],
+          [
+            "Domain",
+            "14-Cyber Insurance",
+            "14-Cyber Insurance",
+            "14-Cyber Insurance"
+          ],
+          [
+            "",
+            "Ratings",
+            "",
+            "Score"
+          ],
+          [
+            "",
+            "Immature",
+            ""
+          ],
+          [
+            "",
+            "Developing",
+            ""
+          ],
+          [
+            "",
+            "Mature",
+            "90%"
+          ],
+          [
+            "",
+            "Advanced",
+            ""
+          ],
+          [
+            "Domain",
+            "16-Evolving Technologies",
+            "16-Evolving Technologies",
+            "16-Evolving Technologies"
+          ],
+          [
+            "",
+            "Ratings",
+            "",
+            "Score"
+          ],
+          [
+            "",
+            "Immature",
+            ""
+          ],
+          [
+            "",
+            "Developing",
+            ""
+          ],
+          [
+            "",
+            "Mature",
+            ""
+          ],
+          [
+            "",
+            "Advanced",
+            "100%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "data\\raw\\csam\\kym459cj6h-1\\CSAM_Multiple Cybersecurity domain score.docx",
+    "type": "WORD",
+    "paragraphs": [
+      "Multiple Cybersecurity domain score"
+    ],
+    "tables": [
+      {
+        "table_index": 0,
+        "rows": 21,
+        "data": [
+          [
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)",
+            "Cybersecurity Audit Model (CSAM)"
+          ],
+          [
+            "No.",
+            "Domain",
+            "Ratings",
+            "Ratings",
+            "Ratings",
+            "Ratings",
+            "Score"
+          ],
+          [
+            "No.",
+            "Domain",
+            "I",
+            "D",
+            "M",
+            "A",
+            "Score"
+          ],
+          [
+            "2",
+            "Governance and Strategy",
+            "42%"
+          ],
+          [
+            "3",
+            "Legal and Compliance",
+            "100%"
+          ],
+          [
+            "4",
+            "Cyber Assets",
+            "80%"
+          ],
+          [
+            "5",
+            "Cyber Risks",
+            "70%"
+          ],
+          [
+            "6",
+            "Frameworks and Regulations",
+            "90%"
+          ],
+          [
+            "7",
+            "Architecture and Networks",
+            "80%"
+          ],
+          [
+            "8",
+            "Information, Systems and Applications",
+            "87%"
+          ],
+          [
+            "9",
+            "Vulnerability Identification",
+            "100%"
+          ],
+          [
+            "10",
+            "Threat Intelligence",
+            "95%"
+          ],
+          [
+            "11",
+            "Incident Management",
+            "92%"
+          ],
+          [
+            "12",
+            "Digital Forensics",
+            "85%"
+          ],
+          [
+            "13",
+            "Awareness Education",
+            "95%"
+          ],
+          [
+            "14",
+            "Cyber Insurance",
+            "85%"
+          ],
+          [
+            "15",
+            "Active Cyber Defense",
+            "60%"
+          ],
+          [
+            "16",
+            "Evolving Technologies",
+            "80%"
+          ],
+          [
+            "17",
+            "Disaster Recovery",
+            "89%"
+          ],
+          [
+            "18",
+            "Personnel",
+            "85%"
+          ],
+          [
+            "Final Cybersecurity Maturity Rating",
+            "Final Cybersecurity Maturity Rating",
+            "83%"
+          ]
+        ]
+      }
+    ]
+  }
+]

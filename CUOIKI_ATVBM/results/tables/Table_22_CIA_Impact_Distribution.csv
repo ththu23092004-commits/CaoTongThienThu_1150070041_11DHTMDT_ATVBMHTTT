@@ -1,0 +1,13 @@
+﻿attribute,impact_value,records
+Confidentiality,H,282811
+Confidentiality,N,161793
+Confidentiality,L,77964
+Confidentiality,NOT_REPORTED,1
+Integrity,H,244152
+Integrity,N,200833
+Integrity,L,77583
+Integrity,NOT_REPORTED,1
+Availability,H,314880
+Availability,N,158398
+Availability,L,49290
+Availability,NOT_REPORTED,1

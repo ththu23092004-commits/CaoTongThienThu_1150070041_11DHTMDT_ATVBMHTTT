@@ -1,0 +1,5 @@
+﻿source_file,root_keys,results,observations,risks,findings,reviewed_controls,assessment_assets,unique_control_ids,inspection_status
+ifa_assessment-results-example-min.json,"uuid, metadata, import-ap, local-definitions, results",1,2,1,1,1,0,1,READ_OK
+ifa_assessment-results-example.json,"uuid, metadata, import-ap, local-definitions, results",1,2,1,1,1,0,1,READ_OK
+ifa_assessment-results-min.json,"uuid, metadata, import-ap, local-definitions, results, back-matter",1,2,1,1,1,0,1,READ_OK
+ifa_assessment-results.json,"uuid, metadata, import-ap, local-definitions, results, back-matter",1,2,1,1,1,0,1,READ_OK

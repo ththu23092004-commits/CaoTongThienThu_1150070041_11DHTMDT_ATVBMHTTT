@@ -1,0 +1,13 @@
+﻿process_code,process_name,candidate_count,preferred_candidates,decision,reason,review_basis,expert_validation
+SP.2,Cybersecurity Planning,5,GV.OV-01; GV.OV-02,NEEDS_REVIEW,Strategic planning alignment; candidates do not fully cover annual planning and budgeting.,Preliminary manual semantic assessment,NOT_PERFORMED
+SP.3,Cybersecurity Management System (CSMS) Review,5,GV.OV-03,NEEDS_REVIEW,"Related to cybersecurity performance evaluation, but scope is narrower than CSMS review.",Preliminary manual semantic assessment,NOT_PERFORMED
+SP.6,Cybersecurity Reporting,5,GV.OV-03,NEEDS_REVIEW,Related to performance evaluation but does not explicitly cover executive reporting.,Preliminary manual semantic assessment,NOT_PERFORMED
+TP.6,Technology Assets Security Records,5,,REJECT,Candidates do not directly represent asset ownership and security inventory maintenance.,Preliminary manual semantic assessment,NOT_PERFORMED
+TP.7,Acquisition Management of Security Products/Services,5,ID.RA-09; ID.RA-10; GV.SC-07,NEEDS_REVIEW,Related to acquisition and supplier assessment but incomplete for security product acquisition management.,Preliminary manual semantic assessment,NOT_PERFORMED
+TP.9,Cybersecurity Audits,5,ID.IM-02,NEEDS_REVIEW,Related to security tests but does not fully cover audit and control effectiveness.,Preliminary manual semantic assessment,NOT_PERFORMED
+OP.3,Malware Protection,5,,REJECT,Candidates do not directly represent malware prevention and protection.,Preliminary manual semantic assessment,NOT_PERFORMED
+OP.7,Network Zoning,5,ID.AM-03; DE.CM-01,NEEDS_REVIEW,Related to network flows and monitoring but incomplete for network zoning and firewall validation.,Preliminary manual semantic assessment,NOT_PERFORMED
+OP.10,Media Sanitisation,5,,REJECT,Candidates do not directly represent secure media sanitization.,Preliminary manual semantic assessment,NOT_PERFORMED
+OP.11,System Hardening,5,PR.PS-01,NEEDS_REVIEW,Configuration management is relevant but does not fully establish system hardening.,Preliminary manual semantic assessment,NOT_PERFORMED
+OP.14,Personnel Administration,5,,REJECT,Candidates do not represent personnel background checks and personnel administration.,Preliminary manual semantic assessment,NOT_PERFORMED
+OP.15,Certificate Administration,5,PR.PS-02; PR.PS-03,NEEDS_REVIEW,Related to software and hardware lifecycle but not certificate lifecycle administration.,Preliminary manual semantic assessment,NOT_PERFORMED

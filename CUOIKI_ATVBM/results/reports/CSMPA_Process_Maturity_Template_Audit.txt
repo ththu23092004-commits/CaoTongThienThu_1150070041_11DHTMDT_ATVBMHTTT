@@ -1,0 +1,22 @@
+CSMPA PROCESS MATURITY TEMPLATE AUDIT
+=================================================================
+Total processes: 36
+Strategic: 6
+Tactical: 11
+Operational: 19
+
+ASSESSMENT INPUT STATUS
+PM entered: 0
+PW entered: 0
+Assessor entered: 0
+Evidence entered: 0
+
+STATUS: TEMPLATE_READY_PENDING_REAL_ASSESSMENT
+
+IMPORTANT:
+- Delphi median is preserved as published evidence.
+- Delphi median is NOT substituted for PM.
+- PW is NOT automatically assigned.
+- No maturity scores were fabricated.
+
+Output: D:\AnToanvaBaoMat_Huynh_\CUOIKI_ATVBM\data\processed\CSMPA_process_maturity_assessor_template.csv

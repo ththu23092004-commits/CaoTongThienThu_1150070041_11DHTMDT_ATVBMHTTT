@@ -1,0 +1,1217 @@
+﻿standard,id,title,type,parent
+NIST_SP800_53,ac,Access Control,group,
+NIST_SP800_53,ac-1,Policy and Procedures,base_control,ac
+NIST_SP800_53,ac-2,Account Management,base_control,ac
+NIST_SP800_53,ac-2.1,Automated System Account Management,enhancement,ac-2
+NIST_SP800_53,ac-2.2,Automated Temporary and Emergency Account Management,enhancement,ac-2
+NIST_SP800_53,ac-2.3,Disable Accounts,enhancement,ac-2
+NIST_SP800_53,ac-2.4,Automated Audit Actions,enhancement,ac-2
+NIST_SP800_53,ac-2.5,Inactivity Logout,enhancement,ac-2
+NIST_SP800_53,ac-2.6,Dynamic Privilege Management,enhancement,ac-2
+NIST_SP800_53,ac-2.7,Privileged User Accounts,enhancement,ac-2
+NIST_SP800_53,ac-2.8,Dynamic Account Management,enhancement,ac-2
+NIST_SP800_53,ac-2.9,Restrictions on Use of Shared and Group Accounts,enhancement,ac-2
+NIST_SP800_53,ac-2.10,Shared and Group Account Credential Change,enhancement,ac-2
+NIST_SP800_53,ac-2.11,Usage Conditions,enhancement,ac-2
+NIST_SP800_53,ac-2.12,Account Monitoring for Atypical Usage,enhancement,ac-2
+NIST_SP800_53,ac-2.13,Disable Accounts for High-risk Individuals,enhancement,ac-2
+NIST_SP800_53,ac-3,Access Enforcement,base_control,ac
+NIST_SP800_53,ac-3.1,Restricted Access to Privileged Functions,enhancement,ac-3
+NIST_SP800_53,ac-3.2,Dual Authorization,enhancement,ac-3
+NIST_SP800_53,ac-3.3,Mandatory Access Control,enhancement,ac-3
+NIST_SP800_53,ac-3.4,Discretionary Access Control,enhancement,ac-3
+NIST_SP800_53,ac-3.5,Security-relevant Information,enhancement,ac-3
+NIST_SP800_53,ac-3.6,Protection of User and System Information,enhancement,ac-3
+NIST_SP800_53,ac-3.7,Role-based Access Control,enhancement,ac-3
+NIST_SP800_53,ac-3.8,Revocation of Access Authorizations,enhancement,ac-3
+NIST_SP800_53,ac-3.9,Controlled Release,enhancement,ac-3
+NIST_SP800_53,ac-3.10,Audited Override of Access Control Mechanisms,enhancement,ac-3
+NIST_SP800_53,ac-3.11,Restrict Access to Specific Information Types,enhancement,ac-3
+NIST_SP800_53,ac-3.12,Assert and Enforce Application Access,enhancement,ac-3
+NIST_SP800_53,ac-3.13,Attribute-based Access Control,enhancement,ac-3
+NIST_SP800_53,ac-3.14,Individual Access,enhancement,ac-3
+NIST_SP800_53,ac-3.15,Discretionary and Mandatory Access Control,enhancement,ac-3
+NIST_SP800_53,ac-4,Information Flow Enforcement,base_control,ac
+NIST_SP800_53,ac-4.1,Object Security and Privacy Attributes,enhancement,ac-4
+NIST_SP800_53,ac-4.2,Processing Domains,enhancement,ac-4
+NIST_SP800_53,ac-4.3,Dynamic Information Flow Control,enhancement,ac-4
+NIST_SP800_53,ac-4.4,Flow Control of Encrypted Information,enhancement,ac-4
+NIST_SP800_53,ac-4.5,Embedded Data Types,enhancement,ac-4
+NIST_SP800_53,ac-4.6,Metadata,enhancement,ac-4
+NIST_SP800_53,ac-4.7,One-way Flow Mechanisms,enhancement,ac-4
+NIST_SP800_53,ac-4.8,Security and Privacy Policy Filters,enhancement,ac-4
+NIST_SP800_53,ac-4.9,Human Reviews,enhancement,ac-4
+NIST_SP800_53,ac-4.10,Enable and Disable Security or Privacy Policy Filters,enhancement,ac-4
+NIST_SP800_53,ac-4.11,Configuration of Security or Privacy Policy Filters,enhancement,ac-4
+NIST_SP800_53,ac-4.12,Data Type Identifiers,enhancement,ac-4
+NIST_SP800_53,ac-4.13,Decomposition into Policy-relevant Subcomponents,enhancement,ac-4
+NIST_SP800_53,ac-4.14,Security or Privacy Policy Filter Constraints,enhancement,ac-4
+NIST_SP800_53,ac-4.15,Detection of Unsanctioned Information,enhancement,ac-4
+NIST_SP800_53,ac-4.16,Information Transfers on Interconnected Systems,enhancement,ac-4
+NIST_SP800_53,ac-4.17,Domain Authentication,enhancement,ac-4
+NIST_SP800_53,ac-4.18,Security Attribute Binding,enhancement,ac-4
+NIST_SP800_53,ac-4.19,Validation of Metadata,enhancement,ac-4
+NIST_SP800_53,ac-4.20,Approved Solutions,enhancement,ac-4
+NIST_SP800_53,ac-4.21,Physical or Logical Separation of Information Flows,enhancement,ac-4
+NIST_SP800_53,ac-4.22,Access Only,enhancement,ac-4
+NIST_SP800_53,ac-4.23,Modify Non-releasable Information,enhancement,ac-4
+NIST_SP800_53,ac-4.24,Internal Normalized Format,enhancement,ac-4
+NIST_SP800_53,ac-4.25,Data Sanitization,enhancement,ac-4
+NIST_SP800_53,ac-4.26,Audit Filtering Actions,enhancement,ac-4
+NIST_SP800_53,ac-4.27,Redundant/Independent Filtering Mechanisms,enhancement,ac-4
+NIST_SP800_53,ac-4.28,Linear Filter Pipelines,enhancement,ac-4
+NIST_SP800_53,ac-4.29,Filter Orchestration Engines,enhancement,ac-4
+NIST_SP800_53,ac-4.30,Filter Mechanisms Using Multiple Processes,enhancement,ac-4
+NIST_SP800_53,ac-4.31,Failed Content Transfer Prevention,enhancement,ac-4
+NIST_SP800_53,ac-4.32,Process Requirements for Information Transfer,enhancement,ac-4
+NIST_SP800_53,ac-5,Separation of Duties,base_control,ac
+NIST_SP800_53,ac-6,Least Privilege,base_control,ac
+NIST_SP800_53,ac-6.1,Authorize Access to Security Functions,enhancement,ac-6
+NIST_SP800_53,ac-6.2,Non-privileged Access for Nonsecurity Functions,enhancement,ac-6
+NIST_SP800_53,ac-6.3,Network Access to Privileged Commands,enhancement,ac-6
+NIST_SP800_53,ac-6.4,Separate Processing Domains,enhancement,ac-6
+NIST_SP800_53,ac-6.5,Privileged Accounts,enhancement,ac-6
+NIST_SP800_53,ac-6.6,Privileged Access by Non-organizational Users,enhancement,ac-6
+NIST_SP800_53,ac-6.7,Review of User Privileges,enhancement,ac-6
+NIST_SP800_53,ac-6.8,Privilege Levels for Code Execution,enhancement,ac-6
+NIST_SP800_53,ac-6.9,Log Use of Privileged Functions,enhancement,ac-6
+NIST_SP800_53,ac-6.10,Prohibit Non-privileged Users from Executing Privileged Functions,enhancement,ac-6
+NIST_SP800_53,ac-7,Unsuccessful Logon Attempts,base_control,ac
+NIST_SP800_53,ac-7.1,Automatic Account Lock,enhancement,ac-7
+NIST_SP800_53,ac-7.2,Purge or Wipe Mobile Device,enhancement,ac-7
+NIST_SP800_53,ac-7.3,Biometric Attempt Limiting,enhancement,ac-7
+NIST_SP800_53,ac-7.4,Use of Alternate Authentication Factor,enhancement,ac-7
+NIST_SP800_53,ac-8,System Use Notification,base_control,ac
+NIST_SP800_53,ac-9,Previous Logon Notification,base_control,ac
+NIST_SP800_53,ac-9.1,Unsuccessful Logons,enhancement,ac-9
+NIST_SP800_53,ac-9.2,Successful and Unsuccessful Logons,enhancement,ac-9
+NIST_SP800_53,ac-9.3,Notification of Account Changes,enhancement,ac-9
+NIST_SP800_53,ac-9.4,Additional Logon Information,enhancement,ac-9
+NIST_SP800_53,ac-10,Concurrent Session Control,base_control,ac
+NIST_SP800_53,ac-11,Device Lock,base_control,ac
+NIST_SP800_53,ac-11.1,Pattern-hiding Displays,enhancement,ac-11
+NIST_SP800_53,ac-12,Session Termination,base_control,ac
+NIST_SP800_53,ac-12.1,User-initiated Logouts,enhancement,ac-12
+NIST_SP800_53,ac-12.2,Termination Message,enhancement,ac-12
+NIST_SP800_53,ac-12.3,Timeout Warning Message,enhancement,ac-12
+NIST_SP800_53,ac-13,Supervision and Review — Access Control,base_control,ac
+NIST_SP800_53,ac-14,Permitted Actions Without Identification or Authentication,base_control,ac
+NIST_SP800_53,ac-14.1,Necessary Uses,enhancement,ac-14
+NIST_SP800_53,ac-15,Automated Marking,base_control,ac
+NIST_SP800_53,ac-16,Security and Privacy Attributes,base_control,ac
+NIST_SP800_53,ac-16.1,Dynamic Attribute Association,enhancement,ac-16
+NIST_SP800_53,ac-16.2,Attribute Value Changes by Authorized Individuals,enhancement,ac-16
+NIST_SP800_53,ac-16.3,Maintenance of Attribute Associations by System,enhancement,ac-16
+NIST_SP800_53,ac-16.4,Association of Attributes by Authorized Individuals,enhancement,ac-16
+NIST_SP800_53,ac-16.5,Attribute Displays on Objects to Be Output,enhancement,ac-16
+NIST_SP800_53,ac-16.6,Maintenance of Attribute Association,enhancement,ac-16
+NIST_SP800_53,ac-16.7,Consistent Attribute Interpretation,enhancement,ac-16
+NIST_SP800_53,ac-16.8,Association Techniques and Technologies,enhancement,ac-16
+NIST_SP800_53,ac-16.9,Attribute Reassignment — Regrading Mechanisms,enhancement,ac-16
+NIST_SP800_53,ac-16.10,Attribute Configuration by Authorized Individuals,enhancement,ac-16
+NIST_SP800_53,ac-17,Remote Access,base_control,ac
+NIST_SP800_53,ac-17.1,Monitoring and Control,enhancement,ac-17
+NIST_SP800_53,ac-17.2,Protection of Confidentiality and Integrity Using Encryption,enhancement,ac-17
+NIST_SP800_53,ac-17.3,Managed Access Control Points,enhancement,ac-17
+NIST_SP800_53,ac-17.4,Privileged Commands and Access,enhancement,ac-17
+NIST_SP800_53,ac-17.5,Monitoring for Unauthorized Connections,enhancement,ac-17
+NIST_SP800_53,ac-17.6,Protection of Mechanism Information,enhancement,ac-17
+NIST_SP800_53,ac-17.7,Additional Protection for Security Function Access,enhancement,ac-17
+NIST_SP800_53,ac-17.8,Disable Nonsecure Network Protocols,enhancement,ac-17
+NIST_SP800_53,ac-17.9,Disconnect or Disable Access,enhancement,ac-17
+NIST_SP800_53,ac-17.10,Authenticate Remote Commands,enhancement,ac-17
+NIST_SP800_53,ac-18,Wireless Access,base_control,ac
+NIST_SP800_53,ac-18.1,Authentication and Encryption,enhancement,ac-18
+NIST_SP800_53,ac-18.2,Monitoring Unauthorized Connections,enhancement,ac-18
+NIST_SP800_53,ac-18.3,Disable Wireless Networking,enhancement,ac-18
+NIST_SP800_53,ac-18.4,Restrict Configurations by Users,enhancement,ac-18
+NIST_SP800_53,ac-18.5,Antennas and Transmission Power Levels,enhancement,ac-18
+NIST_SP800_53,ac-19,Access Control for Mobile Devices,base_control,ac
+NIST_SP800_53,ac-19.1,Use of Writable and Portable Storage Devices,enhancement,ac-19
+NIST_SP800_53,ac-19.2,Use of Personally Owned Portable Storage Devices,enhancement,ac-19
+NIST_SP800_53,ac-19.3,Use of Portable Storage Devices with No Identifiable Owner,enhancement,ac-19
+NIST_SP800_53,ac-19.4,Restrictions for Classified Information,enhancement,ac-19
+NIST_SP800_53,ac-19.5,Full Device or Container-based Encryption,enhancement,ac-19
+NIST_SP800_53,ac-20,Use of External Systems,base_control,ac
+NIST_SP800_53,ac-20.1,Limits on Authorized Use,enhancement,ac-20
+NIST_SP800_53,ac-20.2,Portable Storage Devices — Restricted Use,enhancement,ac-20
+NIST_SP800_53,ac-20.3,Non-organizationally Owned Systems — Restricted Use,enhancement,ac-20
+NIST_SP800_53,ac-20.4,Network Accessible Storage Devices — Prohibited Use,enhancement,ac-20
+NIST_SP800_53,ac-20.5,Portable Storage Devices — Prohibited Use,enhancement,ac-20
+NIST_SP800_53,ac-21,Information Sharing,base_control,ac
+NIST_SP800_53,ac-21.1,Automated Decision Support,enhancement,ac-21
+NIST_SP800_53,ac-21.2,Information Search and Retrieval,enhancement,ac-21
+NIST_SP800_53,ac-22,Publicly Accessible Content,base_control,ac
+NIST_SP800_53,ac-23,Data Mining Protection,base_control,ac
+NIST_SP800_53,ac-24,Access Control Decisions,base_control,ac
+NIST_SP800_53,ac-24.1,Transmit Access Authorization Information,enhancement,ac-24
+NIST_SP800_53,ac-24.2,No User or Process Identity,enhancement,ac-24
+NIST_SP800_53,ac-25,Reference Monitor,base_control,ac
+NIST_SP800_53,at,Awareness and Training,group,
+NIST_SP800_53,at-1,Policy and Procedures,base_control,at
+NIST_SP800_53,at-2,Literacy Training and Awareness,base_control,at
+NIST_SP800_53,at-2.1,Practical Exercises,enhancement,at-2
+NIST_SP800_53,at-2.2,Insider Threat,enhancement,at-2
+NIST_SP800_53,at-2.3,Social Engineering and Mining,enhancement,at-2
+NIST_SP800_53,at-2.4,Suspicious Communications and Anomalous System Behavior,enhancement,at-2
+NIST_SP800_53,at-2.5,Advanced Persistent Threat,enhancement,at-2
+NIST_SP800_53,at-2.6,Cyber Threat Environment,enhancement,at-2
+NIST_SP800_53,at-3,Role-based Training,base_control,at
+NIST_SP800_53,at-3.1,Environmental Controls,enhancement,at-3
+NIST_SP800_53,at-3.2,Physical Security Controls,enhancement,at-3
+NIST_SP800_53,at-3.3,Practical Exercises,enhancement,at-3
+NIST_SP800_53,at-3.4,Suspicious Communications and Anomalous System Behavior,enhancement,at-3
+NIST_SP800_53,at-3.5,Processing Personally Identifiable Information,enhancement,at-3
+NIST_SP800_53,at-4,Training Records,base_control,at
+NIST_SP800_53,at-5,Contacts with Security Groups and Associations,base_control,at
+NIST_SP800_53,at-6,Training Feedback,base_control,at
+NIST_SP800_53,au,Audit and Accountability,group,
+NIST_SP800_53,au-1,Policy and Procedures,base_control,au
+NIST_SP800_53,au-2,Event Logging,base_control,au
+NIST_SP800_53,au-2.1,Compilation of Audit Records from Multiple Sources,enhancement,au-2
+NIST_SP800_53,au-2.2,Selection of Audit Events by Component,enhancement,au-2
+NIST_SP800_53,au-2.3,Reviews and Updates,enhancement,au-2
+NIST_SP800_53,au-2.4,Privileged Functions,enhancement,au-2
+NIST_SP800_53,au-3,Content of Audit Records,base_control,au
+NIST_SP800_53,au-3.1,Additional Audit Information,enhancement,au-3
+NIST_SP800_53,au-3.2,Centralized Management of Planned Audit Record Content,enhancement,au-3
+NIST_SP800_53,au-3.3,Limit Personally Identifiable Information Elements,enhancement,au-3
+NIST_SP800_53,au-4,Audit Log Storage Capacity,base_control,au
+NIST_SP800_53,au-4.1,Transfer to Alternate Storage,enhancement,au-4
+NIST_SP800_53,au-5,Response to Audit Logging Process Failures,base_control,au
+NIST_SP800_53,au-5.1,Storage Capacity Warning,enhancement,au-5
+NIST_SP800_53,au-5.2,Real-time Alerts,enhancement,au-5
+NIST_SP800_53,au-5.3,Configurable Traffic Volume Thresholds,enhancement,au-5
+NIST_SP800_53,au-5.4,Shutdown on Failure,enhancement,au-5
+NIST_SP800_53,au-5.5,Alternate Audit Logging Capability,enhancement,au-5
+NIST_SP800_53,au-6,"Audit Record Review, Analysis, and Reporting",base_control,au
+NIST_SP800_53,au-6.1,Automated Process Integration,enhancement,au-6
+NIST_SP800_53,au-6.2,Automated Security Alerts,enhancement,au-6
+NIST_SP800_53,au-6.3,Correlate Audit Record Repositories,enhancement,au-6
+NIST_SP800_53,au-6.4,Central Review and Analysis,enhancement,au-6
+NIST_SP800_53,au-6.5,Integrated Analysis of Audit Records,enhancement,au-6
+NIST_SP800_53,au-6.6,Correlation with Physical Monitoring,enhancement,au-6
+NIST_SP800_53,au-6.7,Permitted Actions,enhancement,au-6
+NIST_SP800_53,au-6.8,Full Text Analysis of Privileged Commands,enhancement,au-6
+NIST_SP800_53,au-6.9,Correlation with Information from Nontechnical Sources,enhancement,au-6
+NIST_SP800_53,au-6.10,Audit Level Adjustment,enhancement,au-6
+NIST_SP800_53,au-7,Audit Record Reduction and Report Generation,base_control,au
+NIST_SP800_53,au-7.1,Automatic Processing,enhancement,au-7
+NIST_SP800_53,au-7.2,Automatic Sort and Search,enhancement,au-7
+NIST_SP800_53,au-8,Time Stamps,base_control,au
+NIST_SP800_53,au-8.1,Synchronization with Authoritative Time Source,enhancement,au-8
+NIST_SP800_53,au-8.2,Secondary Authoritative Time Source,enhancement,au-8
+NIST_SP800_53,au-9,Protection of Audit Information,base_control,au
+NIST_SP800_53,au-9.1,Hardware Write-once Media,enhancement,au-9
+NIST_SP800_53,au-9.2,Store on Separate Physical Systems or Components,enhancement,au-9
+NIST_SP800_53,au-9.3,Cryptographic Protection,enhancement,au-9
+NIST_SP800_53,au-9.4,Access by Subset of Privileged Users,enhancement,au-9
+NIST_SP800_53,au-9.5,Dual Authorization,enhancement,au-9
+NIST_SP800_53,au-9.6,Read-only Access,enhancement,au-9
+NIST_SP800_53,au-9.7,Store on Component with Different Operating System,enhancement,au-9
+NIST_SP800_53,au-10,Non-repudiation,base_control,au
+NIST_SP800_53,au-10.1,Association of Identities,enhancement,au-10
+NIST_SP800_53,au-10.2,Validate Binding of Information Producer Identity,enhancement,au-10
+NIST_SP800_53,au-10.3,Chain of Custody,enhancement,au-10
+NIST_SP800_53,au-10.4,Validate Binding of Information Reviewer Identity,enhancement,au-10
+NIST_SP800_53,au-10.5,Digital Signatures,enhancement,au-10
+NIST_SP800_53,au-11,Audit Record Retention,base_control,au
+NIST_SP800_53,au-11.1,Long-term Retrieval Capability,enhancement,au-11
+NIST_SP800_53,au-12,Audit Record Generation,base_control,au
+NIST_SP800_53,au-12.1,System-wide and Time-correlated Audit Trail,enhancement,au-12
+NIST_SP800_53,au-12.2,Standardized Formats,enhancement,au-12
+NIST_SP800_53,au-12.3,Changes by Authorized Individuals,enhancement,au-12
+NIST_SP800_53,au-12.4,Query Parameter Audits of Personally Identifiable Information,enhancement,au-12
+NIST_SP800_53,au-13,Monitoring for Information Disclosure,base_control,au
+NIST_SP800_53,au-13.1,Use of Automated Tools,enhancement,au-13
+NIST_SP800_53,au-13.2,Review of Monitored Sites,enhancement,au-13
+NIST_SP800_53,au-13.3,Unauthorized Replication of Information,enhancement,au-13
+NIST_SP800_53,au-14,Session Audit,base_control,au
+NIST_SP800_53,au-14.1,System Start-up,enhancement,au-14
+NIST_SP800_53,au-14.2,Capture and Record Content,enhancement,au-14
+NIST_SP800_53,au-14.3,Remote Viewing and Listening,enhancement,au-14
+NIST_SP800_53,au-15,Alternate Audit Logging Capability,base_control,au
+NIST_SP800_53,au-16,Cross-organizational Audit Logging,base_control,au
+NIST_SP800_53,au-16.1,Identity Preservation,enhancement,au-16
+NIST_SP800_53,au-16.2,Sharing of Audit Information,enhancement,au-16
+NIST_SP800_53,au-16.3,Disassociability,enhancement,au-16
+NIST_SP800_53,ca,"Assessment, Authorization, and Monitoring",group,
+NIST_SP800_53,ca-1,Policy and Procedures,base_control,ca
+NIST_SP800_53,ca-2,Control Assessments,base_control,ca
+NIST_SP800_53,ca-2.1,Independent Assessors,enhancement,ca-2
+NIST_SP800_53,ca-2.2,Specialized Assessments,enhancement,ca-2
+NIST_SP800_53,ca-2.3,Leveraging Results from External Organizations,enhancement,ca-2
+NIST_SP800_53,ca-3,Information Exchange,base_control,ca
+NIST_SP800_53,ca-3.1,Unclassified National Security System Connections,enhancement,ca-3
+NIST_SP800_53,ca-3.2,Classified National Security System Connections,enhancement,ca-3
+NIST_SP800_53,ca-3.3,Unclassified Non-national Security System Connections,enhancement,ca-3
+NIST_SP800_53,ca-3.4,Connections to Public Networks,enhancement,ca-3
+NIST_SP800_53,ca-3.5,Restrictions on External System Connections,enhancement,ca-3
+NIST_SP800_53,ca-3.6,Transfer Authorizations,enhancement,ca-3
+NIST_SP800_53,ca-3.7,Transitive Information Exchanges,enhancement,ca-3
+NIST_SP800_53,ca-4,Security Certification,base_control,ca
+NIST_SP800_53,ca-5,Plan of Action and Milestones,base_control,ca
+NIST_SP800_53,ca-5.1,Automation Support for Accuracy and Currency,enhancement,ca-5
+NIST_SP800_53,ca-6,Authorization,base_control,ca
+NIST_SP800_53,ca-6.1,Joint Authorization — Intra-organization,enhancement,ca-6
+NIST_SP800_53,ca-6.2,Joint Authorization — Inter-organization,enhancement,ca-6
+NIST_SP800_53,ca-7,Continuous Monitoring,base_control,ca
+NIST_SP800_53,ca-7.1,Independent Assessment,enhancement,ca-7
+NIST_SP800_53,ca-7.2,Types of Assessments,enhancement,ca-7
+NIST_SP800_53,ca-7.3,Trend Analyses,enhancement,ca-7
+NIST_SP800_53,ca-7.4,Risk Monitoring,enhancement,ca-7
+NIST_SP800_53,ca-7.5,Consistency Analysis,enhancement,ca-7
+NIST_SP800_53,ca-7.6,Automation Support for Monitoring,enhancement,ca-7
+NIST_SP800_53,ca-8,Penetration Testing,base_control,ca
+NIST_SP800_53,ca-8.1,Independent Penetration Testing Agent or Team,enhancement,ca-8
+NIST_SP800_53,ca-8.2,Red Team Exercises,enhancement,ca-8
+NIST_SP800_53,ca-8.3,Facility Penetration Testing,enhancement,ca-8
+NIST_SP800_53,ca-9,Internal System Connections,base_control,ca
+NIST_SP800_53,ca-9.1,Compliance Checks,enhancement,ca-9
+NIST_SP800_53,cm,Configuration Management,group,
+NIST_SP800_53,cm-1,Policy and Procedures,base_control,cm
+NIST_SP800_53,cm-2,Baseline Configuration,base_control,cm
+NIST_SP800_53,cm-2.1,Reviews and Updates,enhancement,cm-2
+NIST_SP800_53,cm-2.2,Automation Support for Accuracy and Currency,enhancement,cm-2
+NIST_SP800_53,cm-2.3,Retention of Previous Configurations,enhancement,cm-2
+NIST_SP800_53,cm-2.4,Unauthorized Software,enhancement,cm-2
+NIST_SP800_53,cm-2.5,Authorized Software,enhancement,cm-2
+NIST_SP800_53,cm-2.6,Development and Test Environments,enhancement,cm-2
+NIST_SP800_53,cm-2.7,Configure Systems and Components for High-risk Areas,enhancement,cm-2
+NIST_SP800_53,cm-3,Configuration Change Control,base_control,cm
+NIST_SP800_53,cm-3.1,"Automated Documentation, Notification, and Prohibition of Changes",enhancement,cm-3
+NIST_SP800_53,cm-3.2,"Testing, Validation, and Documentation of Changes",enhancement,cm-3
+NIST_SP800_53,cm-3.3,Automated Change Implementation,enhancement,cm-3
+NIST_SP800_53,cm-3.4,Security and Privacy Representatives,enhancement,cm-3
+NIST_SP800_53,cm-3.5,Automated Security Response,enhancement,cm-3
+NIST_SP800_53,cm-3.6,Cryptography Management,enhancement,cm-3
+NIST_SP800_53,cm-3.7,Review System Changes,enhancement,cm-3
+NIST_SP800_53,cm-3.8,Prevent or Restrict Configuration Changes,enhancement,cm-3
+NIST_SP800_53,cm-4,Impact Analyses,base_control,cm
+NIST_SP800_53,cm-4.1,Separate Test Environments,enhancement,cm-4
+NIST_SP800_53,cm-4.2,Verification of Controls,enhancement,cm-4
+NIST_SP800_53,cm-5,Access Restrictions for Change,base_control,cm
+NIST_SP800_53,cm-5.1,Automated Access Enforcement and Audit Records,enhancement,cm-5
+NIST_SP800_53,cm-5.2,Review System Changes,enhancement,cm-5
+NIST_SP800_53,cm-5.3,Signed Components,enhancement,cm-5
+NIST_SP800_53,cm-5.4,Dual Authorization,enhancement,cm-5
+NIST_SP800_53,cm-5.5,Privilege Limitation for Production and Operation,enhancement,cm-5
+NIST_SP800_53,cm-5.6,Limit Library Privileges,enhancement,cm-5
+NIST_SP800_53,cm-5.7,Automatic Implementation of Security Safeguards,enhancement,cm-5
+NIST_SP800_53,cm-6,Configuration Settings,base_control,cm
+NIST_SP800_53,cm-6.1,"Automated Management, Application, and Verification",enhancement,cm-6
+NIST_SP800_53,cm-6.2,Respond to Unauthorized Changes,enhancement,cm-6
+NIST_SP800_53,cm-6.3,Unauthorized Change Detection,enhancement,cm-6
+NIST_SP800_53,cm-6.4,Conformance Demonstration,enhancement,cm-6
+NIST_SP800_53,cm-7,Least Functionality,base_control,cm
+NIST_SP800_53,cm-7.1,Periodic Review,enhancement,cm-7
+NIST_SP800_53,cm-7.2,Prevent Program Execution,enhancement,cm-7
+NIST_SP800_53,cm-7.3,Registration Compliance,enhancement,cm-7
+NIST_SP800_53,cm-7.4,Unauthorized Software — Deny-by-exception,enhancement,cm-7
+NIST_SP800_53,cm-7.5,Authorized Software — Allow-by-exception,enhancement,cm-7
+NIST_SP800_53,cm-7.6,Confined Environments with Limited Privileges,enhancement,cm-7
+NIST_SP800_53,cm-7.7,Code Execution in Protected Environments,enhancement,cm-7
+NIST_SP800_53,cm-7.8,Binary or Machine Executable Code,enhancement,cm-7
+NIST_SP800_53,cm-7.9,Prohibiting The Use of Unauthorized Hardware,enhancement,cm-7
+NIST_SP800_53,cm-8,System Component Inventory,base_control,cm
+NIST_SP800_53,cm-8.1,Updates During Installation and Removal,enhancement,cm-8
+NIST_SP800_53,cm-8.2,Automated Maintenance,enhancement,cm-8
+NIST_SP800_53,cm-8.3,Automated Unauthorized Component Detection,enhancement,cm-8
+NIST_SP800_53,cm-8.4,Accountability Information,enhancement,cm-8
+NIST_SP800_53,cm-8.5,No Duplicate Accounting of Components,enhancement,cm-8
+NIST_SP800_53,cm-8.6,Assessed Configurations and Approved Deviations,enhancement,cm-8
+NIST_SP800_53,cm-8.7,Centralized Repository,enhancement,cm-8
+NIST_SP800_53,cm-8.8,Automated Location Tracking,enhancement,cm-8
+NIST_SP800_53,cm-8.9,Assignment of Components to Systems,enhancement,cm-8
+NIST_SP800_53,cm-9,Configuration Management Plan,base_control,cm
+NIST_SP800_53,cm-9.1,Assignment of Responsibility,enhancement,cm-9
+NIST_SP800_53,cm-10,Software Usage Restrictions,base_control,cm
+NIST_SP800_53,cm-10.1,Open-source Software,enhancement,cm-10
+NIST_SP800_53,cm-11,User-installed Software,base_control,cm
+NIST_SP800_53,cm-11.1,Alerts for Unauthorized Installations,enhancement,cm-11
+NIST_SP800_53,cm-11.2,Software Installation with Privileged Status,enhancement,cm-11
+NIST_SP800_53,cm-11.3,Automated Enforcement and Monitoring,enhancement,cm-11
+NIST_SP800_53,cm-12,Information Location,base_control,cm
+NIST_SP800_53,cm-12.1,Automated Tools to Support Information Location,enhancement,cm-12
+NIST_SP800_53,cm-13,Data Action Mapping,base_control,cm
+NIST_SP800_53,cm-14,Signed Components,base_control,cm
+NIST_SP800_53,cp,Contingency Planning,group,
+NIST_SP800_53,cp-1,Policy and Procedures,base_control,cp
+NIST_SP800_53,cp-2,Contingency Plan,base_control,cp
+NIST_SP800_53,cp-2.1,Coordinate with Related Plans,enhancement,cp-2
+NIST_SP800_53,cp-2.2,Capacity Planning,enhancement,cp-2
+NIST_SP800_53,cp-2.3,Resume Mission and Business Functions,enhancement,cp-2
+NIST_SP800_53,cp-2.4,Resume All Mission and Business Functions,enhancement,cp-2
+NIST_SP800_53,cp-2.5,Continue Mission and Business Functions,enhancement,cp-2
+NIST_SP800_53,cp-2.6,Alternate Processing and Storage Sites,enhancement,cp-2
+NIST_SP800_53,cp-2.7,Coordinate with External Service Providers,enhancement,cp-2
+NIST_SP800_53,cp-2.8,Identify Critical Assets,enhancement,cp-2
+NIST_SP800_53,cp-3,Contingency Training,base_control,cp
+NIST_SP800_53,cp-3.1,Simulated Events,enhancement,cp-3
+NIST_SP800_53,cp-3.2,Mechanisms Used in Training Environments,enhancement,cp-3
+NIST_SP800_53,cp-4,Contingency Plan Testing,base_control,cp
+NIST_SP800_53,cp-4.1,Coordinate with Related Plans,enhancement,cp-4
+NIST_SP800_53,cp-4.2,Alternate Processing Site,enhancement,cp-4
+NIST_SP800_53,cp-4.3,Automated Testing,enhancement,cp-4
+NIST_SP800_53,cp-4.4,Full Recovery and Reconstitution,enhancement,cp-4
+NIST_SP800_53,cp-4.5,Self-challenge,enhancement,cp-4
+NIST_SP800_53,cp-5,Contingency Plan Update,base_control,cp
+NIST_SP800_53,cp-6,Alternate Storage Site,base_control,cp
+NIST_SP800_53,cp-6.1,Separation from Primary Site,enhancement,cp-6
+NIST_SP800_53,cp-6.2,Recovery Time and Recovery Point Objectives,enhancement,cp-6
+NIST_SP800_53,cp-6.3,Accessibility,enhancement,cp-6
+NIST_SP800_53,cp-7,Alternate Processing Site,base_control,cp
+NIST_SP800_53,cp-7.1,Separation from Primary Site,enhancement,cp-7
+NIST_SP800_53,cp-7.2,Accessibility,enhancement,cp-7
+NIST_SP800_53,cp-7.3,Priority of Service,enhancement,cp-7
+NIST_SP800_53,cp-7.4,Preparation for Use,enhancement,cp-7
+NIST_SP800_53,cp-7.5,Equivalent Information Security Safeguards,enhancement,cp-7
+NIST_SP800_53,cp-7.6,Inability to Return to Primary Site,enhancement,cp-7
+NIST_SP800_53,cp-8,Telecommunications Services,base_control,cp
+NIST_SP800_53,cp-8.1,Priority of Service Provisions,enhancement,cp-8
+NIST_SP800_53,cp-8.2,Single Points of Failure,enhancement,cp-8
+NIST_SP800_53,cp-8.3,Separation of Primary and Alternate Providers,enhancement,cp-8
+NIST_SP800_53,cp-8.4,Provider Contingency Plan,enhancement,cp-8
+NIST_SP800_53,cp-8.5,Alternate Telecommunication Service Testing,enhancement,cp-8
+NIST_SP800_53,cp-9,System Backup,base_control,cp
+NIST_SP800_53,cp-9.1,Testing for Reliability and Integrity,enhancement,cp-9
+NIST_SP800_53,cp-9.2,Test Restoration Using Sampling,enhancement,cp-9
+NIST_SP800_53,cp-9.3,Separate Storage for Critical Information,enhancement,cp-9
+NIST_SP800_53,cp-9.4,Protection from Unauthorized Modification,enhancement,cp-9
+NIST_SP800_53,cp-9.5,Transfer to Alternate Storage Site,enhancement,cp-9
+NIST_SP800_53,cp-9.6,Redundant Secondary System,enhancement,cp-9
+NIST_SP800_53,cp-9.7,Dual Authorization for Deletion or Destruction,enhancement,cp-9
+NIST_SP800_53,cp-9.8,Cryptographic Protection,enhancement,cp-9
+NIST_SP800_53,cp-10,System Recovery and Reconstitution,base_control,cp
+NIST_SP800_53,cp-10.1,Contingency Plan Testing,enhancement,cp-10
+NIST_SP800_53,cp-10.2,Transaction Recovery,enhancement,cp-10
+NIST_SP800_53,cp-10.3,Compensating Security Controls,enhancement,cp-10
+NIST_SP800_53,cp-10.4,Restore Within Time Period,enhancement,cp-10
+NIST_SP800_53,cp-10.5,Failover Capability,enhancement,cp-10
+NIST_SP800_53,cp-10.6,Component Protection,enhancement,cp-10
+NIST_SP800_53,cp-11,Alternate Communications Protocols,base_control,cp
+NIST_SP800_53,cp-12,Safe Mode,base_control,cp
+NIST_SP800_53,cp-13,Alternative Security Mechanisms,base_control,cp
+NIST_SP800_53,ia,Identification and Authentication,group,
+NIST_SP800_53,ia-1,Policy and Procedures,base_control,ia
+NIST_SP800_53,ia-2,Identification and Authentication (Organizational Users),base_control,ia
+NIST_SP800_53,ia-2.1,Multi-factor Authentication to Privileged Accounts,enhancement,ia-2
+NIST_SP800_53,ia-2.2,Multi-factor Authentication to Non-privileged Accounts,enhancement,ia-2
+NIST_SP800_53,ia-2.3,Local Access to Privileged Accounts,enhancement,ia-2
+NIST_SP800_53,ia-2.4,Local Access to Non-privileged Accounts,enhancement,ia-2
+NIST_SP800_53,ia-2.5,Individual Authentication with Group Authentication,enhancement,ia-2
+NIST_SP800_53,ia-2.6,Access to Accounts —separate Device,enhancement,ia-2
+NIST_SP800_53,ia-2.7,Network Access to Non-privileged Accounts — Separate Device,enhancement,ia-2
+NIST_SP800_53,ia-2.8,Access to Accounts — Replay Resistant,enhancement,ia-2
+NIST_SP800_53,ia-2.9,Network Access to Non-privileged Accounts — Replay Resistant,enhancement,ia-2
+NIST_SP800_53,ia-2.10,Single Sign-on,enhancement,ia-2
+NIST_SP800_53,ia-2.11,Remote Access — Separate Device,enhancement,ia-2
+NIST_SP800_53,ia-2.12,Acceptance of PIV Credentials,enhancement,ia-2
+NIST_SP800_53,ia-2.13,Out-of-band Authentication,enhancement,ia-2
+NIST_SP800_53,ia-3,Device Identification and Authentication,base_control,ia
+NIST_SP800_53,ia-3.1,Cryptographic Bidirectional Authentication,enhancement,ia-3
+NIST_SP800_53,ia-3.2,Cryptographic Bidirectional Network Authentication,enhancement,ia-3
+NIST_SP800_53,ia-3.3,Dynamic Address Allocation,enhancement,ia-3
+NIST_SP800_53,ia-3.4,Device Attestation,enhancement,ia-3
+NIST_SP800_53,ia-4,Identifier Management,base_control,ia
+NIST_SP800_53,ia-4.1,Prohibit Account Identifiers as Public Identifiers,enhancement,ia-4
+NIST_SP800_53,ia-4.2,Supervisor Authorization,enhancement,ia-4
+NIST_SP800_53,ia-4.3,Multiple Forms of Certification,enhancement,ia-4
+NIST_SP800_53,ia-4.4,Identify User Status,enhancement,ia-4
+NIST_SP800_53,ia-4.5,Dynamic Management,enhancement,ia-4
+NIST_SP800_53,ia-4.6,Cross-organization Management,enhancement,ia-4
+NIST_SP800_53,ia-4.7,In-person Registration,enhancement,ia-4
+NIST_SP800_53,ia-4.8,Pairwise Pseudonymous Identifiers,enhancement,ia-4
+NIST_SP800_53,ia-4.9,Attribute Maintenance and Protection,enhancement,ia-4
+NIST_SP800_53,ia-5,Authenticator Management,base_control,ia
+NIST_SP800_53,ia-5.1,Password-based Authentication,enhancement,ia-5
+NIST_SP800_53,ia-5.2,Public Key-based Authentication,enhancement,ia-5
+NIST_SP800_53,ia-5.3,In-person or Trusted External Party Registration,enhancement,ia-5
+NIST_SP800_53,ia-5.4,Automated Support for Password Strength Determination,enhancement,ia-5
+NIST_SP800_53,ia-5.5,Change Authenticators Prior to Delivery,enhancement,ia-5
+NIST_SP800_53,ia-5.6,Protection of Authenticators,enhancement,ia-5
+NIST_SP800_53,ia-5.7,No Embedded Unencrypted Static Authenticators,enhancement,ia-5
+NIST_SP800_53,ia-5.8,Multiple System Accounts,enhancement,ia-5
+NIST_SP800_53,ia-5.9,Federated Credential Management,enhancement,ia-5
+NIST_SP800_53,ia-5.10,Dynamic Credential Binding,enhancement,ia-5
+NIST_SP800_53,ia-5.11,Hardware Token-based Authentication,enhancement,ia-5
+NIST_SP800_53,ia-5.12,Biometric Authentication Performance,enhancement,ia-5
+NIST_SP800_53,ia-5.13,Expiration of Cached Authenticators,enhancement,ia-5
+NIST_SP800_53,ia-5.14,Managing Content of PKI Trust Stores,enhancement,ia-5
+NIST_SP800_53,ia-5.15,GSA-approved Products and Services,enhancement,ia-5
+NIST_SP800_53,ia-5.16,In-person or Trusted External Party Authenticator Issuance,enhancement,ia-5
+NIST_SP800_53,ia-5.17,Presentation Attack Detection for Biometric Authenticators,enhancement,ia-5
+NIST_SP800_53,ia-5.18,Password Managers,enhancement,ia-5
+NIST_SP800_53,ia-6,Authentication Feedback,base_control,ia
+NIST_SP800_53,ia-7,Cryptographic Module Authentication,base_control,ia
+NIST_SP800_53,ia-8,Identification and Authentication (Non-organizational Users),base_control,ia
+NIST_SP800_53,ia-8.1,Acceptance of PIV Credentials from Other Agencies,enhancement,ia-8
+NIST_SP800_53,ia-8.2,Acceptance of External Authenticators,enhancement,ia-8
+NIST_SP800_53,ia-8.3,Use of FICAM-approved Products,enhancement,ia-8
+NIST_SP800_53,ia-8.4,Use of Defined Profiles,enhancement,ia-8
+NIST_SP800_53,ia-8.5,Acceptance of PIV-I Credentials,enhancement,ia-8
+NIST_SP800_53,ia-8.6,Disassociability,enhancement,ia-8
+NIST_SP800_53,ia-9,Service Identification and Authentication,base_control,ia
+NIST_SP800_53,ia-9.1,Information Exchange,enhancement,ia-9
+NIST_SP800_53,ia-9.2,Transmission of Decisions,enhancement,ia-9
+NIST_SP800_53,ia-10,Adaptive Authentication,base_control,ia
+NIST_SP800_53,ia-11,Re-authentication,base_control,ia
+NIST_SP800_53,ia-12,Identity Proofing,base_control,ia
+NIST_SP800_53,ia-12.1,Supervisor Authorization,enhancement,ia-12
+NIST_SP800_53,ia-12.2,Identity Evidence,enhancement,ia-12
+NIST_SP800_53,ia-12.3,Identity Evidence Validation and Verification,enhancement,ia-12
+NIST_SP800_53,ia-12.4,In-person Validation and Verification,enhancement,ia-12
+NIST_SP800_53,ia-12.5,Address Confirmation,enhancement,ia-12
+NIST_SP800_53,ia-12.6,Accept Externally-proofed Identities,enhancement,ia-12
+NIST_SP800_53,ia-13,Identity Providers and Authorization Servers,base_control,ia
+NIST_SP800_53,ia-13.1,Protection of Cryptographic Keys,enhancement,ia-13
+NIST_SP800_53,ia-13.2,Verification of Identity Assertions and Access Tokens,enhancement,ia-13
+NIST_SP800_53,ia-13.3,Token Management,enhancement,ia-13
+NIST_SP800_53,ir,Incident Response,group,
+NIST_SP800_53,ir-1,Policy and Procedures,base_control,ir
+NIST_SP800_53,ir-2,Incident Response Training,base_control,ir
+NIST_SP800_53,ir-2.1,Simulated Events,enhancement,ir-2
+NIST_SP800_53,ir-2.2,Automated Training Environments,enhancement,ir-2
+NIST_SP800_53,ir-2.3,Breach,enhancement,ir-2
+NIST_SP800_53,ir-3,Incident Response Testing,base_control,ir
+NIST_SP800_53,ir-3.1,Automated Testing,enhancement,ir-3
+NIST_SP800_53,ir-3.2,Coordination with Related Plans,enhancement,ir-3
+NIST_SP800_53,ir-3.3,Continuous Improvement,enhancement,ir-3
+NIST_SP800_53,ir-4,Incident Handling,base_control,ir
+NIST_SP800_53,ir-4.1,Automated Incident Handling Processes,enhancement,ir-4
+NIST_SP800_53,ir-4.2,Dynamic Reconfiguration,enhancement,ir-4
+NIST_SP800_53,ir-4.3,Continuity of Operations,enhancement,ir-4
+NIST_SP800_53,ir-4.4,Information Correlation,enhancement,ir-4
+NIST_SP800_53,ir-4.5,Automatic Disabling of System,enhancement,ir-4
+NIST_SP800_53,ir-4.6,Insider Threats,enhancement,ir-4
+NIST_SP800_53,ir-4.7,Insider Threats — Intra-organization Coordination,enhancement,ir-4
+NIST_SP800_53,ir-4.8,Correlation with External Organizations,enhancement,ir-4
+NIST_SP800_53,ir-4.9,Dynamic Response Capability,enhancement,ir-4
+NIST_SP800_53,ir-4.10,Supply Chain Coordination,enhancement,ir-4
+NIST_SP800_53,ir-4.11,Integrated Incident Response Team,enhancement,ir-4
+NIST_SP800_53,ir-4.12,Malicious Code and Forensic Analysis,enhancement,ir-4
+NIST_SP800_53,ir-4.13,Behavior Analysis,enhancement,ir-4
+NIST_SP800_53,ir-4.14,Security Operations Center,enhancement,ir-4
+NIST_SP800_53,ir-4.15,Public Relations and Reputation Repair,enhancement,ir-4
+NIST_SP800_53,ir-5,Incident Monitoring,base_control,ir
+NIST_SP800_53,ir-5.1,"Automated Tracking, Data Collection, and Analysis",enhancement,ir-5
+NIST_SP800_53,ir-6,Incident Reporting,base_control,ir
+NIST_SP800_53,ir-6.1,Automated Reporting,enhancement,ir-6
+NIST_SP800_53,ir-6.2,Vulnerabilities Related to Incidents,enhancement,ir-6
+NIST_SP800_53,ir-6.3,Supply Chain Coordination,enhancement,ir-6
+NIST_SP800_53,ir-7,Incident Response Assistance,base_control,ir
+NIST_SP800_53,ir-7.1,Automation Support for Availability of Information and Support,enhancement,ir-7
+NIST_SP800_53,ir-7.2,Coordination with External Providers,enhancement,ir-7
+NIST_SP800_53,ir-8,Incident Response Plan,base_control,ir
+NIST_SP800_53,ir-8.1,Breaches,enhancement,ir-8
+NIST_SP800_53,ir-9,Information Spillage Response,base_control,ir
+NIST_SP800_53,ir-9.1,Responsible Personnel,enhancement,ir-9
+NIST_SP800_53,ir-9.2,Training,enhancement,ir-9
+NIST_SP800_53,ir-9.3,Post-spill Operations,enhancement,ir-9
+NIST_SP800_53,ir-9.4,Exposure to Unauthorized Personnel,enhancement,ir-9
+NIST_SP800_53,ir-10,Integrated Information Security Analysis Team,base_control,ir
+NIST_SP800_53,ma,Maintenance,group,
+NIST_SP800_53,ma-1,Policy and Procedures,base_control,ma
+NIST_SP800_53,ma-2,Controlled Maintenance,base_control,ma
+NIST_SP800_53,ma-2.1,Record Content,enhancement,ma-2
+NIST_SP800_53,ma-2.2,Automated Maintenance Activities,enhancement,ma-2
+NIST_SP800_53,ma-3,Maintenance Tools,base_control,ma
+NIST_SP800_53,ma-3.1,Inspect Tools,enhancement,ma-3
+NIST_SP800_53,ma-3.2,Inspect Media,enhancement,ma-3
+NIST_SP800_53,ma-3.3,Prevent Unauthorized Removal,enhancement,ma-3
+NIST_SP800_53,ma-3.4,Restricted Tool Use,enhancement,ma-3
+NIST_SP800_53,ma-3.5,Execution with Privilege,enhancement,ma-3
+NIST_SP800_53,ma-3.6,Software Updates and Patches,enhancement,ma-3
+NIST_SP800_53,ma-4,Nonlocal Maintenance,base_control,ma
+NIST_SP800_53,ma-4.1,Logging and Review,enhancement,ma-4
+NIST_SP800_53,ma-4.2,Document Nonlocal Maintenance,enhancement,ma-4
+NIST_SP800_53,ma-4.3,Comparable Security and Sanitization,enhancement,ma-4
+NIST_SP800_53,ma-4.4,Authentication and Separation of Maintenance Sessions,enhancement,ma-4
+NIST_SP800_53,ma-4.5,Approvals and Notifications,enhancement,ma-4
+NIST_SP800_53,ma-4.6,Cryptographic Protection,enhancement,ma-4
+NIST_SP800_53,ma-4.7,Disconnect Verification,enhancement,ma-4
+NIST_SP800_53,ma-5,Maintenance Personnel,base_control,ma
+NIST_SP800_53,ma-5.1,Individuals Without Appropriate Access,enhancement,ma-5
+NIST_SP800_53,ma-5.2,Security Clearances for Classified Systems,enhancement,ma-5
+NIST_SP800_53,ma-5.3,Citizenship Requirements for Classified Systems,enhancement,ma-5
+NIST_SP800_53,ma-5.4,Foreign Nationals,enhancement,ma-5
+NIST_SP800_53,ma-5.5,Non-system Maintenance,enhancement,ma-5
+NIST_SP800_53,ma-6,Timely Maintenance,base_control,ma
+NIST_SP800_53,ma-6.1,Preventive Maintenance,enhancement,ma-6
+NIST_SP800_53,ma-6.2,Predictive Maintenance,enhancement,ma-6
+NIST_SP800_53,ma-6.3,Automated Support for Predictive Maintenance,enhancement,ma-6
+NIST_SP800_53,ma-7,Field Maintenance,base_control,ma
+NIST_SP800_53,mp,Media Protection,group,
+NIST_SP800_53,mp-1,Policy and Procedures,base_control,mp
+NIST_SP800_53,mp-2,Media Access,base_control,mp
+NIST_SP800_53,mp-2.1,Automated Restricted Access,enhancement,mp-2
+NIST_SP800_53,mp-2.2,Cryptographic Protection,enhancement,mp-2
+NIST_SP800_53,mp-3,Media Marking,base_control,mp
+NIST_SP800_53,mp-4,Media Storage,base_control,mp
+NIST_SP800_53,mp-4.1,Cryptographic Protection,enhancement,mp-4
+NIST_SP800_53,mp-4.2,Automated Restricted Access,enhancement,mp-4
+NIST_SP800_53,mp-5,Media Transport,base_control,mp
+NIST_SP800_53,mp-5.1,Protection Outside of Controlled Areas,enhancement,mp-5
+NIST_SP800_53,mp-5.2,Documentation of Activities,enhancement,mp-5
+NIST_SP800_53,mp-5.3,Custodians,enhancement,mp-5
+NIST_SP800_53,mp-5.4,Cryptographic Protection,enhancement,mp-5
+NIST_SP800_53,mp-6,Media Sanitization,base_control,mp
+NIST_SP800_53,mp-6.1,"Review, Approve, Track, Document, and Verify",enhancement,mp-6
+NIST_SP800_53,mp-6.2,Equipment Testing,enhancement,mp-6
+NIST_SP800_53,mp-6.3,Nondestructive Techniques,enhancement,mp-6
+NIST_SP800_53,mp-6.4,Controlled Unclassified Information,enhancement,mp-6
+NIST_SP800_53,mp-6.5,Classified Information,enhancement,mp-6
+NIST_SP800_53,mp-6.6,Media Destruction,enhancement,mp-6
+NIST_SP800_53,mp-6.7,Dual Authorization,enhancement,mp-6
+NIST_SP800_53,mp-6.8,Remote Purging or Wiping of Information,enhancement,mp-6
+NIST_SP800_53,mp-7,Media Use,base_control,mp
+NIST_SP800_53,mp-7.1,Prohibit Use Without Owner,enhancement,mp-7
+NIST_SP800_53,mp-7.2,Prohibit Use of Sanitization-resistant Media,enhancement,mp-7
+NIST_SP800_53,mp-8,Media Downgrading,base_control,mp
+NIST_SP800_53,mp-8.1,Documentation of Process,enhancement,mp-8
+NIST_SP800_53,mp-8.2,Equipment Testing,enhancement,mp-8
+NIST_SP800_53,mp-8.3,Controlled Unclassified Information,enhancement,mp-8
+NIST_SP800_53,mp-8.4,Classified Information,enhancement,mp-8
+NIST_SP800_53,pe,Physical and Environmental Protection,group,
+NIST_SP800_53,pe-1,Policy and Procedures,base_control,pe
+NIST_SP800_53,pe-2,Physical Access Authorizations,base_control,pe
+NIST_SP800_53,pe-2.1,Access by Position or Role,enhancement,pe-2
+NIST_SP800_53,pe-2.2,Two Forms of Identification,enhancement,pe-2
+NIST_SP800_53,pe-2.3,Restrict Unescorted Access,enhancement,pe-2
+NIST_SP800_53,pe-3,Physical Access Control,base_control,pe
+NIST_SP800_53,pe-3.1,System Access,enhancement,pe-3
+NIST_SP800_53,pe-3.2,Facility and Systems,enhancement,pe-3
+NIST_SP800_53,pe-3.3,Continuous Guards,enhancement,pe-3
+NIST_SP800_53,pe-3.4,Lockable Casings,enhancement,pe-3
+NIST_SP800_53,pe-3.5,Tamper Protection,enhancement,pe-3
+NIST_SP800_53,pe-3.6,Facility Penetration Testing,enhancement,pe-3
+NIST_SP800_53,pe-3.7,Physical Barriers,enhancement,pe-3
+NIST_SP800_53,pe-3.8,Access Control Vestibules,enhancement,pe-3
+NIST_SP800_53,pe-4,Access Control for Transmission,base_control,pe
+NIST_SP800_53,pe-5,Access Control for Output Devices,base_control,pe
+NIST_SP800_53,pe-5.1,Access to Output by Authorized Individuals,enhancement,pe-5
+NIST_SP800_53,pe-5.2,Link to Individual Identity,enhancement,pe-5
+NIST_SP800_53,pe-5.3,Marking Output Devices,enhancement,pe-5
+NIST_SP800_53,pe-6,Monitoring Physical Access,base_control,pe
+NIST_SP800_53,pe-6.1,Intrusion Alarms and Surveillance Equipment,enhancement,pe-6
+NIST_SP800_53,pe-6.2,Automated Intrusion Recognition and Responses,enhancement,pe-6
+NIST_SP800_53,pe-6.3,Video Surveillance,enhancement,pe-6
+NIST_SP800_53,pe-6.4,Monitoring Physical Access to Systems,enhancement,pe-6
+NIST_SP800_53,pe-7,Visitor Control,base_control,pe
+NIST_SP800_53,pe-8,Visitor Access Records,base_control,pe
+NIST_SP800_53,pe-8.1,Automated Records Maintenance and Review,enhancement,pe-8
+NIST_SP800_53,pe-8.2,Physical Access Records,enhancement,pe-8
+NIST_SP800_53,pe-8.3,Limit Personally Identifiable Information Elements,enhancement,pe-8
+NIST_SP800_53,pe-9,Power Equipment and Cabling,base_control,pe
+NIST_SP800_53,pe-9.1,Redundant Cabling,enhancement,pe-9
+NIST_SP800_53,pe-9.2,Automatic Voltage Controls,enhancement,pe-9
+NIST_SP800_53,pe-10,Emergency Shutoff,base_control,pe
+NIST_SP800_53,pe-10.1,Accidental and Unauthorized Activation,enhancement,pe-10
+NIST_SP800_53,pe-11,Emergency Power,base_control,pe
+NIST_SP800_53,pe-11.1,Alternate Power Supply — Minimal Operational Capability,enhancement,pe-11
+NIST_SP800_53,pe-11.2,Alternate Power Supply — Self-contained,enhancement,pe-11
+NIST_SP800_53,pe-12,Emergency Lighting,base_control,pe
+NIST_SP800_53,pe-12.1,Essential Mission and Business Functions,enhancement,pe-12
+NIST_SP800_53,pe-13,Fire Protection,base_control,pe
+NIST_SP800_53,pe-13.1,Detection Systems — Automatic Activation and Notification,enhancement,pe-13
+NIST_SP800_53,pe-13.2,Suppression Systems — Automatic Activation and Notification,enhancement,pe-13
+NIST_SP800_53,pe-13.3,Automatic Fire Suppression,enhancement,pe-13
+NIST_SP800_53,pe-13.4,Inspections,enhancement,pe-13
+NIST_SP800_53,pe-14,Environmental Controls,base_control,pe
+NIST_SP800_53,pe-14.1,Automatic Controls,enhancement,pe-14
+NIST_SP800_53,pe-14.2,Monitoring with Alarms and Notifications,enhancement,pe-14
+NIST_SP800_53,pe-15,Water Damage Protection,base_control,pe
+NIST_SP800_53,pe-15.1,Automation Support,enhancement,pe-15
+NIST_SP800_53,pe-16,Delivery and Removal,base_control,pe
+NIST_SP800_53,pe-17,Alternate Work Site,base_control,pe
+NIST_SP800_53,pe-18,Location of System Components,base_control,pe
+NIST_SP800_53,pe-18.1,Facility Site,enhancement,pe-18
+NIST_SP800_53,pe-19,Information Leakage,base_control,pe
+NIST_SP800_53,pe-19.1,National Emissions Policies and Procedures,enhancement,pe-19
+NIST_SP800_53,pe-20,Asset Monitoring and Tracking,base_control,pe
+NIST_SP800_53,pe-21,Electromagnetic Pulse Protection,base_control,pe
+NIST_SP800_53,pe-22,Component Marking,base_control,pe
+NIST_SP800_53,pe-23,Facility Location,base_control,pe
+NIST_SP800_53,pl,Planning,group,
+NIST_SP800_53,pl-1,Policy and Procedures,base_control,pl
+NIST_SP800_53,pl-2,System Security and Privacy Plans,base_control,pl
+NIST_SP800_53,pl-2.1,Concept of Operations,enhancement,pl-2
+NIST_SP800_53,pl-2.2,Functional Architecture,enhancement,pl-2
+NIST_SP800_53,pl-2.3,Plan and Coordinate with Other Organizational Entities,enhancement,pl-2
+NIST_SP800_53,pl-3,System Security Plan Update,base_control,pl
+NIST_SP800_53,pl-4,Rules of Behavior,base_control,pl
+NIST_SP800_53,pl-4.1,Social Media and External Site/Application Usage Restrictions,enhancement,pl-4
+NIST_SP800_53,pl-5,Privacy Impact Assessment,base_control,pl
+NIST_SP800_53,pl-6,Security-related Activity Planning,base_control,pl
+NIST_SP800_53,pl-7,Concept of Operations,base_control,pl
+NIST_SP800_53,pl-8,Security and Privacy Architectures,base_control,pl
+NIST_SP800_53,pl-8.1,Defense in Depth,enhancement,pl-8
+NIST_SP800_53,pl-8.2,Supplier Diversity,enhancement,pl-8
+NIST_SP800_53,pl-9,Central Management,base_control,pl
+NIST_SP800_53,pl-10,Baseline Selection,base_control,pl
+NIST_SP800_53,pl-11,Baseline Tailoring,base_control,pl
+NIST_SP800_53,pm,Program Management,group,
+NIST_SP800_53,pm-1,Information Security Program Plan,base_control,pm
+NIST_SP800_53,pm-2,Information Security Program Leadership Role,base_control,pm
+NIST_SP800_53,pm-3,Information Security and Privacy Resources,base_control,pm
+NIST_SP800_53,pm-4,Plan of Action and Milestones Process,base_control,pm
+NIST_SP800_53,pm-5,System Inventory,base_control,pm
+NIST_SP800_53,pm-5.1,Inventory of Personally Identifiable Information,enhancement,pm-5
+NIST_SP800_53,pm-6,Measures of Performance,base_control,pm
+NIST_SP800_53,pm-7,Enterprise Architecture,base_control,pm
+NIST_SP800_53,pm-7.1,Offloading,enhancement,pm-7
+NIST_SP800_53,pm-8,Critical Infrastructure Plan,base_control,pm
+NIST_SP800_53,pm-9,Risk Management Strategy,base_control,pm
+NIST_SP800_53,pm-10,Authorization Process,base_control,pm
+NIST_SP800_53,pm-11,Mission and Business Process Definition,base_control,pm
+NIST_SP800_53,pm-12,Insider Threat Program,base_control,pm
+NIST_SP800_53,pm-13,Security and Privacy Workforce,base_control,pm
+NIST_SP800_53,pm-14,"Testing, Training, and Monitoring",base_control,pm
+NIST_SP800_53,pm-15,Security and Privacy Groups and Associations,base_control,pm
+NIST_SP800_53,pm-16,Threat Awareness Program,base_control,pm
+NIST_SP800_53,pm-16.1,Automated Means for Sharing Threat Intelligence,enhancement,pm-16
+NIST_SP800_53,pm-17,Protecting Controlled Unclassified Information on External Systems,base_control,pm
+NIST_SP800_53,pm-18,Privacy Program Plan,base_control,pm
+NIST_SP800_53,pm-19,Privacy Program Leadership Role,base_control,pm
+NIST_SP800_53,pm-20,Dissemination of Privacy Program Information,base_control,pm
+NIST_SP800_53,pm-20.1,"Privacy Policies on Websites, Applications, and Digital Services",enhancement,pm-20
+NIST_SP800_53,pm-21,Accounting of Disclosures,base_control,pm
+NIST_SP800_53,pm-22,Personally Identifiable Information Quality Management,base_control,pm
+NIST_SP800_53,pm-23,Data Governance Body,base_control,pm
+NIST_SP800_53,pm-24,Data Integrity Board,base_control,pm
+NIST_SP800_53,pm-25,"Minimization of Personally Identifiable Information Used in Testing, Training, and Research",base_control,pm
+NIST_SP800_53,pm-26,Complaint Management,base_control,pm
+NIST_SP800_53,pm-27,Privacy Reporting,base_control,pm
+NIST_SP800_53,pm-28,Risk Framing,base_control,pm
+NIST_SP800_53,pm-29,Risk Management Program Leadership Roles,base_control,pm
+NIST_SP800_53,pm-30,Supply Chain Risk Management Strategy,base_control,pm
+NIST_SP800_53,pm-30.1,Suppliers of Critical or Mission-essential Items,enhancement,pm-30
+NIST_SP800_53,pm-31,Continuous Monitoring Strategy,base_control,pm
+NIST_SP800_53,pm-32,Purposing,base_control,pm
+NIST_SP800_53,ps,Personnel Security,group,
+NIST_SP800_53,ps-1,Policy and Procedures,base_control,ps
+NIST_SP800_53,ps-2,Position Risk Designation,base_control,ps
+NIST_SP800_53,ps-3,Personnel Screening,base_control,ps
+NIST_SP800_53,ps-3.1,Classified Information,enhancement,ps-3
+NIST_SP800_53,ps-3.2,Formal Indoctrination,enhancement,ps-3
+NIST_SP800_53,ps-3.3,Information Requiring Special Protective Measures,enhancement,ps-3
+NIST_SP800_53,ps-3.4,Citizenship Requirements,enhancement,ps-3
+NIST_SP800_53,ps-4,Personnel Termination,base_control,ps
+NIST_SP800_53,ps-4.1,Post-employment Requirements,enhancement,ps-4
+NIST_SP800_53,ps-4.2,Automated Actions,enhancement,ps-4
+NIST_SP800_53,ps-5,Personnel Transfer,base_control,ps
+NIST_SP800_53,ps-6,Access Agreements,base_control,ps
+NIST_SP800_53,ps-6.1,Information Requiring Special Protection,enhancement,ps-6
+NIST_SP800_53,ps-6.2,Classified Information Requiring Special Protection,enhancement,ps-6
+NIST_SP800_53,ps-6.3,Post-employment Requirements,enhancement,ps-6
+NIST_SP800_53,ps-7,External Personnel Security,base_control,ps
+NIST_SP800_53,ps-8,Personnel Sanctions,base_control,ps
+NIST_SP800_53,ps-9,Position Descriptions,base_control,ps
+NIST_SP800_53,pt,Personally Identifiable Information Processing and Transparency,group,
+NIST_SP800_53,pt-1,Policy and Procedures,base_control,pt
+NIST_SP800_53,pt-2,Authority to Process Personally Identifiable Information,base_control,pt
+NIST_SP800_53,pt-2.1,Data Tagging,enhancement,pt-2
+NIST_SP800_53,pt-2.2,Automation,enhancement,pt-2
+NIST_SP800_53,pt-3,Personally Identifiable Information Processing Purposes,base_control,pt
+NIST_SP800_53,pt-3.1,Data Tagging,enhancement,pt-3
+NIST_SP800_53,pt-3.2,Automation,enhancement,pt-3
+NIST_SP800_53,pt-4,Consent,base_control,pt
+NIST_SP800_53,pt-4.1,Tailored Consent,enhancement,pt-4
+NIST_SP800_53,pt-4.2,Just-in-time Consent,enhancement,pt-4
+NIST_SP800_53,pt-4.3,Revocation,enhancement,pt-4
+NIST_SP800_53,pt-5,Privacy Notice,base_control,pt
+NIST_SP800_53,pt-5.1,Just-in-time Notice,enhancement,pt-5
+NIST_SP800_53,pt-5.2,Privacy Act Statements,enhancement,pt-5
+NIST_SP800_53,pt-6,System of Records Notice,base_control,pt
+NIST_SP800_53,pt-6.1,Routine Uses,enhancement,pt-6
+NIST_SP800_53,pt-6.2,Exemption Rules,enhancement,pt-6
+NIST_SP800_53,pt-7,Specific Categories of Personally Identifiable Information,base_control,pt
+NIST_SP800_53,pt-7.1,Social Security Numbers,enhancement,pt-7
+NIST_SP800_53,pt-7.2,First Amendment Information,enhancement,pt-7
+NIST_SP800_53,pt-8,Computer Matching Requirements,base_control,pt
+NIST_SP800_53,ra,Risk Assessment,group,
+NIST_SP800_53,ra-1,Policy and Procedures,base_control,ra
+NIST_SP800_53,ra-2,Security Categorization,base_control,ra
+NIST_SP800_53,ra-2.1,Impact-level Prioritization,enhancement,ra-2
+NIST_SP800_53,ra-3,Risk Assessment,base_control,ra
+NIST_SP800_53,ra-3.1,Supply Chain Risk Assessment,enhancement,ra-3
+NIST_SP800_53,ra-3.2,Use of All-source Intelligence,enhancement,ra-3
+NIST_SP800_53,ra-3.3,Dynamic Threat Awareness,enhancement,ra-3
+NIST_SP800_53,ra-3.4,Predictive Cyber Analytics,enhancement,ra-3
+NIST_SP800_53,ra-4,Risk Assessment Update,base_control,ra
+NIST_SP800_53,ra-5,Vulnerability Monitoring and Scanning,base_control,ra
+NIST_SP800_53,ra-5.1,Update Tool Capability,enhancement,ra-5
+NIST_SP800_53,ra-5.2,Update Vulnerabilities to Be Scanned,enhancement,ra-5
+NIST_SP800_53,ra-5.3,Breadth and Depth of Coverage,enhancement,ra-5
+NIST_SP800_53,ra-5.4,Discoverable Information,enhancement,ra-5
+NIST_SP800_53,ra-5.5,Privileged Access,enhancement,ra-5
+NIST_SP800_53,ra-5.6,Automated Trend Analyses,enhancement,ra-5
+NIST_SP800_53,ra-5.7,Automated Detection and Notification of Unauthorized Components,enhancement,ra-5
+NIST_SP800_53,ra-5.8,Review Historic Audit Logs,enhancement,ra-5
+NIST_SP800_53,ra-5.9,Penetration Testing and Analyses,enhancement,ra-5
+NIST_SP800_53,ra-5.10,Correlate Scanning Information,enhancement,ra-5
+NIST_SP800_53,ra-5.11,Public Disclosure Program,enhancement,ra-5
+NIST_SP800_53,ra-6,Technical Surveillance Countermeasures Survey,base_control,ra
+NIST_SP800_53,ra-7,Risk Response,base_control,ra
+NIST_SP800_53,ra-8,Privacy Impact Assessments,base_control,ra
+NIST_SP800_53,ra-9,Criticality Analysis,base_control,ra
+NIST_SP800_53,ra-10,Threat Hunting,base_control,ra
+NIST_SP800_53,sa,System and Services Acquisition,group,
+NIST_SP800_53,sa-1,Policy and Procedures,base_control,sa
+NIST_SP800_53,sa-2,Allocation of Resources,base_control,sa
+NIST_SP800_53,sa-3,System Development Life Cycle,base_control,sa
+NIST_SP800_53,sa-3.1,Manage Preproduction Environment,enhancement,sa-3
+NIST_SP800_53,sa-3.2,Use of Live or Operational Data,enhancement,sa-3
+NIST_SP800_53,sa-3.3,Technology Refresh,enhancement,sa-3
+NIST_SP800_53,sa-4,Acquisition Process,base_control,sa
+NIST_SP800_53,sa-4.1,Functional Properties of Controls,enhancement,sa-4
+NIST_SP800_53,sa-4.2,Design and Implementation Information for Controls,enhancement,sa-4
+NIST_SP800_53,sa-4.3,"Development Methods, Techniques, and Practices",enhancement,sa-4
+NIST_SP800_53,sa-4.4,Assignment of Components to Systems,enhancement,sa-4
+NIST_SP800_53,sa-4.5,"System, Component, and Service Configurations",enhancement,sa-4
+NIST_SP800_53,sa-4.6,Use of Information Assurance Products,enhancement,sa-4
+NIST_SP800_53,sa-4.7,NIAP-approved Protection Profiles,enhancement,sa-4
+NIST_SP800_53,sa-4.8,Continuous Monitoring Plan for Controls,enhancement,sa-4
+NIST_SP800_53,sa-4.9,"Functions, Ports, Protocols, and Services in Use",enhancement,sa-4
+NIST_SP800_53,sa-4.10,Use of Approved PIV Products,enhancement,sa-4
+NIST_SP800_53,sa-4.11,System of Records,enhancement,sa-4
+NIST_SP800_53,sa-4.12,Data Ownership,enhancement,sa-4
+NIST_SP800_53,sa-5,System Documentation,base_control,sa
+NIST_SP800_53,sa-5.1,Functional Properties of Security Controls,enhancement,sa-5
+NIST_SP800_53,sa-5.2,Security-relevant External System Interfaces,enhancement,sa-5
+NIST_SP800_53,sa-5.3,High-level Design,enhancement,sa-5
+NIST_SP800_53,sa-5.4,Low-level Design,enhancement,sa-5
+NIST_SP800_53,sa-5.5,Source Code,enhancement,sa-5
+NIST_SP800_53,sa-6,Software Usage Restrictions,base_control,sa
+NIST_SP800_53,sa-7,User-installed Software,base_control,sa
+NIST_SP800_53,sa-8,Security and Privacy Engineering Principles,base_control,sa
+NIST_SP800_53,sa-8.1,Clear Abstractions,enhancement,sa-8
+NIST_SP800_53,sa-8.2,Least Common Mechanism,enhancement,sa-8
+NIST_SP800_53,sa-8.3,Modularity and Layering,enhancement,sa-8
+NIST_SP800_53,sa-8.4,Partially Ordered Dependencies,enhancement,sa-8
+NIST_SP800_53,sa-8.5,Efficiently Mediated Access,enhancement,sa-8
+NIST_SP800_53,sa-8.6,Minimized Sharing,enhancement,sa-8
+NIST_SP800_53,sa-8.7,Reduced Complexity,enhancement,sa-8
+NIST_SP800_53,sa-8.8,Secure Evolvability,enhancement,sa-8
+NIST_SP800_53,sa-8.9,Trusted Components,enhancement,sa-8
+NIST_SP800_53,sa-8.10,Hierarchical Trust,enhancement,sa-8
+NIST_SP800_53,sa-8.11,Inverse Modification Threshold,enhancement,sa-8
+NIST_SP800_53,sa-8.12,Hierarchical Protection,enhancement,sa-8
+NIST_SP800_53,sa-8.13,Minimized Security Elements,enhancement,sa-8
+NIST_SP800_53,sa-8.14,Least Privilege,enhancement,sa-8
+NIST_SP800_53,sa-8.15,Predicate Permission,enhancement,sa-8
+NIST_SP800_53,sa-8.16,Self-reliant Trustworthiness,enhancement,sa-8
+NIST_SP800_53,sa-8.17,Secure Distributed Composition,enhancement,sa-8
+NIST_SP800_53,sa-8.18,Trusted Communications Channels,enhancement,sa-8
+NIST_SP800_53,sa-8.19,Continuous Protection,enhancement,sa-8
+NIST_SP800_53,sa-8.20,Secure Metadata Management,enhancement,sa-8
+NIST_SP800_53,sa-8.21,Self-analysis,enhancement,sa-8
+NIST_SP800_53,sa-8.22,Accountability and Traceability,enhancement,sa-8
+NIST_SP800_53,sa-8.23,Secure Defaults,enhancement,sa-8
+NIST_SP800_53,sa-8.24,Secure Failure and Recovery,enhancement,sa-8
+NIST_SP800_53,sa-8.25,Economic Security,enhancement,sa-8
+NIST_SP800_53,sa-8.26,Performance Security,enhancement,sa-8
+NIST_SP800_53,sa-8.27,Human Factored Security,enhancement,sa-8
+NIST_SP800_53,sa-8.28,Acceptable Security,enhancement,sa-8
+NIST_SP800_53,sa-8.29,Repeatable and Documented Procedures,enhancement,sa-8
+NIST_SP800_53,sa-8.30,Procedural Rigor,enhancement,sa-8
+NIST_SP800_53,sa-8.31,Secure System Modification,enhancement,sa-8
+NIST_SP800_53,sa-8.32,Sufficient Documentation,enhancement,sa-8
+NIST_SP800_53,sa-8.33,Minimization,enhancement,sa-8
+NIST_SP800_53,sa-9,External System Services,base_control,sa
+NIST_SP800_53,sa-9.1,Risk Assessments and Organizational Approvals,enhancement,sa-9
+NIST_SP800_53,sa-9.2,"Identification of Functions, Ports, Protocols, and Services",enhancement,sa-9
+NIST_SP800_53,sa-9.3,Establish and Maintain Trust Relationship with Providers,enhancement,sa-9
+NIST_SP800_53,sa-9.4,Consistent Interests of Consumers and Providers,enhancement,sa-9
+NIST_SP800_53,sa-9.5,"Processing, Storage, and Service Location",enhancement,sa-9
+NIST_SP800_53,sa-9.6,Organization-controlled Cryptographic Keys,enhancement,sa-9
+NIST_SP800_53,sa-9.7,Organization-controlled Integrity Checking,enhancement,sa-9
+NIST_SP800_53,sa-9.8,Processing and Storage Location — U.S. Jurisdiction,enhancement,sa-9
+NIST_SP800_53,sa-10,Developer Configuration Management,base_control,sa
+NIST_SP800_53,sa-10.1,Software and Firmware Integrity Verification,enhancement,sa-10
+NIST_SP800_53,sa-10.2,Alternative Configuration Management Processes,enhancement,sa-10
+NIST_SP800_53,sa-10.3,Hardware Integrity Verification,enhancement,sa-10
+NIST_SP800_53,sa-10.4,Trusted Generation,enhancement,sa-10
+NIST_SP800_53,sa-10.5,Mapping Integrity for Version Control,enhancement,sa-10
+NIST_SP800_53,sa-10.6,Trusted Distribution,enhancement,sa-10
+NIST_SP800_53,sa-10.7,Security and Privacy Representatives,enhancement,sa-10
+NIST_SP800_53,sa-11,Developer Testing and Evaluation,base_control,sa
+NIST_SP800_53,sa-11.1,Static Code Analysis,enhancement,sa-11
+NIST_SP800_53,sa-11.2,Threat Modeling and Vulnerability Analyses,enhancement,sa-11
+NIST_SP800_53,sa-11.3,Independent Verification of Assessment Plans and Evidence,enhancement,sa-11
+NIST_SP800_53,sa-11.4,Manual Code Reviews,enhancement,sa-11
+NIST_SP800_53,sa-11.5,Penetration Testing,enhancement,sa-11
+NIST_SP800_53,sa-11.6,Attack Surface Reviews,enhancement,sa-11
+NIST_SP800_53,sa-11.7,Verify Scope of Testing and Evaluation,enhancement,sa-11
+NIST_SP800_53,sa-11.8,Dynamic Code Analysis,enhancement,sa-11
+NIST_SP800_53,sa-11.9,Interactive Application Security Testing,enhancement,sa-11
+NIST_SP800_53,sa-12,Supply Chain Protection,base_control,sa
+NIST_SP800_53,sa-12.1,Acquisition Strategies / Tools / Methods,enhancement,sa-12
+NIST_SP800_53,sa-12.2,Supplier Reviews,enhancement,sa-12
+NIST_SP800_53,sa-12.3,Trusted Shipping and Warehousing,enhancement,sa-12
+NIST_SP800_53,sa-12.4,Diversity of Suppliers,enhancement,sa-12
+NIST_SP800_53,sa-12.5,Limitation of Harm,enhancement,sa-12
+NIST_SP800_53,sa-12.6,Minimizing Procurement Time,enhancement,sa-12
+NIST_SP800_53,sa-12.7,Assessments Prior to Selection / Acceptance / Update,enhancement,sa-12
+NIST_SP800_53,sa-12.8,Use of All-source Intelligence,enhancement,sa-12
+NIST_SP800_53,sa-12.9,Operations Security,enhancement,sa-12
+NIST_SP800_53,sa-12.10,Validate as Genuine and Not Altered,enhancement,sa-12
+NIST_SP800_53,sa-12.11,"Penetration Testing / Analysis of Elements, Processes, and Actors",enhancement,sa-12
+NIST_SP800_53,sa-12.12,Inter-organizational Agreements,enhancement,sa-12
+NIST_SP800_53,sa-12.13,Critical Information System Components,enhancement,sa-12
+NIST_SP800_53,sa-12.14,Identity and Traceability,enhancement,sa-12
+NIST_SP800_53,sa-12.15,Processes to Address Weaknesses or Deficiencies,enhancement,sa-12
+NIST_SP800_53,sa-13,Trustworthiness,base_control,sa
+NIST_SP800_53,sa-14,Criticality Analysis,base_control,sa
+NIST_SP800_53,sa-14.1,Critical Components with No Viable Alternative Sourcing,enhancement,sa-14
+NIST_SP800_53,sa-15,"Development Process, Standards, and Tools",base_control,sa
+NIST_SP800_53,sa-15.1,Quality Metrics,enhancement,sa-15
+NIST_SP800_53,sa-15.2,Security and Privacy Tracking Tools,enhancement,sa-15
+NIST_SP800_53,sa-15.3,Criticality Analysis,enhancement,sa-15
+NIST_SP800_53,sa-15.4,Threat Modeling and Vulnerability Analysis,enhancement,sa-15
+NIST_SP800_53,sa-15.5,Attack Surface Reduction,enhancement,sa-15
+NIST_SP800_53,sa-15.6,Continuous Improvement,enhancement,sa-15
+NIST_SP800_53,sa-15.7,Automated Vulnerability Analysis,enhancement,sa-15
+NIST_SP800_53,sa-15.8,Reuse of Threat and Vulnerability Information,enhancement,sa-15
+NIST_SP800_53,sa-15.9,Use of Live Data,enhancement,sa-15
+NIST_SP800_53,sa-15.10,Incident Response Plan,enhancement,sa-15
+NIST_SP800_53,sa-15.11,Archive System or Component,enhancement,sa-15
+NIST_SP800_53,sa-15.12,Minimize Personally Identifiable Information,enhancement,sa-15
+NIST_SP800_53,sa-15.13,Logging Syntax,enhancement,sa-15
+NIST_SP800_53,sa-16,Developer-provided Training,base_control,sa
+NIST_SP800_53,sa-17,Developer Security and Privacy Architecture and Design,base_control,sa
+NIST_SP800_53,sa-17.1,Formal Policy Model,enhancement,sa-17
+NIST_SP800_53,sa-17.2,Security-relevant Components,enhancement,sa-17
+NIST_SP800_53,sa-17.3,Formal Correspondence,enhancement,sa-17
+NIST_SP800_53,sa-17.4,Informal Correspondence,enhancement,sa-17
+NIST_SP800_53,sa-17.5,Conceptually Simple Design,enhancement,sa-17
+NIST_SP800_53,sa-17.6,Structure for Testing,enhancement,sa-17
+NIST_SP800_53,sa-17.7,Structure for Least Privilege,enhancement,sa-17
+NIST_SP800_53,sa-17.8,Orchestration,enhancement,sa-17
+NIST_SP800_53,sa-17.9,Design Diversity,enhancement,sa-17
+NIST_SP800_53,sa-18,Tamper Resistance and Detection,base_control,sa
+NIST_SP800_53,sa-18.1,Multiple Phases of System Development Life Cycle,enhancement,sa-18
+NIST_SP800_53,sa-18.2,Inspection of Systems or Components,enhancement,sa-18
+NIST_SP800_53,sa-19,Component Authenticity,base_control,sa
+NIST_SP800_53,sa-19.1,Anti-counterfeit Training,enhancement,sa-19
+NIST_SP800_53,sa-19.2,Configuration Control for Component Service and Repair,enhancement,sa-19
+NIST_SP800_53,sa-19.3,Component Disposal,enhancement,sa-19
+NIST_SP800_53,sa-19.4,Anti-counterfeit Scanning,enhancement,sa-19
+NIST_SP800_53,sa-20,Customized Development of Critical Components,base_control,sa
+NIST_SP800_53,sa-21,Developer Screening,base_control,sa
+NIST_SP800_53,sa-21.1,Validation of Screening,enhancement,sa-21
+NIST_SP800_53,sa-22,Unsupported System Components,base_control,sa
+NIST_SP800_53,sa-22.1,Alternative Sources for Continued Support,enhancement,sa-22
+NIST_SP800_53,sa-23,Specialization,base_control,sa
+NIST_SP800_53,sa-24,Design For Cyber Resiliency,base_control,sa
+NIST_SP800_53,sc,System and Communications Protection,group,
+NIST_SP800_53,sc-1,Policy and Procedures,base_control,sc
+NIST_SP800_53,sc-2,Separation of System and User Functionality,base_control,sc
+NIST_SP800_53,sc-2.1,Interfaces for Non-privileged Users,enhancement,sc-2
+NIST_SP800_53,sc-2.2,Disassociability,enhancement,sc-2
+NIST_SP800_53,sc-3,Security Function Isolation,base_control,sc
+NIST_SP800_53,sc-3.1,Hardware Separation,enhancement,sc-3
+NIST_SP800_53,sc-3.2,Access and Flow Control Functions,enhancement,sc-3
+NIST_SP800_53,sc-3.3,Minimize Nonsecurity Functionality,enhancement,sc-3
+NIST_SP800_53,sc-3.4,Module Coupling and Cohesiveness,enhancement,sc-3
+NIST_SP800_53,sc-3.5,Layered Structures,enhancement,sc-3
+NIST_SP800_53,sc-4,Information in Shared System Resources,base_control,sc
+NIST_SP800_53,sc-4.1,Security Levels,enhancement,sc-4
+NIST_SP800_53,sc-4.2,Multilevel or Periods Processing,enhancement,sc-4
+NIST_SP800_53,sc-5,Denial-of-service Protection,base_control,sc
+NIST_SP800_53,sc-5.1,Restrict Ability to Attack Other Systems,enhancement,sc-5
+NIST_SP800_53,sc-5.2,"Capacity, Bandwidth, and Redundancy",enhancement,sc-5
+NIST_SP800_53,sc-5.3,Detection and Monitoring,enhancement,sc-5
+NIST_SP800_53,sc-6,Resource Availability,base_control,sc
+NIST_SP800_53,sc-7,Boundary Protection,base_control,sc
+NIST_SP800_53,sc-7.1,Physically Separated Subnetworks,enhancement,sc-7
+NIST_SP800_53,sc-7.2,Public Access,enhancement,sc-7
+NIST_SP800_53,sc-7.3,Access Points,enhancement,sc-7
+NIST_SP800_53,sc-7.4,External Telecommunications Services,enhancement,sc-7
+NIST_SP800_53,sc-7.5,Deny by Default — Allow by Exception,enhancement,sc-7
+NIST_SP800_53,sc-7.6,Response to Recognized Failures,enhancement,sc-7
+NIST_SP800_53,sc-7.7,Split Tunneling for Remote Devices,enhancement,sc-7
+NIST_SP800_53,sc-7.8,Route Traffic to Authenticated Proxy Servers,enhancement,sc-7
+NIST_SP800_53,sc-7.9,Restrict Threatening Outgoing Communications Traffic,enhancement,sc-7
+NIST_SP800_53,sc-7.10,Prevent Exfiltration,enhancement,sc-7
+NIST_SP800_53,sc-7.11,Restrict Incoming Communications Traffic,enhancement,sc-7
+NIST_SP800_53,sc-7.12,Host-based Protection,enhancement,sc-7
+NIST_SP800_53,sc-7.13,"Isolation of Security Tools, Mechanisms, and Support Components",enhancement,sc-7
+NIST_SP800_53,sc-7.14,Protect Against Unauthorized Physical Connections,enhancement,sc-7
+NIST_SP800_53,sc-7.15,Networked Privileged Accesses,enhancement,sc-7
+NIST_SP800_53,sc-7.16,Prevent Discovery of System Components,enhancement,sc-7
+NIST_SP800_53,sc-7.17,Automated Enforcement of Protocol Formats,enhancement,sc-7
+NIST_SP800_53,sc-7.18,Fail Secure,enhancement,sc-7
+NIST_SP800_53,sc-7.19,Block Communication from Non-organizationally Configured Hosts,enhancement,sc-7
+NIST_SP800_53,sc-7.20,Dynamic Isolation and Segregation,enhancement,sc-7
+NIST_SP800_53,sc-7.21,Isolation of System Components,enhancement,sc-7
+NIST_SP800_53,sc-7.22,Separate Subnets for Connecting to Different Security Domains,enhancement,sc-7
+NIST_SP800_53,sc-7.23,Disable Sender Feedback on Protocol Validation Failure,enhancement,sc-7
+NIST_SP800_53,sc-7.24,Personally Identifiable Information,enhancement,sc-7
+NIST_SP800_53,sc-7.25,Unclassified National Security System Connections,enhancement,sc-7
+NIST_SP800_53,sc-7.26,Classified National Security System Connections,enhancement,sc-7
+NIST_SP800_53,sc-7.27,Unclassified Non-national Security System Connections,enhancement,sc-7
+NIST_SP800_53,sc-7.28,Connections to Public Networks,enhancement,sc-7
+NIST_SP800_53,sc-7.29,Separate Subnets to Isolate Functions,enhancement,sc-7
+NIST_SP800_53,sc-8,Transmission Confidentiality and Integrity,base_control,sc
+NIST_SP800_53,sc-8.1,Cryptographic Protection,enhancement,sc-8
+NIST_SP800_53,sc-8.2,Pre- and Post-transmission Handling,enhancement,sc-8
+NIST_SP800_53,sc-8.3,Cryptographic Protection for Message Externals,enhancement,sc-8
+NIST_SP800_53,sc-8.4,Conceal or Randomize Communications,enhancement,sc-8
+NIST_SP800_53,sc-8.5,Protected Distribution System,enhancement,sc-8
+NIST_SP800_53,sc-9,Transmission Confidentiality,base_control,sc
+NIST_SP800_53,sc-10,Network Disconnect,base_control,sc
+NIST_SP800_53,sc-11,Trusted Path,base_control,sc
+NIST_SP800_53,sc-11.1,Irrefutable Communications Path,enhancement,sc-11
+NIST_SP800_53,sc-12,Cryptographic Key Establishment and Management,base_control,sc
+NIST_SP800_53,sc-12.1,Availability,enhancement,sc-12
+NIST_SP800_53,sc-12.2,Symmetric Keys,enhancement,sc-12
+NIST_SP800_53,sc-12.3,Asymmetric Keys,enhancement,sc-12
+NIST_SP800_53,sc-12.4,PKI Certificates,enhancement,sc-12
+NIST_SP800_53,sc-12.5,PKI Certificates / Hardware Tokens,enhancement,sc-12
+NIST_SP800_53,sc-12.6,Physical Control of Keys,enhancement,sc-12
+NIST_SP800_53,sc-13,Cryptographic Protection,base_control,sc
+NIST_SP800_53,sc-13.1,FIPS-validated Cryptography,enhancement,sc-13
+NIST_SP800_53,sc-13.2,NSA-approved Cryptography,enhancement,sc-13
+NIST_SP800_53,sc-13.3,Individuals Without Formal Access Approvals,enhancement,sc-13
+NIST_SP800_53,sc-13.4,Digital Signatures,enhancement,sc-13
+NIST_SP800_53,sc-14,Public Access Protections,base_control,sc
+NIST_SP800_53,sc-15,Collaborative Computing Devices and Applications,base_control,sc
+NIST_SP800_53,sc-15.1,Physical or Logical Disconnect,enhancement,sc-15
+NIST_SP800_53,sc-15.2,Blocking Inbound and Outbound Communications Traffic,enhancement,sc-15
+NIST_SP800_53,sc-15.3,Disabling and Removal in Secure Work Areas,enhancement,sc-15
+NIST_SP800_53,sc-15.4,Explicitly Indicate Current Participants,enhancement,sc-15
+NIST_SP800_53,sc-16,Transmission of Security and Privacy Attributes,base_control,sc
+NIST_SP800_53,sc-16.1,Integrity Verification,enhancement,sc-16
+NIST_SP800_53,sc-16.2,Anti-spoofing Mechanisms,enhancement,sc-16
+NIST_SP800_53,sc-16.3,Cryptographic Binding,enhancement,sc-16
+NIST_SP800_53,sc-17,Public Key Infrastructure Certificates,base_control,sc
+NIST_SP800_53,sc-18,Mobile Code,base_control,sc
+NIST_SP800_53,sc-18.1,Identify Unacceptable Code and Take Corrective Actions,enhancement,sc-18
+NIST_SP800_53,sc-18.2,"Acquisition, Development, and Use",enhancement,sc-18
+NIST_SP800_53,sc-18.3,Prevent Downloading and Execution,enhancement,sc-18
+NIST_SP800_53,sc-18.4,Prevent Automatic Execution,enhancement,sc-18
+NIST_SP800_53,sc-18.5,Allow Execution Only in Confined Environments,enhancement,sc-18
+NIST_SP800_53,sc-19,Voice Over Internet Protocol,base_control,sc
+NIST_SP800_53,sc-20,Secure Name/Address Resolution Service (Authoritative Source),base_control,sc
+NIST_SP800_53,sc-20.1,Child Subspaces,enhancement,sc-20
+NIST_SP800_53,sc-20.2,Data Origin and Integrity,enhancement,sc-20
+NIST_SP800_53,sc-21,Secure Name/Address Resolution Service (Recursive or Caching Resolver),base_control,sc
+NIST_SP800_53,sc-21.1,Data Origin and Integrity,enhancement,sc-21
+NIST_SP800_53,sc-22,Architecture and Provisioning for Name/Address Resolution Service,base_control,sc
+NIST_SP800_53,sc-23,Session Authenticity,base_control,sc
+NIST_SP800_53,sc-23.1,Invalidate Session Identifiers at Logout,enhancement,sc-23
+NIST_SP800_53,sc-23.2,User-initiated Logouts and Message Displays,enhancement,sc-23
+NIST_SP800_53,sc-23.3,Unique System-generated Session Identifiers,enhancement,sc-23
+NIST_SP800_53,sc-23.4,Unique Session Identifiers with Randomization,enhancement,sc-23
+NIST_SP800_53,sc-23.5,Allowed Certificate Authorities,enhancement,sc-23
+NIST_SP800_53,sc-24,Fail in Known State,base_control,sc
+NIST_SP800_53,sc-25,Thin Nodes,base_control,sc
+NIST_SP800_53,sc-26,Decoys,base_control,sc
+NIST_SP800_53,sc-26.1,Detection of Malicious Code,enhancement,sc-26
+NIST_SP800_53,sc-27,Platform-independent Applications,base_control,sc
+NIST_SP800_53,sc-28,Protection of Information at Rest,base_control,sc
+NIST_SP800_53,sc-28.1,Cryptographic Protection,enhancement,sc-28
+NIST_SP800_53,sc-28.2,Offline Storage,enhancement,sc-28
+NIST_SP800_53,sc-28.3,Cryptographic Keys,enhancement,sc-28
+NIST_SP800_53,sc-29,Heterogeneity,base_control,sc
+NIST_SP800_53,sc-29.1,Virtualization Techniques,enhancement,sc-29
+NIST_SP800_53,sc-30,Concealment and Misdirection,base_control,sc
+NIST_SP800_53,sc-30.1,Virtualization Techniques,enhancement,sc-30
+NIST_SP800_53,sc-30.2,Randomness,enhancement,sc-30
+NIST_SP800_53,sc-30.3,Change Processing and Storage Locations,enhancement,sc-30
+NIST_SP800_53,sc-30.4,Misleading Information,enhancement,sc-30
+NIST_SP800_53,sc-30.5,Concealment of System Components,enhancement,sc-30
+NIST_SP800_53,sc-31,Covert Channel Analysis,base_control,sc
+NIST_SP800_53,sc-31.1,Test Covert Channels for Exploitability,enhancement,sc-31
+NIST_SP800_53,sc-31.2,Maximum Bandwidth,enhancement,sc-31
+NIST_SP800_53,sc-31.3,Measure Bandwidth in Operational Environments,enhancement,sc-31
+NIST_SP800_53,sc-32,System Partitioning,base_control,sc
+NIST_SP800_53,sc-32.1,Separate Physical Domains for Privileged Functions,enhancement,sc-32
+NIST_SP800_53,sc-33,Transmission Preparation Integrity,base_control,sc
+NIST_SP800_53,sc-34,Non-modifiable Executable Programs,base_control,sc
+NIST_SP800_53,sc-34.1,No Writable Storage,enhancement,sc-34
+NIST_SP800_53,sc-34.2,Integrity Protection on Read-only Media,enhancement,sc-34
+NIST_SP800_53,sc-34.3,Hardware-based Protection,enhancement,sc-34
+NIST_SP800_53,sc-35,External Malicious Code Identification,base_control,sc
+NIST_SP800_53,sc-36,Distributed Processing and Storage,base_control,sc
+NIST_SP800_53,sc-36.1,Polling Techniques,enhancement,sc-36
+NIST_SP800_53,sc-36.2,Synchronization,enhancement,sc-36
+NIST_SP800_53,sc-37,Out-of-band Channels,base_control,sc
+NIST_SP800_53,sc-37.1,Ensure Delivery and Transmission,enhancement,sc-37
+NIST_SP800_53,sc-38,Operations Security,base_control,sc
+NIST_SP800_53,sc-39,Process Isolation,base_control,sc
+NIST_SP800_53,sc-39.1,Hardware Separation,enhancement,sc-39
+NIST_SP800_53,sc-39.2,Separate Execution Domain Per Thread,enhancement,sc-39
+NIST_SP800_53,sc-40,Wireless Link Protection,base_control,sc
+NIST_SP800_53,sc-40.1,Electromagnetic Interference,enhancement,sc-40
+NIST_SP800_53,sc-40.2,Reduce Detection Potential,enhancement,sc-40
+NIST_SP800_53,sc-40.3,Imitative or Manipulative Communications Deception,enhancement,sc-40
+NIST_SP800_53,sc-40.4,Signal Parameter Identification,enhancement,sc-40
+NIST_SP800_53,sc-41,Port and I/O Device Access,base_control,sc
+NIST_SP800_53,sc-42,Sensor Capability and Data,base_control,sc
+NIST_SP800_53,sc-42.1,Reporting to Authorized Individuals or Roles,enhancement,sc-42
+NIST_SP800_53,sc-42.2,Authorized Use,enhancement,sc-42
+NIST_SP800_53,sc-42.3,Prohibit Use of Devices,enhancement,sc-42
+NIST_SP800_53,sc-42.4,Notice of Collection,enhancement,sc-42
+NIST_SP800_53,sc-42.5,Collection Minimization,enhancement,sc-42
+NIST_SP800_53,sc-43,Usage Restrictions,base_control,sc
+NIST_SP800_53,sc-44,Detonation Chambers,base_control,sc
+NIST_SP800_53,sc-45,System Time Synchronization,base_control,sc
+NIST_SP800_53,sc-45.1,Synchronization with Authoritative Time Source,enhancement,sc-45
+NIST_SP800_53,sc-45.2,Secondary Authoritative Time Source,enhancement,sc-45
+NIST_SP800_53,sc-46,Cross Domain Policy Enforcement,base_control,sc
+NIST_SP800_53,sc-47,Alternate Communications Paths,base_control,sc
+NIST_SP800_53,sc-48,Sensor Relocation,base_control,sc
+NIST_SP800_53,sc-48.1,Dynamic Relocation of Sensors or Monitoring Capabilities,enhancement,sc-48
+NIST_SP800_53,sc-49,Hardware-enforced Separation and Policy Enforcement,base_control,sc
+NIST_SP800_53,sc-50,Software-enforced Separation and Policy Enforcement,base_control,sc
+NIST_SP800_53,sc-51,Hardware-based Protection,base_control,sc
+NIST_SP800_53,si,System and Information Integrity,group,
+NIST_SP800_53,si-1,Policy and Procedures,base_control,si
+NIST_SP800_53,si-2,Flaw Remediation,base_control,si
+NIST_SP800_53,si-2.1,Central Management,enhancement,si-2
+NIST_SP800_53,si-2.2,Automated Flaw Remediation Status,enhancement,si-2
+NIST_SP800_53,si-2.3,Time to Remediate Flaws and Benchmarks for Corrective Actions,enhancement,si-2
+NIST_SP800_53,si-2.4,Automated Patch Management Tools,enhancement,si-2
+NIST_SP800_53,si-2.5,Automatic Software and Firmware Updates,enhancement,si-2
+NIST_SP800_53,si-2.6,Removal of Previous Versions of Software and Firmware,enhancement,si-2
+NIST_SP800_53,si-2.7,Root Cause Analysis,enhancement,si-2
+NIST_SP800_53,si-3,Malicious Code Protection,base_control,si
+NIST_SP800_53,si-3.1,Central Management,enhancement,si-3
+NIST_SP800_53,si-3.2,Automatic Updates,enhancement,si-3
+NIST_SP800_53,si-3.3,Non-privileged Users,enhancement,si-3
+NIST_SP800_53,si-3.4,Updates Only by Privileged Users,enhancement,si-3
+NIST_SP800_53,si-3.5,Portable Storage Devices,enhancement,si-3
+NIST_SP800_53,si-3.6,Testing and Verification,enhancement,si-3
+NIST_SP800_53,si-3.7,Nonsignature-based Detection,enhancement,si-3
+NIST_SP800_53,si-3.8,Detect Unauthorized Commands,enhancement,si-3
+NIST_SP800_53,si-3.9,Authenticate Remote Commands,enhancement,si-3
+NIST_SP800_53,si-3.10,Malicious Code Analysis,enhancement,si-3
+NIST_SP800_53,si-4,System Monitoring,base_control,si
+NIST_SP800_53,si-4.1,System-wide Intrusion Detection System,enhancement,si-4
+NIST_SP800_53,si-4.2,Automated Tools and Mechanisms for Real-time Analysis,enhancement,si-4
+NIST_SP800_53,si-4.3,Automated Tool and Mechanism Integration,enhancement,si-4
+NIST_SP800_53,si-4.4,Inbound and Outbound Communications Traffic,enhancement,si-4
+NIST_SP800_53,si-4.5,System-generated Alerts,enhancement,si-4
+NIST_SP800_53,si-4.6,Restrict Non-privileged Users,enhancement,si-4
+NIST_SP800_53,si-4.7,Automated Response to Suspicious Events,enhancement,si-4
+NIST_SP800_53,si-4.8,Protection of Monitoring Information,enhancement,si-4
+NIST_SP800_53,si-4.9,Testing of Monitoring Tools and Mechanisms,enhancement,si-4
+NIST_SP800_53,si-4.10,Visibility of Encrypted Communications,enhancement,si-4
+NIST_SP800_53,si-4.11,Analyze Communications Traffic Anomalies,enhancement,si-4
+NIST_SP800_53,si-4.12,Automated Organization-generated Alerts,enhancement,si-4
+NIST_SP800_53,si-4.13,Analyze Traffic and Event Patterns,enhancement,si-4
+NIST_SP800_53,si-4.14,Wireless Intrusion Detection,enhancement,si-4
+NIST_SP800_53,si-4.15,Wireless to Wireline Communications,enhancement,si-4
+NIST_SP800_53,si-4.16,Correlate Monitoring Information,enhancement,si-4
+NIST_SP800_53,si-4.17,Integrated Situational Awareness,enhancement,si-4
+NIST_SP800_53,si-4.18,Analyze Traffic and Covert Exfiltration,enhancement,si-4
+NIST_SP800_53,si-4.19,Risk for Individuals,enhancement,si-4
+NIST_SP800_53,si-4.20,Privileged Users,enhancement,si-4
+NIST_SP800_53,si-4.21,Probationary Periods,enhancement,si-4
+NIST_SP800_53,si-4.22,Unauthorized Network Services,enhancement,si-4
+NIST_SP800_53,si-4.23,Host-based Devices,enhancement,si-4
+NIST_SP800_53,si-4.24,Indicators of Compromise,enhancement,si-4
+NIST_SP800_53,si-4.25,Optimize Network Traffic Analysis,enhancement,si-4
+NIST_SP800_53,si-5,"Security Alerts, Advisories, and Directives",base_control,si
+NIST_SP800_53,si-5.1,Automated Alerts and Advisories,enhancement,si-5
+NIST_SP800_53,si-6,Security and Privacy Function Verification,base_control,si
+NIST_SP800_53,si-6.1,Notification of Failed Security Tests,enhancement,si-6
+NIST_SP800_53,si-6.2,Automation Support for Distributed Testing,enhancement,si-6
+NIST_SP800_53,si-6.3,Report Verification Results,enhancement,si-6
+NIST_SP800_53,si-7,"Software, Firmware, and Information Integrity",base_control,si
+NIST_SP800_53,si-7.1,Integrity Checks,enhancement,si-7
+NIST_SP800_53,si-7.2,Automated Notifications of Integrity Violations,enhancement,si-7
+NIST_SP800_53,si-7.3,Centrally Managed Integrity Tools,enhancement,si-7
+NIST_SP800_53,si-7.4,Tamper-evident Packaging,enhancement,si-7
+NIST_SP800_53,si-7.5,Automated Response to Integrity Violations,enhancement,si-7
+NIST_SP800_53,si-7.6,Cryptographic Protection,enhancement,si-7
+NIST_SP800_53,si-7.7,Integration of Detection and Response,enhancement,si-7
+NIST_SP800_53,si-7.8,Auditing Capability for Significant Events,enhancement,si-7
+NIST_SP800_53,si-7.9,Verify Boot Process,enhancement,si-7
+NIST_SP800_53,si-7.10,Protection of Boot Firmware,enhancement,si-7
+NIST_SP800_53,si-7.11,Confined Environments with Limited Privileges,enhancement,si-7
+NIST_SP800_53,si-7.12,Integrity Verification,enhancement,si-7
+NIST_SP800_53,si-7.13,Code Execution in Protected Environments,enhancement,si-7
+NIST_SP800_53,si-7.14,Binary or Machine Executable Code,enhancement,si-7
+NIST_SP800_53,si-7.15,Code Authentication,enhancement,si-7
+NIST_SP800_53,si-7.16,Time Limit on Process Execution Without Supervision,enhancement,si-7
+NIST_SP800_53,si-7.17,Runtime Application Self-protection,enhancement,si-7
+NIST_SP800_53,si-8,Spam Protection,base_control,si
+NIST_SP800_53,si-8.1,Central Management,enhancement,si-8
+NIST_SP800_53,si-8.2,Automatic Updates,enhancement,si-8
+NIST_SP800_53,si-8.3,Continuous Learning Capability,enhancement,si-8
+NIST_SP800_53,si-9,Information Input Restrictions,base_control,si
+NIST_SP800_53,si-10,Information Input Validation,base_control,si
+NIST_SP800_53,si-10.1,Manual Override Capability,enhancement,si-10
+NIST_SP800_53,si-10.2,Review and Resolve Errors,enhancement,si-10
+NIST_SP800_53,si-10.3,Predictable Behavior,enhancement,si-10
+NIST_SP800_53,si-10.4,Timing Interactions,enhancement,si-10
+NIST_SP800_53,si-10.5,Restrict Inputs to Trusted Sources and Approved Formats,enhancement,si-10
+NIST_SP800_53,si-10.6,Injection Prevention,enhancement,si-10
+NIST_SP800_53,si-11,Error Handling,base_control,si
+NIST_SP800_53,si-12,Information Management and Retention,base_control,si
+NIST_SP800_53,si-12.1,Limit Personally Identifiable Information Elements,enhancement,si-12
+NIST_SP800_53,si-12.2,"Minimize Personally Identifiable Information in Testing, Training, and Research",enhancement,si-12
+NIST_SP800_53,si-12.3,Information Disposal,enhancement,si-12
+NIST_SP800_53,si-13,Predictable Failure Prevention,base_control,si
+NIST_SP800_53,si-13.1,Transferring Component Responsibilities,enhancement,si-13
+NIST_SP800_53,si-13.2,Time Limit on Process Execution Without Supervision,enhancement,si-13
+NIST_SP800_53,si-13.3,Manual Transfer Between Components,enhancement,si-13
+NIST_SP800_53,si-13.4,Standby Component Installation and Notification,enhancement,si-13
+NIST_SP800_53,si-13.5,Failover Capability,enhancement,si-13
+NIST_SP800_53,si-14,Non-persistence,base_control,si
+NIST_SP800_53,si-14.1,Refresh from Trusted Sources,enhancement,si-14
+NIST_SP800_53,si-14.2,Non-persistent Information,enhancement,si-14
+NIST_SP800_53,si-14.3,Non-persistent Connectivity,enhancement,si-14
+NIST_SP800_53,si-15,Information Output Filtering,base_control,si
+NIST_SP800_53,si-16,Memory Protection,base_control,si
+NIST_SP800_53,si-17,Fail-safe Procedures,base_control,si
+NIST_SP800_53,si-18,Personally Identifiable Information Quality Operations,base_control,si
+NIST_SP800_53,si-18.1,Automation Support,enhancement,si-18
+NIST_SP800_53,si-18.2,Data Tags,enhancement,si-18
+NIST_SP800_53,si-18.3,Collection,enhancement,si-18
+NIST_SP800_53,si-18.4,Individual Requests,enhancement,si-18
+NIST_SP800_53,si-18.5,Notice of Correction or Deletion,enhancement,si-18
+NIST_SP800_53,si-19,De-identification,base_control,si
+NIST_SP800_53,si-19.1,Collection,enhancement,si-19
+NIST_SP800_53,si-19.2,Archiving,enhancement,si-19
+NIST_SP800_53,si-19.3,Release,enhancement,si-19
+NIST_SP800_53,si-19.4,"Removal, Masking, Encryption, Hashing, or Replacement of Direct Identifiers",enhancement,si-19
+NIST_SP800_53,si-19.5,Statistical Disclosure Control,enhancement,si-19
+NIST_SP800_53,si-19.6,Differential Privacy,enhancement,si-19
+NIST_SP800_53,si-19.7,Validated Algorithms and Software,enhancement,si-19
+NIST_SP800_53,si-19.8,Motivated Intruder,enhancement,si-19
+NIST_SP800_53,si-20,Tainting,base_control,si
+NIST_SP800_53,si-21,Information Refresh,base_control,si
+NIST_SP800_53,si-22,Information Diversity,base_control,si
+NIST_SP800_53,si-23,Information Fragmentation,base_control,si
+NIST_SP800_53,sr,Supply Chain Risk Management,group,
+NIST_SP800_53,sr-1,Policy and Procedures,base_control,sr
+NIST_SP800_53,sr-2,Supply Chain Risk Management Plan,base_control,sr
+NIST_SP800_53,sr-2.1,Establish SCRM Team,enhancement,sr-2
+NIST_SP800_53,sr-3,Supply Chain Controls and Processes,base_control,sr
+NIST_SP800_53,sr-3.1,Diverse Supply Base,enhancement,sr-3
+NIST_SP800_53,sr-3.2,Limitation of Harm,enhancement,sr-3
+NIST_SP800_53,sr-3.3,Sub-tier Flow Down,enhancement,sr-3
+NIST_SP800_53,sr-4,Provenance,base_control,sr
+NIST_SP800_53,sr-4.1,Identity,enhancement,sr-4
+NIST_SP800_53,sr-4.2,Track and Trace,enhancement,sr-4
+NIST_SP800_53,sr-4.3,Validate as Genuine and Not Altered,enhancement,sr-4
+NIST_SP800_53,sr-4.4,Supply Chain Integrity — Pedigree,enhancement,sr-4
+NIST_SP800_53,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr
+NIST_SP800_53,sr-5.1,Adequate Supply,enhancement,sr-5
+NIST_SP800_53,sr-5.2,"Assessments Prior to Selection, Acceptance, Modification, or Update",enhancement,sr-5
+NIST_SP800_53,sr-6,Supplier Assessments and Reviews,base_control,sr
+NIST_SP800_53,sr-6.1,Testing and Analysis,enhancement,sr-6
+NIST_SP800_53,sr-7,Supply Chain Operations Security,base_control,sr
+NIST_SP800_53,sr-8,Notification Agreements,base_control,sr
+NIST_SP800_53,sr-9,Tamper Resistance and Detection,base_control,sr
+NIST_SP800_53,sr-9.1,Multiple Stages of System Development Life Cycle,enhancement,sr-9
+NIST_SP800_53,sr-10,Inspection of Systems or Components,base_control,sr
+NIST_SP800_53,sr-11,Component Authenticity,base_control,sr
+NIST_SP800_53,sr-11.1,Anti-counterfeit Training,enhancement,sr-11
+NIST_SP800_53,sr-11.2,Configuration Control for Component Service and Repair,enhancement,sr-11
+NIST_SP800_53,sr-11.3,Anti-counterfeit Scanning,enhancement,sr-11
+NIST_SP800_53,sr-12,Component Disposal,base_control,sr

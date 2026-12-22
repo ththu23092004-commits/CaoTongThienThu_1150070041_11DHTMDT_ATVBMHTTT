@@ -1,0 +1,738 @@
+﻿csf_subcategory,sp80053_original,sp80053_normalized,matched,inventory_id,inventory_title,inventory_type,normalized_id,base_id,diagnostic_status
+GV.OC-01,PM-11,pm-11,True,pm-11,Mission and Business Process Definition,base_control,pm-11,pm-11,EXACT_MATCH
+GV.OC-02,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.OC-02,PM-18,pm-18,True,pm-18,Privacy Program Plan,base_control,pm-18,pm-18,EXACT_MATCH
+GV.OC-02,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.OC-02,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+GV.OC-02,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+GV.OC-02,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+GV.OC-02,SR-08,sr-8,True,sr-8,Notification Agreements,base_control,sr-8,sr-8,EXACT_MATCH
+GV.OC-03,AC-01,ac-1,True,ac-1,Policy and Procedures,base_control,ac-1,ac-1,EXACT_MATCH
+GV.OC-03,AT-01,at-1,True,at-1,Policy and Procedures,base_control,at-1,at-1,EXACT_MATCH
+GV.OC-03,AU-01,au-1,True,au-1,Policy and Procedures,base_control,au-1,au-1,EXACT_MATCH
+GV.OC-03,CA-01,ca-1,True,ca-1,Policy and Procedures,base_control,ca-1,ca-1,EXACT_MATCH
+GV.OC-03,CM-01,cm-1,True,cm-1,Policy and Procedures,base_control,cm-1,cm-1,EXACT_MATCH
+GV.OC-03,CP-01,cp-1,True,cp-1,Policy and Procedures,base_control,cp-1,cp-1,EXACT_MATCH
+GV.OC-03,IA-01,ia-1,True,ia-1,Policy and Procedures,base_control,ia-1,ia-1,EXACT_MATCH
+GV.OC-03,IR-01,ir-1,True,ir-1,Policy and Procedures,base_control,ir-1,ir-1,EXACT_MATCH
+GV.OC-03,MA-01,ma-1,True,ma-1,Policy and Procedures,base_control,ma-1,ma-1,EXACT_MATCH
+GV.OC-03,MP-01,mp-1,True,mp-1,Policy and Procedures,base_control,mp-1,mp-1,EXACT_MATCH
+GV.OC-03,PE-01,pe-1,True,pe-1,Policy and Procedures,base_control,pe-1,pe-1,EXACT_MATCH
+GV.OC-03,PL-01,pl-1,True,pl-1,Policy and Procedures,base_control,pl-1,pl-1,EXACT_MATCH
+GV.OC-03,PM-01,pm-1,True,pm-1,Information Security Program Plan,base_control,pm-1,pm-1,EXACT_MATCH
+GV.OC-03,PS-01,ps-1,True,ps-1,Policy and Procedures,base_control,ps-1,ps-1,EXACT_MATCH
+GV.OC-03,PT-01,pt-1,True,pt-1,Policy and Procedures,base_control,pt-1,pt-1,EXACT_MATCH
+GV.OC-03,RA-01,ra-1,True,ra-1,Policy and Procedures,base_control,ra-1,ra-1,EXACT_MATCH
+GV.OC-03,SA-01,sa-1,True,sa-1,Policy and Procedures,base_control,sa-1,sa-1,EXACT_MATCH
+GV.OC-03,SC-01,sc-1,True,sc-1,Policy and Procedures,base_control,sc-1,sc-1,EXACT_MATCH
+GV.OC-03,SI-01,si-1,True,si-1,Policy and Procedures,base_control,si-1,si-1,EXACT_MATCH
+GV.OC-03,SR-01,sr-1,True,sr-1,Policy and Procedures,base_control,sr-1,sr-1,EXACT_MATCH
+GV.OC-03,PM-28,pm-28,True,pm-28,Risk Framing,base_control,pm-28,pm-28,EXACT_MATCH
+GV.OC-04,PM-08,pm-8,True,pm-8,Critical Infrastructure Plan,base_control,pm-8,pm-8,EXACT_MATCH
+GV.OC-04,PM-11,pm-11,True,pm-11,Mission and Business Process Definition,base_control,pm-11,pm-11,EXACT_MATCH
+GV.OC-04,CP-02(08),cp-2.8,True,cp-2.8,Identify Critical Assets,enhancement,cp-2(8),cp-2,EXACT_MATCH
+GV.OC-04,PM-30(01),pm-30.1,True,pm-30.1,Suppliers of Critical or Mission-essential Items,enhancement,pm-30(1),pm-30,EXACT_MATCH
+GV.OC-04,RA-09,ra-9,True,ra-9,Criticality Analysis,base_control,ra-9,ra-9,EXACT_MATCH
+GV.OC-05,PM-11,pm-11,True,pm-11,Mission and Business Process Definition,base_control,pm-11,pm-11,EXACT_MATCH
+GV.OC-05,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.OC-05,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+GV.OC-05,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+GV.OC-05,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+GV.RM-01,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.RM-01,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+GV.RM-01,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+GV.RM-02,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.RM-03,PM-03,pm-3,True,pm-3,Information Security and Privacy Resources,base_control,pm-3,pm-3,EXACT_MATCH
+GV.RM-03,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.RM-03,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.RM-03,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+GV.RM-03,SA-24,sa-24,True,sa-24,Design For Cyber Resiliency,base_control,sa-24,sa-24,NO_MATCH
+GV.RM-03,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+GV.RM-04,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.RM-04,PM-28,pm-28,True,pm-28,Risk Framing,base_control,pm-28,pm-28,EXACT_MATCH
+GV.RM-04,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.RM-04,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+GV.RM-05,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.RM-05,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.RM-06,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.RM-06,PM-18,pm-18,True,pm-18,Privacy Program Plan,base_control,pm-18,pm-18,EXACT_MATCH
+GV.RM-06,PM-28,pm-28,True,pm-28,Risk Framing,base_control,pm-28,pm-28,EXACT_MATCH
+GV.RM-06,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.RM-06,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+GV.RM-07,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.RM-07,PM-18,pm-18,True,pm-18,Privacy Program Plan,base_control,pm-18,pm-18,EXACT_MATCH
+GV.RM-07,PM-28,pm-28,True,pm-28,Risk Framing,base_control,pm-28,pm-28,EXACT_MATCH
+GV.RM-07,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.RM-07,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+GV.RR-01,PM-02,pm-2,True,pm-2,Information Security Program Leadership Role,base_control,pm-2,pm-2,EXACT_MATCH
+GV.RR-01,PM-19,pm-19,True,pm-19,Privacy Program Leadership Role,base_control,pm-19,pm-19,EXACT_MATCH
+GV.RR-01,PM-23,pm-23,True,pm-23,Data Governance Body,base_control,pm-23,pm-23,EXACT_MATCH
+GV.RR-01,PM-24,pm-24,True,pm-24,Data Integrity Board,base_control,pm-24,pm-24,EXACT_MATCH
+GV.RR-01,PM-29,pm-29,True,pm-29,Risk Management Program Leadership Roles,base_control,pm-29,pm-29,EXACT_MATCH
+GV.RR-02,PM-02,pm-2,True,pm-2,Information Security Program Leadership Role,base_control,pm-2,pm-2,EXACT_MATCH
+GV.RR-02,PM-13,pm-13,True,pm-13,Security and Privacy Workforce,base_control,pm-13,pm-13,EXACT_MATCH
+GV.RR-02,PM-19,pm-19,True,pm-19,Privacy Program Leadership Role,base_control,pm-19,pm-19,EXACT_MATCH
+GV.RR-02,PM-23,pm-23,True,pm-23,Data Governance Body,base_control,pm-23,pm-23,EXACT_MATCH
+GV.RR-02,PM-24,pm-24,True,pm-24,Data Integrity Board,base_control,pm-24,pm-24,EXACT_MATCH
+GV.RR-02,PM-29,pm-29,True,pm-29,Risk Management Program Leadership Roles,base_control,pm-29,pm-29,EXACT_MATCH
+GV.RR-03,PM-03,pm-3,True,pm-3,Information Security and Privacy Resources,base_control,pm-3,pm-3,EXACT_MATCH
+GV.RR-04,PM-13,pm-13,True,pm-13,Security and Privacy Workforce,base_control,pm-13,pm-13,EXACT_MATCH
+GV.RR-04,PS-01,ps-1,True,ps-1,Policy and Procedures,base_control,ps-1,ps-1,EXACT_MATCH
+GV.RR-04,PS-07,ps-7,True,ps-7,External Personnel Security,base_control,ps-7,ps-7,EXACT_MATCH
+GV.RR-04,PS-09,ps-9,True,ps-9,Position Descriptions,base_control,ps-9,ps-9,EXACT_MATCH
+GV.PO-01,AC-01,ac-1,True,ac-1,Policy and Procedures,base_control,ac-1,ac-1,EXACT_MATCH
+GV.PO-01,AT-01,at-1,True,at-1,Policy and Procedures,base_control,at-1,at-1,EXACT_MATCH
+GV.PO-01,AU-01,au-1,True,au-1,Policy and Procedures,base_control,au-1,au-1,EXACT_MATCH
+GV.PO-01,CA-01,ca-1,True,ca-1,Policy and Procedures,base_control,ca-1,ca-1,EXACT_MATCH
+GV.PO-01,CM-01,cm-1,True,cm-1,Policy and Procedures,base_control,cm-1,cm-1,EXACT_MATCH
+GV.PO-01,CP-01,cp-1,True,cp-1,Policy and Procedures,base_control,cp-1,cp-1,EXACT_MATCH
+GV.PO-01,IA-01,ia-1,True,ia-1,Policy and Procedures,base_control,ia-1,ia-1,EXACT_MATCH
+GV.PO-01,IR-01,ir-1,True,ir-1,Policy and Procedures,base_control,ir-1,ir-1,EXACT_MATCH
+GV.PO-01,MA-01,ma-1,True,ma-1,Policy and Procedures,base_control,ma-1,ma-1,EXACT_MATCH
+GV.PO-01,MP-01,mp-1,True,mp-1,Policy and Procedures,base_control,mp-1,mp-1,EXACT_MATCH
+GV.PO-01,PE-01,pe-1,True,pe-1,Policy and Procedures,base_control,pe-1,pe-1,EXACT_MATCH
+GV.PO-01,PL-01,pl-1,True,pl-1,Policy and Procedures,base_control,pl-1,pl-1,EXACT_MATCH
+GV.PO-01,PM-01,pm-1,True,pm-1,Information Security Program Plan,base_control,pm-1,pm-1,EXACT_MATCH
+GV.PO-01,PS-01,ps-1,True,ps-1,Policy and Procedures,base_control,ps-1,ps-1,EXACT_MATCH
+GV.PO-01,PT-01,pt-1,True,pt-1,Policy and Procedures,base_control,pt-1,pt-1,EXACT_MATCH
+GV.PO-01,RA-01,ra-1,True,ra-1,Policy and Procedures,base_control,ra-1,ra-1,EXACT_MATCH
+GV.PO-01,SA-01,sa-1,True,sa-1,Policy and Procedures,base_control,sa-1,sa-1,EXACT_MATCH
+GV.PO-01,SC-01,sc-1,True,sc-1,Policy and Procedures,base_control,sc-1,sc-1,EXACT_MATCH
+GV.PO-01,SI-01,si-1,True,si-1,Policy and Procedures,base_control,si-1,si-1,EXACT_MATCH
+GV.PO-01,SR-01,sr-1,True,sr-1,Policy and Procedures,base_control,sr-1,sr-1,EXACT_MATCH
+GV.PO-02,AC-01,ac-1,True,ac-1,Policy and Procedures,base_control,ac-1,ac-1,EXACT_MATCH
+GV.PO-02,AT-01,at-1,True,at-1,Policy and Procedures,base_control,at-1,at-1,EXACT_MATCH
+GV.PO-02,AU-01,au-1,True,au-1,Policy and Procedures,base_control,au-1,au-1,EXACT_MATCH
+GV.PO-02,CA-01,ca-1,True,ca-1,Policy and Procedures,base_control,ca-1,ca-1,EXACT_MATCH
+GV.PO-02,CM-01,cm-1,True,cm-1,Policy and Procedures,base_control,cm-1,cm-1,EXACT_MATCH
+GV.PO-02,CP-01,cp-1,True,cp-1,Policy and Procedures,base_control,cp-1,cp-1,EXACT_MATCH
+GV.PO-02,IA-01,ia-1,True,ia-1,Policy and Procedures,base_control,ia-1,ia-1,EXACT_MATCH
+GV.PO-02,IR-01,ir-1,True,ir-1,Policy and Procedures,base_control,ir-1,ir-1,EXACT_MATCH
+GV.PO-02,MA-01,ma-1,True,ma-1,Policy and Procedures,base_control,ma-1,ma-1,EXACT_MATCH
+GV.PO-02,MP-01,mp-1,True,mp-1,Policy and Procedures,base_control,mp-1,mp-1,EXACT_MATCH
+GV.PO-02,PE-01,pe-1,True,pe-1,Policy and Procedures,base_control,pe-1,pe-1,EXACT_MATCH
+GV.PO-02,PL-01,pl-1,True,pl-1,Policy and Procedures,base_control,pl-1,pl-1,EXACT_MATCH
+GV.PO-02,PM-01,pm-1,True,pm-1,Information Security Program Plan,base_control,pm-1,pm-1,EXACT_MATCH
+GV.PO-02,PS-01,ps-1,True,ps-1,Policy and Procedures,base_control,ps-1,ps-1,EXACT_MATCH
+GV.PO-02,PT-01,pt-1,True,pt-1,Policy and Procedures,base_control,pt-1,pt-1,EXACT_MATCH
+GV.PO-02,RA-01,ra-1,True,ra-1,Policy and Procedures,base_control,ra-1,ra-1,EXACT_MATCH
+GV.PO-02,SA-01,sa-1,True,sa-1,Policy and Procedures,base_control,sa-1,sa-1,EXACT_MATCH
+GV.PO-02,SC-01,sc-1,True,sc-1,Policy and Procedures,base_control,sc-1,sc-1,EXACT_MATCH
+GV.PO-02,SI-01,si-1,True,si-1,Policy and Procedures,base_control,si-1,si-1,EXACT_MATCH
+GV.PO-02,SR-01,sr-1,True,sr-1,Policy and Procedures,base_control,sr-1,sr-1,EXACT_MATCH
+GV.OV-01,AC-01,ac-1,True,ac-1,Policy and Procedures,base_control,ac-1,ac-1,EXACT_MATCH
+GV.OV-01,AT-01,at-1,True,at-1,Policy and Procedures,base_control,at-1,at-1,EXACT_MATCH
+GV.OV-01,AU-01,au-1,True,au-1,Policy and Procedures,base_control,au-1,au-1,EXACT_MATCH
+GV.OV-01,CA-01,ca-1,True,ca-1,Policy and Procedures,base_control,ca-1,ca-1,EXACT_MATCH
+GV.OV-01,CM-01,cm-1,True,cm-1,Policy and Procedures,base_control,cm-1,cm-1,EXACT_MATCH
+GV.OV-01,CP-01,cp-1,True,cp-1,Policy and Procedures,base_control,cp-1,cp-1,EXACT_MATCH
+GV.OV-01,IA-01,ia-1,True,ia-1,Policy and Procedures,base_control,ia-1,ia-1,EXACT_MATCH
+GV.OV-01,IR-01,ir-1,True,ir-1,Policy and Procedures,base_control,ir-1,ir-1,EXACT_MATCH
+GV.OV-01,MA-01,ma-1,True,ma-1,Policy and Procedures,base_control,ma-1,ma-1,EXACT_MATCH
+GV.OV-01,MP-01,mp-1,True,mp-1,Policy and Procedures,base_control,mp-1,mp-1,EXACT_MATCH
+GV.OV-01,PE-01,pe-1,True,pe-1,Policy and Procedures,base_control,pe-1,pe-1,EXACT_MATCH
+GV.OV-01,PL-01,pl-1,True,pl-1,Policy and Procedures,base_control,pl-1,pl-1,EXACT_MATCH
+GV.OV-01,PM-01,pm-1,True,pm-1,Information Security Program Plan,base_control,pm-1,pm-1,EXACT_MATCH
+GV.OV-01,PS-01,ps-1,True,ps-1,Policy and Procedures,base_control,ps-1,ps-1,EXACT_MATCH
+GV.OV-01,PT-01,pt-1,True,pt-1,Policy and Procedures,base_control,pt-1,pt-1,EXACT_MATCH
+GV.OV-01,RA-01,ra-1,True,ra-1,Policy and Procedures,base_control,ra-1,ra-1,EXACT_MATCH
+GV.OV-01,SA-01,sa-1,True,sa-1,Policy and Procedures,base_control,sa-1,sa-1,EXACT_MATCH
+GV.OV-01,SC-01,sc-1,True,sc-1,Policy and Procedures,base_control,sc-1,sc-1,EXACT_MATCH
+GV.OV-01,SI-01,si-1,True,si-1,Policy and Procedures,base_control,si-1,si-1,EXACT_MATCH
+GV.OV-01,SR-01,sr-1,True,sr-1,Policy and Procedures,base_control,sr-1,sr-1,EXACT_MATCH
+GV.OV-01,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.OV-01,PM-18,pm-18,True,pm-18,Privacy Program Plan,base_control,pm-18,pm-18,EXACT_MATCH
+GV.OV-01,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.OV-01,PM-31,pm-31,True,pm-31,Continuous Monitoring Strategy,base_control,pm-31,pm-31,EXACT_MATCH
+GV.OV-01,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+GV.OV-01,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+GV.OV-02,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.OV-02,PM-19,pm-19,True,pm-19,Privacy Program Leadership Role,base_control,pm-19,pm-19,EXACT_MATCH
+GV.OV-02,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.OV-02,PM-31,pm-31,True,pm-31,Continuous Monitoring Strategy,base_control,pm-31,pm-31,EXACT_MATCH
+GV.OV-02,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+GV.OV-02,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+GV.OV-03,PM-04,pm-4,True,pm-4,Plan of Action and Milestones Process,base_control,pm-4,pm-4,EXACT_MATCH
+GV.OV-03,PM-06,pm-6,True,pm-6,Measures of Performance,base_control,pm-6,pm-6,EXACT_MATCH
+GV.OV-03,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+GV.OV-03,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+GV.SC-01,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.SC-01,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+GV.SC-01,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+GV.SC-02,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+GV.SC-02,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+GV.SC-02,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+GV.SC-03,AC-01,ac-1,True,ac-1,Policy and Procedures,base_control,ac-1,ac-1,EXACT_MATCH
+GV.SC-03,AT-01,at-1,True,at-1,Policy and Procedures,base_control,at-1,at-1,EXACT_MATCH
+GV.SC-03,AU-01,au-1,True,au-1,Policy and Procedures,base_control,au-1,au-1,EXACT_MATCH
+GV.SC-03,CA-01,ca-1,True,ca-1,Policy and Procedures,base_control,ca-1,ca-1,EXACT_MATCH
+GV.SC-03,CM-01,cm-1,True,cm-1,Policy and Procedures,base_control,cm-1,cm-1,EXACT_MATCH
+GV.SC-03,CP-01,cp-1,True,cp-1,Policy and Procedures,base_control,cp-1,cp-1,EXACT_MATCH
+GV.SC-03,IA-01,ia-1,True,ia-1,Policy and Procedures,base_control,ia-1,ia-1,EXACT_MATCH
+GV.SC-03,IR-01,ir-1,True,ir-1,Policy and Procedures,base_control,ir-1,ir-1,EXACT_MATCH
+GV.SC-03,MA-01,ma-1,True,ma-1,Policy and Procedures,base_control,ma-1,ma-1,EXACT_MATCH
+GV.SC-03,MP-01,mp-1,True,mp-1,Policy and Procedures,base_control,mp-1,mp-1,EXACT_MATCH
+GV.SC-03,PE-01,pe-1,True,pe-1,Policy and Procedures,base_control,pe-1,pe-1,EXACT_MATCH
+GV.SC-03,PL-01,pl-1,True,pl-1,Policy and Procedures,base_control,pl-1,pl-1,EXACT_MATCH
+GV.SC-03,PM-01,pm-1,True,pm-1,Information Security Program Plan,base_control,pm-1,pm-1,EXACT_MATCH
+GV.SC-03,PS-01,ps-1,True,ps-1,Policy and Procedures,base_control,ps-1,ps-1,EXACT_MATCH
+GV.SC-03,PT-01,pt-1,True,pt-1,Policy and Procedures,base_control,pt-1,pt-1,EXACT_MATCH
+GV.SC-03,RA-01,ra-1,True,ra-1,Policy and Procedures,base_control,ra-1,ra-1,EXACT_MATCH
+GV.SC-03,SA-01,sa-1,True,sa-1,Policy and Procedures,base_control,sa-1,sa-1,EXACT_MATCH
+GV.SC-03,SC-01,sc-1,True,sc-1,Policy and Procedures,base_control,sc-1,sc-1,EXACT_MATCH
+GV.SC-03,SI-01,si-1,True,si-1,Policy and Procedures,base_control,si-1,si-1,EXACT_MATCH
+GV.SC-03,SR-01,sr-1,True,sr-1,Policy and Procedures,base_control,sr-1,sr-1,EXACT_MATCH
+GV.SC-03,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.SC-03,PM-18,pm-18,True,pm-18,Privacy Program Plan,base_control,pm-18,pm-18,EXACT_MATCH
+GV.SC-03,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.SC-03,PM-31,pm-31,True,pm-31,Continuous Monitoring Strategy,base_control,pm-31,pm-31,EXACT_MATCH
+GV.SC-03,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+GV.SC-03,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+GV.SC-03,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+GV.SC-03,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+GV.SC-04,RA-09,ra-9,True,ra-9,Criticality Analysis,base_control,ra-9,ra-9,EXACT_MATCH
+GV.SC-04,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+GV.SC-04,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+GV.SC-05,SA-04,sa-4,True,sa-4,Acquisition Process,base_control,sa-4,sa-4,EXACT_MATCH
+GV.SC-05,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+GV.SC-05,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+GV.SC-05,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+GV.SC-05,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+GV.SC-05,SR-10,sr-10,True,sr-10,Inspection of Systems or Components,base_control,sr-10,sr-10,EXACT_MATCH
+GV.SC-06,SA-04,sa-4,True,sa-4,Acquisition Process,base_control,sa-4,sa-4,EXACT_MATCH
+GV.SC-06,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+GV.SC-06,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+GV.SC-06,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+GV.SC-07,RA-09,ra-9,True,ra-9,Criticality Analysis,base_control,ra-9,ra-9,EXACT_MATCH
+GV.SC-07,SA-04,sa-4,True,sa-4,Acquisition Process,base_control,sa-4,sa-4,EXACT_MATCH
+GV.SC-07,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+GV.SC-07,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+GV.SC-07,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+GV.SC-08,SA-04,sa-4,True,sa-4,Acquisition Process,base_control,sa-4,sa-4,EXACT_MATCH
+GV.SC-08,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+GV.SC-08,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+GV.SC-08,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+GV.SC-08,SR-08,sr-8,True,sr-8,Notification Agreements,base_control,sr-8,sr-8,EXACT_MATCH
+GV.SC-08,CP-01,cp-1,True,cp-1,Policy and Procedures,base_control,cp-1,cp-1,EXACT_MATCH
+GV.SC-08,IR-01,ir-1,True,ir-1,Policy and Procedures,base_control,ir-1,ir-1,EXACT_MATCH
+GV.SC-09,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+GV.SC-09,PM-19,pm-19,True,pm-19,Privacy Program Leadership Role,base_control,pm-19,pm-19,EXACT_MATCH
+GV.SC-09,PM-28,pm-28,True,pm-28,Risk Framing,base_control,pm-28,pm-28,EXACT_MATCH
+GV.SC-09,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+GV.SC-09,PM-31,pm-31,True,pm-31,Continuous Monitoring Strategy,base_control,pm-31,pm-31,EXACT_MATCH
+GV.SC-09,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+GV.SC-09,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+GV.SC-09,SA-04,sa-4,True,sa-4,Acquisition Process,base_control,sa-4,sa-4,EXACT_MATCH
+GV.SC-09,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+GV.SC-09,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+GV.SC-09,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+GV.SC-09,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+GV.SC-09,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+GV.SC-10,PM-31,pm-31,True,pm-31,Continuous Monitoring Strategy,base_control,pm-31,pm-31,EXACT_MATCH
+GV.SC-10,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+GV.SC-10,RA-05,ra-5,True,ra-5,Vulnerability Monitoring and Scanning,base_control,ra-5,ra-5,EXACT_MATCH
+GV.SC-10,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+GV.SC-10,SA-04,sa-4,True,sa-4,Acquisition Process,base_control,sa-4,sa-4,EXACT_MATCH
+GV.SC-10,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+GV.SC-10,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+GV.SC-10,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+GV.SC-10,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+GV.SC-10,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+ID.AM-01,CM-08,cm-8,True,cm-8,System Component Inventory,base_control,cm-8,cm-8,EXACT_MATCH
+ID.AM-01,PM-05,pm-5,True,pm-5,System Inventory,base_control,pm-5,pm-5,EXACT_MATCH
+ID.AM-02,AC-20,ac-20,True,ac-20,Use of External Systems,base_control,ac-20,ac-20,EXACT_MATCH
+ID.AM-02,CM-08,cm-8,True,cm-8,System Component Inventory,base_control,cm-8,cm-8,EXACT_MATCH
+ID.AM-02,PM-05,pm-5,True,pm-5,System Inventory,base_control,pm-5,pm-5,EXACT_MATCH
+ID.AM-02,SA-05,sa-5,True,sa-5,System Documentation,base_control,sa-5,sa-5,EXACT_MATCH
+ID.AM-02,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+ID.AM-03,AC-04,ac-4,True,ac-4,Information Flow Enforcement,base_control,ac-4,ac-4,EXACT_MATCH
+ID.AM-03,CA-03,ca-3,True,ca-3,Information Exchange,base_control,ca-3,ca-3,EXACT_MATCH
+ID.AM-03,CA-09,ca-9,True,ca-9,Internal System Connections,base_control,ca-9,ca-9,EXACT_MATCH
+ID.AM-03,PL-02,pl-2,True,pl-2,System Security and Privacy Plans,base_control,pl-2,pl-2,EXACT_MATCH
+ID.AM-03,PL-08,pl-8,True,pl-8,Security and Privacy Architectures,base_control,pl-8,pl-8,EXACT_MATCH
+ID.AM-03,PM-07,pm-7,True,pm-7,Enterprise Architecture,base_control,pm-7,pm-7,EXACT_MATCH
+ID.AM-04,AC-20,ac-20,True,ac-20,Use of External Systems,base_control,ac-20,ac-20,EXACT_MATCH
+ID.AM-04,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+ID.AM-04,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+ID.AM-05,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+ID.AM-05,RA-09,ra-9,True,ra-9,Criticality Analysis,base_control,ra-9,ra-9,EXACT_MATCH
+ID.AM-05,RA-02,ra-2,True,ra-2,Security Categorization,base_control,ra-2,ra-2,EXACT_MATCH
+ID.AM-07,CM-12,cm-12,True,cm-12,Information Location,base_control,cm-12,cm-12,EXACT_MATCH
+ID.AM-07,CM-13,cm-13,True,cm-13,Data Action Mapping,base_control,cm-13,cm-13,EXACT_MATCH
+ID.AM-07,SI-12,si-12,True,si-12,Information Management and Retention,base_control,si-12,si-12,EXACT_MATCH
+ID.AM-08,CM-09,cm-9,True,cm-9,Configuration Management Plan,base_control,cm-9,cm-9,EXACT_MATCH
+ID.AM-08,CM-13,cm-13,True,cm-13,Data Action Mapping,base_control,cm-13,cm-13,EXACT_MATCH
+ID.AM-08,MA-02,ma-2,True,ma-2,Controlled Maintenance,base_control,ma-2,ma-2,EXACT_MATCH
+ID.AM-08,MA-06,ma-6,True,ma-6,Timely Maintenance,base_control,ma-6,ma-6,EXACT_MATCH
+ID.AM-08,PL-02,pl-2,True,pl-2,System Security and Privacy Plans,base_control,pl-2,pl-2,EXACT_MATCH
+ID.AM-08,PM-22,pm-22,True,pm-22,Personally Identifiable Information Quality Management,base_control,pm-22,pm-22,EXACT_MATCH
+ID.AM-08,PM-23,pm-23,True,pm-23,Data Governance Body,base_control,pm-23,pm-23,EXACT_MATCH
+ID.AM-08,SA-03,sa-3,True,sa-3,System Development Life Cycle,base_control,sa-3,sa-3,EXACT_MATCH
+ID.AM-08,SA-04,sa-4,True,sa-4,Acquisition Process,base_control,sa-4,sa-4,EXACT_MATCH
+ID.AM-08,SA-08,sa-8,True,sa-8,Security and Privacy Engineering Principles,base_control,sa-8,sa-8,EXACT_MATCH
+ID.AM-08,SA-22,sa-22,True,sa-22,Unsupported System Components,base_control,sa-22,sa-22,EXACT_MATCH
+ID.AM-08,SI-12,si-12,True,si-12,Information Management and Retention,base_control,si-12,si-12,EXACT_MATCH
+ID.AM-08,SI-18,si-18,True,si-18,Personally Identifiable Information Quality Operations,base_control,si-18,si-18,EXACT_MATCH
+ID.AM-08,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+ID.AM-08,SR-12,sr-12,True,sr-12,Component Disposal,base_control,sr-12,sr-12,EXACT_MATCH
+ID.RA-01,CA-02,ca-2,True,ca-2,Control Assessments,base_control,ca-2,ca-2,EXACT_MATCH
+ID.RA-01,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+ID.RA-01,CA-08,ca-8,True,ca-8,Penetration Testing,base_control,ca-8,ca-8,EXACT_MATCH
+ID.RA-01,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+ID.RA-01,RA-05,ra-5,True,ra-5,Vulnerability Monitoring and Scanning,base_control,ra-5,ra-5,EXACT_MATCH
+ID.RA-01,SA-11(02),sa-11.2,True,sa-11.2,Threat Modeling and Vulnerability Analyses,enhancement,sa-11(2),sa-11,EXACT_MATCH
+ID.RA-01,SA-15(07),sa-15.7,True,sa-15.7,Automated Vulnerability Analysis,enhancement,sa-15(7),sa-15,EXACT_MATCH
+ID.RA-01,SA-15(08),sa-15.8,True,sa-15.8,Reuse of Threat and Vulnerability Information,enhancement,sa-15(8),sa-15,EXACT_MATCH
+ID.RA-01,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+ID.RA-01,SI-05,si-5,True,si-5,"Security Alerts, Advisories, and Directives",base_control,si-5,si-5,EXACT_MATCH
+ID.RA-02,SI-05,si-5,True,si-5,"Security Alerts, Advisories, and Directives",base_control,si-5,si-5,EXACT_MATCH
+ID.RA-02,PM-15,pm-15,True,pm-15,Security and Privacy Groups and Associations,base_control,pm-15,pm-15,EXACT_MATCH
+ID.RA-02,PM-16,pm-16,True,pm-16,Threat Awareness Program,base_control,pm-16,pm-16,EXACT_MATCH
+ID.RA-03,PM-12,pm-12,True,pm-12,Insider Threat Program,base_control,pm-12,pm-12,EXACT_MATCH
+ID.RA-03,PM-16,pm-16,True,pm-16,Threat Awareness Program,base_control,pm-16,pm-16,EXACT_MATCH
+ID.RA-03,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+ID.RA-03,SI-05,si-5,True,si-5,"Security Alerts, Advisories, and Directives",base_control,si-5,si-5,EXACT_MATCH
+ID.RA-04,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+ID.RA-04,PM-11,pm-11,True,pm-11,Mission and Business Process Definition,base_control,pm-11,pm-11,EXACT_MATCH
+ID.RA-04,RA-02,ra-2,True,ra-2,Security Categorization,base_control,ra-2,ra-2,EXACT_MATCH
+ID.RA-04,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+ID.RA-04,RA-08,ra-8,True,ra-8,Privacy Impact Assessments,base_control,ra-8,ra-8,EXACT_MATCH
+ID.RA-04,RA-09,ra-9,True,ra-9,Criticality Analysis,base_control,ra-9,ra-9,EXACT_MATCH
+ID.RA-05,PM-16,pm-16,True,pm-16,Threat Awareness Program,base_control,pm-16,pm-16,EXACT_MATCH
+ID.RA-05,RA-02,ra-2,True,ra-2,Security Categorization,base_control,ra-2,ra-2,EXACT_MATCH
+ID.RA-05,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+ID.RA-05,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+ID.RA-06,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+ID.RA-06,PM-18,pm-18,True,pm-18,Privacy Program Plan,base_control,pm-18,pm-18,EXACT_MATCH
+ID.RA-06,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+ID.RA-06,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+ID.RA-07,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+ID.RA-07,CM-03,cm-3,True,cm-3,Configuration Change Control,base_control,cm-3,cm-3,EXACT_MATCH
+ID.RA-07,CM-04,cm-4,True,cm-4,Impact Analyses,base_control,cm-4,cm-4,EXACT_MATCH
+ID.RA-08,RA-05,ra-5,True,ra-5,Vulnerability Monitoring and Scanning,base_control,ra-5,ra-5,EXACT_MATCH
+ID.RA-09,SA-04,sa-4,True,sa-4,Acquisition Process,base_control,sa-4,sa-4,EXACT_MATCH
+ID.RA-09,SA-05,sa-5,True,sa-5,System Documentation,base_control,sa-5,sa-5,EXACT_MATCH
+ID.RA-09,SA-10,sa-10,True,sa-10,Developer Configuration Management,base_control,sa-10,sa-10,EXACT_MATCH
+ID.RA-09,SA-11,sa-11,True,sa-11,Developer Testing and Evaluation,base_control,sa-11,sa-11,EXACT_MATCH
+ID.RA-09,SA-15,sa-15,True,sa-15,"Development Process, Standards, and Tools",base_control,sa-15,sa-15,EXACT_MATCH
+ID.RA-09,SA-17,sa-17,True,sa-17,Developer Security and Privacy Architecture and Design,base_control,sa-17,sa-17,EXACT_MATCH
+ID.RA-09,SI-07,si-7,True,si-7,"Software, Firmware, and Information Integrity",base_control,si-7,si-7,EXACT_MATCH
+ID.RA-09,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+ID.RA-09,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+ID.RA-09,SR-10,sr-10,True,sr-10,Inspection of Systems or Components,base_control,sr-10,sr-10,EXACT_MATCH
+ID.RA-09,SR-11,sr-11,True,sr-11,Component Authenticity,base_control,sr-11,sr-11,EXACT_MATCH
+ID.RA-10,SR-06,sr-6,True,sr-6,Supplier Assessments and Reviews,base_control,sr-6,sr-6,EXACT_MATCH
+ID.IM-01,AC-01,ac-1,True,ac-1,Policy and Procedures,base_control,ac-1,ac-1,EXACT_MATCH
+ID.IM-01,AT-01,at-1,True,at-1,Policy and Procedures,base_control,at-1,at-1,EXACT_MATCH
+ID.IM-01,AU-01,au-1,True,au-1,Policy and Procedures,base_control,au-1,au-1,EXACT_MATCH
+ID.IM-01,CA-01,ca-1,True,ca-1,Policy and Procedures,base_control,ca-1,ca-1,EXACT_MATCH
+ID.IM-01,CM-01,cm-1,True,cm-1,Policy and Procedures,base_control,cm-1,cm-1,EXACT_MATCH
+ID.IM-01,CP-01,cp-1,True,cp-1,Policy and Procedures,base_control,cp-1,cp-1,EXACT_MATCH
+ID.IM-01,IA-01,ia-1,True,ia-1,Policy and Procedures,base_control,ia-1,ia-1,EXACT_MATCH
+ID.IM-01,IR-01,ir-1,True,ir-1,Policy and Procedures,base_control,ir-1,ir-1,EXACT_MATCH
+ID.IM-01,MA-01,ma-1,True,ma-1,Policy and Procedures,base_control,ma-1,ma-1,EXACT_MATCH
+ID.IM-01,MP-01,mp-1,True,mp-1,Policy and Procedures,base_control,mp-1,mp-1,EXACT_MATCH
+ID.IM-01,PE-01,pe-1,True,pe-1,Policy and Procedures,base_control,pe-1,pe-1,EXACT_MATCH
+ID.IM-01,PL-01,pl-1,True,pl-1,Policy and Procedures,base_control,pl-1,pl-1,EXACT_MATCH
+ID.IM-01,PM-01,pm-1,True,pm-1,Information Security Program Plan,base_control,pm-1,pm-1,EXACT_MATCH
+ID.IM-01,PS-01,ps-1,True,ps-1,Policy and Procedures,base_control,ps-1,ps-1,EXACT_MATCH
+ID.IM-01,PT-01,pt-1,True,pt-1,Policy and Procedures,base_control,pt-1,pt-1,EXACT_MATCH
+ID.IM-01,RA-01,ra-1,True,ra-1,Policy and Procedures,base_control,ra-1,ra-1,EXACT_MATCH
+ID.IM-01,SA-01,sa-1,True,sa-1,Policy and Procedures,base_control,sa-1,sa-1,EXACT_MATCH
+ID.IM-01,SC-01,sc-1,True,sc-1,Policy and Procedures,base_control,sc-1,sc-1,EXACT_MATCH
+ID.IM-01,SI-01,si-1,True,si-1,Policy and Procedures,base_control,si-1,si-1,EXACT_MATCH
+ID.IM-01,SR-01,sr-1,True,sr-1,Policy and Procedures,base_control,sr-1,sr-1,EXACT_MATCH
+ID.IM-01,CA-02,ca-2,True,ca-2,Control Assessments,base_control,ca-2,ca-2,EXACT_MATCH
+ID.IM-01,CA-05,ca-5,True,ca-5,Plan of Action and Milestones,base_control,ca-5,ca-5,EXACT_MATCH
+ID.IM-01,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+ID.IM-01,CA-08,ca-8,True,ca-8,Penetration Testing,base_control,ca-8,ca-8,EXACT_MATCH
+ID.IM-01,CP-02,cp-2,True,cp-2,Contingency Plan,base_control,cp-2,cp-2,EXACT_MATCH
+ID.IM-01,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+ID.IM-01,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+ID.IM-01,PL-02,pl-2,True,pl-2,System Security and Privacy Plans,base_control,pl-2,pl-2,EXACT_MATCH
+ID.IM-01,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+ID.IM-01,RA-05,ra-5,True,ra-5,Vulnerability Monitoring and Scanning,base_control,ra-5,ra-5,EXACT_MATCH
+ID.IM-01,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+ID.IM-01,SA-08,sa-8,True,sa-8,Security and Privacy Engineering Principles,base_control,sa-8,sa-8,EXACT_MATCH
+ID.IM-01,SA-11,sa-11,True,sa-11,Developer Testing and Evaluation,base_control,sa-11,sa-11,EXACT_MATCH
+ID.IM-01,SA-17(06),sa-17.6,True,sa-17.6,Structure for Testing,enhancement,sa-17(6),sa-17,EXACT_MATCH
+ID.IM-01,SI-02,si-2,True,si-2,Flaw Remediation,base_control,si-2,si-2,EXACT_MATCH
+ID.IM-01,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+ID.IM-01,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+ID.IM-02,AC-01,ac-1,True,ac-1,Policy and Procedures,base_control,ac-1,ac-1,EXACT_MATCH
+ID.IM-02,AT-01,at-1,True,at-1,Policy and Procedures,base_control,at-1,at-1,EXACT_MATCH
+ID.IM-02,AU-01,au-1,True,au-1,Policy and Procedures,base_control,au-1,au-1,EXACT_MATCH
+ID.IM-02,CA-01,ca-1,True,ca-1,Policy and Procedures,base_control,ca-1,ca-1,EXACT_MATCH
+ID.IM-02,CM-01,cm-1,True,cm-1,Policy and Procedures,base_control,cm-1,cm-1,EXACT_MATCH
+ID.IM-02,CP-01,cp-1,True,cp-1,Policy and Procedures,base_control,cp-1,cp-1,EXACT_MATCH
+ID.IM-02,IA-01,ia-1,True,ia-1,Policy and Procedures,base_control,ia-1,ia-1,EXACT_MATCH
+ID.IM-02,IR-01,ir-1,True,ir-1,Policy and Procedures,base_control,ir-1,ir-1,EXACT_MATCH
+ID.IM-02,MA-01,ma-1,True,ma-1,Policy and Procedures,base_control,ma-1,ma-1,EXACT_MATCH
+ID.IM-02,MP-01,mp-1,True,mp-1,Policy and Procedures,base_control,mp-1,mp-1,EXACT_MATCH
+ID.IM-02,PE-01,pe-1,True,pe-1,Policy and Procedures,base_control,pe-1,pe-1,EXACT_MATCH
+ID.IM-02,PL-01,pl-1,True,pl-1,Policy and Procedures,base_control,pl-1,pl-1,EXACT_MATCH
+ID.IM-02,PM-01,pm-1,True,pm-1,Information Security Program Plan,base_control,pm-1,pm-1,EXACT_MATCH
+ID.IM-02,PS-01,ps-1,True,ps-1,Policy and Procedures,base_control,ps-1,ps-1,EXACT_MATCH
+ID.IM-02,PT-01,pt-1,True,pt-1,Policy and Procedures,base_control,pt-1,pt-1,EXACT_MATCH
+ID.IM-02,RA-01,ra-1,True,ra-1,Policy and Procedures,base_control,ra-1,ra-1,EXACT_MATCH
+ID.IM-02,SA-01,sa-1,True,sa-1,Policy and Procedures,base_control,sa-1,sa-1,EXACT_MATCH
+ID.IM-02,SC-01,sc-1,True,sc-1,Policy and Procedures,base_control,sc-1,sc-1,EXACT_MATCH
+ID.IM-02,SI-01,si-1,True,si-1,Policy and Procedures,base_control,si-1,si-1,EXACT_MATCH
+ID.IM-02,SR-01,sr-1,True,sr-1,Policy and Procedures,base_control,sr-1,sr-1,EXACT_MATCH
+ID.IM-02,CA-02,ca-2,True,ca-2,Control Assessments,base_control,ca-2,ca-2,EXACT_MATCH
+ID.IM-02,CA-05,ca-5,True,ca-5,Plan of Action and Milestones,base_control,ca-5,ca-5,EXACT_MATCH
+ID.IM-02,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+ID.IM-02,CA-08,ca-8,True,ca-8,Penetration Testing,base_control,ca-8,ca-8,EXACT_MATCH
+ID.IM-02,CP-02,cp-2,True,cp-2,Contingency Plan,base_control,cp-2,cp-2,EXACT_MATCH
+ID.IM-02,CP-04,cp-4,True,cp-4,Contingency Plan Testing,base_control,cp-4,cp-4,EXACT_MATCH
+ID.IM-02,IR-03,ir-3,True,ir-3,Incident Response Testing,base_control,ir-3,ir-3,EXACT_MATCH
+ID.IM-02,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+ID.IM-02,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+ID.IM-02,PL-02,pl-2,True,pl-2,System Security and Privacy Plans,base_control,pl-2,pl-2,EXACT_MATCH
+ID.IM-02,PM-04,pm-4,True,pm-4,Plan of Action and Milestones Process,base_control,pm-4,pm-4,EXACT_MATCH
+ID.IM-02,PM-31,pm-31,True,pm-31,Continuous Monitoring Strategy,base_control,pm-31,pm-31,EXACT_MATCH
+ID.IM-02,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+ID.IM-02,RA-05,ra-5,True,ra-5,Vulnerability Monitoring and Scanning,base_control,ra-5,ra-5,EXACT_MATCH
+ID.IM-02,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+ID.IM-02,SA-08,sa-8,True,sa-8,Security and Privacy Engineering Principles,base_control,sa-8,sa-8,EXACT_MATCH
+ID.IM-02,SA-11,sa-11,True,sa-11,Developer Testing and Evaluation,base_control,sa-11,sa-11,EXACT_MATCH
+ID.IM-02,SI-02,si-2,True,si-2,Flaw Remediation,base_control,si-2,si-2,EXACT_MATCH
+ID.IM-02,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+ID.IM-02,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+ID.IM-03,AC-01,ac-1,True,ac-1,Policy and Procedures,base_control,ac-1,ac-1,EXACT_MATCH
+ID.IM-03,AT-01,at-1,True,at-1,Policy and Procedures,base_control,at-1,at-1,EXACT_MATCH
+ID.IM-03,AU-01,au-1,True,au-1,Policy and Procedures,base_control,au-1,au-1,EXACT_MATCH
+ID.IM-03,CA-01,ca-1,True,ca-1,Policy and Procedures,base_control,ca-1,ca-1,EXACT_MATCH
+ID.IM-03,CM-01,cm-1,True,cm-1,Policy and Procedures,base_control,cm-1,cm-1,EXACT_MATCH
+ID.IM-03,CP-01,cp-1,True,cp-1,Policy and Procedures,base_control,cp-1,cp-1,EXACT_MATCH
+ID.IM-03,IA-01,ia-1,True,ia-1,Policy and Procedures,base_control,ia-1,ia-1,EXACT_MATCH
+ID.IM-03,IR-01,ir-1,True,ir-1,Policy and Procedures,base_control,ir-1,ir-1,EXACT_MATCH
+ID.IM-03,MA-01,ma-1,True,ma-1,Policy and Procedures,base_control,ma-1,ma-1,EXACT_MATCH
+ID.IM-03,MP-01,mp-1,True,mp-1,Policy and Procedures,base_control,mp-1,mp-1,EXACT_MATCH
+ID.IM-03,PE-01,pe-1,True,pe-1,Policy and Procedures,base_control,pe-1,pe-1,EXACT_MATCH
+ID.IM-03,PL-01,pl-1,True,pl-1,Policy and Procedures,base_control,pl-1,pl-1,EXACT_MATCH
+ID.IM-03,PM-01,pm-1,True,pm-1,Information Security Program Plan,base_control,pm-1,pm-1,EXACT_MATCH
+ID.IM-03,PS-01,ps-1,True,ps-1,Policy and Procedures,base_control,ps-1,ps-1,EXACT_MATCH
+ID.IM-03,PT-01,pt-1,True,pt-1,Policy and Procedures,base_control,pt-1,pt-1,EXACT_MATCH
+ID.IM-03,RA-01,ra-1,True,ra-1,Policy and Procedures,base_control,ra-1,ra-1,EXACT_MATCH
+ID.IM-03,SA-01,sa-1,True,sa-1,Policy and Procedures,base_control,sa-1,sa-1,EXACT_MATCH
+ID.IM-03,SC-01,sc-1,True,sc-1,Policy and Procedures,base_control,sc-1,sc-1,EXACT_MATCH
+ID.IM-03,SI-01,si-1,True,si-1,Policy and Procedures,base_control,si-1,si-1,EXACT_MATCH
+ID.IM-03,SR-01,sr-1,True,sr-1,Policy and Procedures,base_control,sr-1,sr-1,EXACT_MATCH
+ID.IM-03,CA-02,ca-2,True,ca-2,Control Assessments,base_control,ca-2,ca-2,EXACT_MATCH
+ID.IM-03,CA-05,ca-5,True,ca-5,Plan of Action and Milestones,base_control,ca-5,ca-5,EXACT_MATCH
+ID.IM-03,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+ID.IM-03,CA-08,ca-8,True,ca-8,Penetration Testing,base_control,ca-8,ca-8,EXACT_MATCH
+ID.IM-03,CP-02,cp-2,True,cp-2,Contingency Plan,base_control,cp-2,cp-2,EXACT_MATCH
+ID.IM-03,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+ID.IM-03,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+ID.IM-03,PL-02,pl-2,True,pl-2,System Security and Privacy Plans,base_control,pl-2,pl-2,EXACT_MATCH
+ID.IM-03,PM-04,pm-4,True,pm-4,Plan of Action and Milestones Process,base_control,pm-4,pm-4,EXACT_MATCH
+ID.IM-03,PM-31,pm-31,True,pm-31,Continuous Monitoring Strategy,base_control,pm-31,pm-31,EXACT_MATCH
+ID.IM-03,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+ID.IM-03,RA-05,ra-5,True,ra-5,Vulnerability Monitoring and Scanning,base_control,ra-5,ra-5,EXACT_MATCH
+ID.IM-03,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+ID.IM-03,SA-04,sa-4,True,sa-4,Acquisition Process,base_control,sa-4,sa-4,EXACT_MATCH
+ID.IM-03,SA-08,sa-8,True,sa-8,Security and Privacy Engineering Principles,base_control,sa-8,sa-8,EXACT_MATCH
+ID.IM-03,SA-11,sa-11,True,sa-11,Developer Testing and Evaluation,base_control,sa-11,sa-11,EXACT_MATCH
+ID.IM-03,SI-02,si-2,True,si-2,Flaw Remediation,base_control,si-2,si-2,EXACT_MATCH
+ID.IM-03,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+ID.IM-03,SR-05,sr-5,True,sr-5,"Acquisition Strategies, Tools, and Methods",base_control,sr-5,sr-5,EXACT_MATCH
+ID.IM-04,CP-02,cp-2,True,cp-2,Contingency Plan,base_control,cp-2,cp-2,EXACT_MATCH
+ID.IM-04,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+ID.IM-04,PL-02,pl-2,True,pl-2,System Security and Privacy Plans,base_control,pl-2,pl-2,EXACT_MATCH
+ID.IM-04,SR-02,sr-2,True,sr-2,Supply Chain Risk Management Plan,base_control,sr-2,sr-2,EXACT_MATCH
+PR.AA-01,AC-01,ac-1,True,ac-1,Policy and Procedures,base_control,ac-1,ac-1,EXACT_MATCH
+PR.AA-01,AC-02,ac-2,True,ac-2,Account Management,base_control,ac-2,ac-2,EXACT_MATCH
+PR.AA-01,AC-14,ac-14,True,ac-14,Permitted Actions Without Identification or Authentication,base_control,ac-14,ac-14,EXACT_MATCH
+PR.AA-01,IA-01,ia-1,True,ia-1,Policy and Procedures,base_control,ia-1,ia-1,EXACT_MATCH
+PR.AA-01,IA-02,ia-2,True,ia-2,Identification and Authentication (Organizational Users),base_control,ia-2,ia-2,EXACT_MATCH
+PR.AA-01,IA-03,ia-3,True,ia-3,Device Identification and Authentication,base_control,ia-3,ia-3,EXACT_MATCH
+PR.AA-01,IA-04,ia-4,True,ia-4,Identifier Management,base_control,ia-4,ia-4,EXACT_MATCH
+PR.AA-01,IA-05,ia-5,True,ia-5,Authenticator Management,base_control,ia-5,ia-5,EXACT_MATCH
+PR.AA-01,IA-06,ia-6,True,ia-6,Authentication Feedback,base_control,ia-6,ia-6,EXACT_MATCH
+PR.AA-01,IA-07,ia-7,True,ia-7,Cryptographic Module Authentication,base_control,ia-7,ia-7,EXACT_MATCH
+PR.AA-01,IA-08,ia-8,True,ia-8,Identification and Authentication (Non-organizational Users),base_control,ia-8,ia-8,EXACT_MATCH
+PR.AA-01,IA-09,ia-9,True,ia-9,Service Identification and Authentication,base_control,ia-9,ia-9,EXACT_MATCH
+PR.AA-01,IA-10,ia-10,True,ia-10,Adaptive Authentication,base_control,ia-10,ia-10,EXACT_MATCH
+PR.AA-01,IA-11,ia-11,True,ia-11,Re-authentication,base_control,ia-11,ia-11,EXACT_MATCH
+PR.AA-02,IA-12,ia-12,True,ia-12,Identity Proofing,base_control,ia-12,ia-12,EXACT_MATCH
+PR.AA-03,AC-07,ac-7,True,ac-7,Unsuccessful Logon Attempts,base_control,ac-7,ac-7,EXACT_MATCH
+PR.AA-03,AC-12,ac-12,True,ac-12,Session Termination,base_control,ac-12,ac-12,EXACT_MATCH
+PR.AA-03,IA-02,ia-2,True,ia-2,Identification and Authentication (Organizational Users),base_control,ia-2,ia-2,EXACT_MATCH
+PR.AA-03,IA-03,ia-3,True,ia-3,Device Identification and Authentication,base_control,ia-3,ia-3,EXACT_MATCH
+PR.AA-03,IA-05,ia-5,True,ia-5,Authenticator Management,base_control,ia-5,ia-5,EXACT_MATCH
+PR.AA-03,IA-07,ia-7,True,ia-7,Cryptographic Module Authentication,base_control,ia-7,ia-7,EXACT_MATCH
+PR.AA-03,IA-08,ia-8,True,ia-8,Identification and Authentication (Non-organizational Users),base_control,ia-8,ia-8,EXACT_MATCH
+PR.AA-03,IA-09,ia-9,True,ia-9,Service Identification and Authentication,base_control,ia-9,ia-9,EXACT_MATCH
+PR.AA-03,IA-10,ia-10,True,ia-10,Adaptive Authentication,base_control,ia-10,ia-10,EXACT_MATCH
+PR.AA-03,IA-11,ia-11,True,ia-11,Re-authentication,base_control,ia-11,ia-11,EXACT_MATCH
+PR.AA-04,IA-13,ia-13,True,ia-13,Identity Providers and Authorization Servers,base_control,ia-13,ia-13,NO_MATCH
+PR.AA-05,AC-01,ac-1,True,ac-1,Policy and Procedures,base_control,ac-1,ac-1,EXACT_MATCH
+PR.AA-05,AC-02,ac-2,True,ac-2,Account Management,base_control,ac-2,ac-2,EXACT_MATCH
+PR.AA-05,AC-03,ac-3,True,ac-3,Access Enforcement,base_control,ac-3,ac-3,EXACT_MATCH
+PR.AA-05,AC-05,ac-5,True,ac-5,Separation of Duties,base_control,ac-5,ac-5,EXACT_MATCH
+PR.AA-05,AC-06,ac-6,True,ac-6,Least Privilege,base_control,ac-6,ac-6,EXACT_MATCH
+PR.AA-05,AC-10,ac-10,True,ac-10,Concurrent Session Control,base_control,ac-10,ac-10,EXACT_MATCH
+PR.AA-05,AC-16,ac-16,True,ac-16,Security and Privacy Attributes,base_control,ac-16,ac-16,EXACT_MATCH
+PR.AA-05,AC-17,ac-17,True,ac-17,Remote Access,base_control,ac-17,ac-17,EXACT_MATCH
+PR.AA-05,AC-18,ac-18,True,ac-18,Wireless Access,base_control,ac-18,ac-18,EXACT_MATCH
+PR.AA-05,AC-19,ac-19,True,ac-19,Access Control for Mobile Devices,base_control,ac-19,ac-19,EXACT_MATCH
+PR.AA-05,AC-24,ac-24,True,ac-24,Access Control Decisions,base_control,ac-24,ac-24,EXACT_MATCH
+PR.AA-05,IA-13,ia-13,True,ia-13,Identity Providers and Authorization Servers,base_control,ia-13,ia-13,NO_MATCH
+PR.AA-06,PE-02,pe-2,True,pe-2,Physical Access Authorizations,base_control,pe-2,pe-2,EXACT_MATCH
+PR.AA-06,PE-03,pe-3,True,pe-3,Physical Access Control,base_control,pe-3,pe-3,EXACT_MATCH
+PR.AA-06,PE-04,pe-4,True,pe-4,Access Control for Transmission,base_control,pe-4,pe-4,EXACT_MATCH
+PR.AA-06,PE-05,pe-5,True,pe-5,Access Control for Output Devices,base_control,pe-5,pe-5,EXACT_MATCH
+PR.AA-06,PE-06,pe-6,True,pe-6,Monitoring Physical Access,base_control,pe-6,pe-6,EXACT_MATCH
+PR.AA-06,PE-08,pe-8,True,pe-8,Visitor Access Records,base_control,pe-8,pe-8,EXACT_MATCH
+PR.AA-06,PE-18,pe-18,True,pe-18,Location of System Components,base_control,pe-18,pe-18,EXACT_MATCH
+PR.AA-06,PE-19,pe-19,True,pe-19,Information Leakage,base_control,pe-19,pe-19,EXACT_MATCH
+PR.AA-06,PE-20,pe-20,True,pe-20,Asset Monitoring and Tracking,base_control,pe-20,pe-20,EXACT_MATCH
+PR.AT-01,AT-02,at-2,True,at-2,Literacy Training and Awareness,base_control,at-2,at-2,EXACT_MATCH
+PR.AT-01,AT-03,at-3,True,at-3,Role-based Training,base_control,at-3,at-3,EXACT_MATCH
+PR.AT-02,AT-03,at-3,True,at-3,Role-based Training,base_control,at-3,at-3,EXACT_MATCH
+PR.DS-01,CA-03,ca-3,True,ca-3,Information Exchange,base_control,ca-3,ca-3,EXACT_MATCH
+PR.DS-01,CP-09,cp-9,True,cp-9,System Backup,base_control,cp-9,cp-9,EXACT_MATCH
+PR.DS-01,MP-08,mp-8,True,mp-8,Media Downgrading,base_control,mp-8,mp-8,EXACT_MATCH
+PR.DS-01,SC-04,sc-4,True,sc-4,Information in Shared System Resources,base_control,sc-4,sc-4,EXACT_MATCH
+PR.DS-01,SC-07,sc-7,True,sc-7,Boundary Protection,base_control,sc-7,sc-7,EXACT_MATCH
+PR.DS-01,SC-12,sc-12,True,sc-12,Cryptographic Key Establishment and Management,base_control,sc-12,sc-12,EXACT_MATCH
+PR.DS-01,SC-13,sc-13,True,sc-13,Cryptographic Protection,base_control,sc-13,sc-13,EXACT_MATCH
+PR.DS-01,SC-28,sc-28,True,sc-28,Protection of Information at Rest,base_control,sc-28,sc-28,EXACT_MATCH
+PR.DS-01,SC-32,sc-32,True,sc-32,System Partitioning,base_control,sc-32,sc-32,EXACT_MATCH
+PR.DS-01,SC-39,sc-39,True,sc-39,Process Isolation,base_control,sc-39,sc-39,EXACT_MATCH
+PR.DS-01,SC-43,sc-43,True,sc-43,Usage Restrictions,base_control,sc-43,sc-43,EXACT_MATCH
+PR.DS-01,SI-03,si-3,True,si-3,Malicious Code Protection,base_control,si-3,si-3,EXACT_MATCH
+PR.DS-01,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+PR.DS-01,SI-07,si-7,True,si-7,"Software, Firmware, and Information Integrity",base_control,si-7,si-7,EXACT_MATCH
+PR.DS-02,AU-16,au-16,True,au-16,Cross-organizational Audit Logging,base_control,au-16,au-16,EXACT_MATCH
+PR.DS-02,CA-03,ca-3,True,ca-3,Information Exchange,base_control,ca-3,ca-3,EXACT_MATCH
+PR.DS-02,SC-04,sc-4,True,sc-4,Information in Shared System Resources,base_control,sc-4,sc-4,EXACT_MATCH
+PR.DS-02,SC-07,sc-7,True,sc-7,Boundary Protection,base_control,sc-7,sc-7,EXACT_MATCH
+PR.DS-02,SC-08,sc-8,True,sc-8,Transmission Confidentiality and Integrity,base_control,sc-8,sc-8,EXACT_MATCH
+PR.DS-02,SC-11,sc-11,True,sc-11,Trusted Path,base_control,sc-11,sc-11,EXACT_MATCH
+PR.DS-02,SC-12,sc-12,True,sc-12,Cryptographic Key Establishment and Management,base_control,sc-12,sc-12,EXACT_MATCH
+PR.DS-02,SC-13,sc-13,True,sc-13,Cryptographic Protection,base_control,sc-13,sc-13,EXACT_MATCH
+PR.DS-02,SC-16,sc-16,True,sc-16,Transmission of Security and Privacy Attributes,base_control,sc-16,sc-16,EXACT_MATCH
+PR.DS-02,SC-40,sc-40,True,sc-40,Wireless Link Protection,base_control,sc-40,sc-40,EXACT_MATCH
+PR.DS-02,SC-43,sc-43,True,sc-43,Usage Restrictions,base_control,sc-43,sc-43,EXACT_MATCH
+PR.DS-02,SI-03,si-3,True,si-3,Malicious Code Protection,base_control,si-3,si-3,EXACT_MATCH
+PR.DS-02,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+PR.DS-02,SI-07,si-7,True,si-7,"Software, Firmware, and Information Integrity",base_control,si-7,si-7,EXACT_MATCH
+PR.DS-10,AC-02,ac-2,True,ac-2,Account Management,base_control,ac-2,ac-2,EXACT_MATCH
+PR.DS-10,AC-03,ac-3,True,ac-3,Access Enforcement,base_control,ac-3,ac-3,EXACT_MATCH
+PR.DS-10,AC-04,ac-4,True,ac-4,Information Flow Enforcement,base_control,ac-4,ac-4,EXACT_MATCH
+PR.DS-10,AU-09,au-9,True,au-9,Protection of Audit Information,base_control,au-9,au-9,EXACT_MATCH
+PR.DS-10,AU-13,au-13,True,au-13,Monitoring for Information Disclosure,base_control,au-13,au-13,EXACT_MATCH
+PR.DS-10,CA-03,ca-3,True,ca-3,Information Exchange,base_control,ca-3,ca-3,EXACT_MATCH
+PR.DS-10,CP-09,cp-9,True,cp-9,System Backup,base_control,cp-9,cp-9,EXACT_MATCH
+PR.DS-10,SA-08,sa-8,True,sa-8,Security and Privacy Engineering Principles,base_control,sa-8,sa-8,EXACT_MATCH
+PR.DS-10,SC-04,sc-4,True,sc-4,Information in Shared System Resources,base_control,sc-4,sc-4,EXACT_MATCH
+PR.DS-10,SC-07,sc-7,True,sc-7,Boundary Protection,base_control,sc-7,sc-7,EXACT_MATCH
+PR.DS-10,SC-11,sc-11,True,sc-11,Trusted Path,base_control,sc-11,sc-11,EXACT_MATCH
+PR.DS-10,SC-13,sc-13,True,sc-13,Cryptographic Protection,base_control,sc-13,sc-13,EXACT_MATCH
+PR.DS-10,SC-24,sc-24,True,sc-24,Fail in Known State,base_control,sc-24,sc-24,EXACT_MATCH
+PR.DS-10,SC-32,sc-32,True,sc-32,System Partitioning,base_control,sc-32,sc-32,EXACT_MATCH
+PR.DS-10,SC-39,sc-39,True,sc-39,Process Isolation,base_control,sc-39,sc-39,EXACT_MATCH
+PR.DS-10,SC-40,sc-40,True,sc-40,Wireless Link Protection,base_control,sc-40,sc-40,EXACT_MATCH
+PR.DS-10,SC-43,sc-43,True,sc-43,Usage Restrictions,base_control,sc-43,sc-43,EXACT_MATCH
+PR.DS-10,SI-03,si-3,True,si-3,Malicious Code Protection,base_control,si-3,si-3,EXACT_MATCH
+PR.DS-10,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+PR.DS-10,SI-07,si-7,True,si-7,"Software, Firmware, and Information Integrity",base_control,si-7,si-7,EXACT_MATCH
+PR.DS-10,SI-10,si-10,True,si-10,Information Input Validation,base_control,si-10,si-10,EXACT_MATCH
+PR.DS-10,SI-16,si-16,True,si-16,Memory Protection,base_control,si-16,si-16,EXACT_MATCH
+PR.DS-11,CP-06,cp-6,True,cp-6,Alternate Storage Site,base_control,cp-6,cp-6,EXACT_MATCH
+PR.DS-11,CP-09,cp-9,True,cp-9,System Backup,base_control,cp-9,cp-9,EXACT_MATCH
+PR.PS-01,CM-01,cm-1,True,cm-1,Policy and Procedures,base_control,cm-1,cm-1,EXACT_MATCH
+PR.PS-01,CM-02,cm-2,True,cm-2,Baseline Configuration,base_control,cm-2,cm-2,EXACT_MATCH
+PR.PS-01,CM-03,cm-3,True,cm-3,Configuration Change Control,base_control,cm-3,cm-3,EXACT_MATCH
+PR.PS-01,CM-04,cm-4,True,cm-4,Impact Analyses,base_control,cm-4,cm-4,EXACT_MATCH
+PR.PS-01,CM-05,cm-5,True,cm-5,Access Restrictions for Change,base_control,cm-5,cm-5,EXACT_MATCH
+PR.PS-01,CM-06,cm-6,True,cm-6,Configuration Settings,base_control,cm-6,cm-6,EXACT_MATCH
+PR.PS-01,CM-07,cm-7,True,cm-7,Least Functionality,base_control,cm-7,cm-7,EXACT_MATCH
+PR.PS-01,CM-08,cm-8,True,cm-8,System Component Inventory,base_control,cm-8,cm-8,EXACT_MATCH
+PR.PS-01,CM-09,cm-9,True,cm-9,Configuration Management Plan,base_control,cm-9,cm-9,EXACT_MATCH
+PR.PS-01,CM-10,cm-10,True,cm-10,Software Usage Restrictions,base_control,cm-10,cm-10,EXACT_MATCH
+PR.PS-01,CM-11,cm-11,True,cm-11,User-installed Software,base_control,cm-11,cm-11,EXACT_MATCH
+PR.PS-02,CM-11,cm-11,True,cm-11,User-installed Software,base_control,cm-11,cm-11,EXACT_MATCH
+PR.PS-02,MA-03(06),ma-3.6,True,ma-3.6,Software Updates and Patches,enhancement,ma-3(6),ma-3,EXACT_MATCH
+PR.PS-02,SA-10(01),sa-10.1,True,sa-10.1,Software and Firmware Integrity Verification,enhancement,sa-10(1),sa-10,EXACT_MATCH
+PR.PS-02,SI-02,si-2,True,si-2,Flaw Remediation,base_control,si-2,si-2,EXACT_MATCH
+PR.PS-02,SI-07,si-7,True,si-7,"Software, Firmware, and Information Integrity",base_control,si-7,si-7,EXACT_MATCH
+PR.PS-03,CM-07(09),cm-7.9,True,cm-7.9,Prohibiting The Use of Unauthorized Hardware,enhancement,cm-7(9),cm-7,EXACT_MATCH
+PR.PS-03,SA-10(03),sa-10.3,True,sa-10.3,Hardware Integrity Verification,enhancement,sa-10(3),sa-10,EXACT_MATCH
+PR.PS-03,SC-03(01),sc-3.1,True,sc-3.1,Hardware Separation,enhancement,sc-3(1),sc-3,EXACT_MATCH
+PR.PS-03,SC-39(01),sc-39.1,True,sc-39.1,Hardware Separation,enhancement,sc-39(1),sc-39,EXACT_MATCH
+PR.PS-03,SC-49,sc-49,True,sc-49,Hardware-enforced Separation and Policy Enforcement,base_control,sc-49,sc-49,EXACT_MATCH
+PR.PS-03,SC-51,sc-51,True,sc-51,Hardware-based Protection,base_control,sc-51,sc-51,EXACT_MATCH
+PR.PS-04,AU-02,au-2,True,au-2,Event Logging,base_control,au-2,au-2,EXACT_MATCH
+PR.PS-04,AU-03,au-3,True,au-3,Content of Audit Records,base_control,au-3,au-3,EXACT_MATCH
+PR.PS-04,AU-06,au-6,True,au-6,"Audit Record Review, Analysis, and Reporting",base_control,au-6,au-6,EXACT_MATCH
+PR.PS-04,AU-07,au-7,True,au-7,Audit Record Reduction and Report Generation,base_control,au-7,au-7,EXACT_MATCH
+PR.PS-04,AU-11,au-11,True,au-11,Audit Record Retention,base_control,au-11,au-11,EXACT_MATCH
+PR.PS-04,AU-12,au-12,True,au-12,Audit Record Generation,base_control,au-12,au-12,EXACT_MATCH
+PR.PS-04,SA-15(13),sa-15.13,True,sa-15.13,Logging Syntax,enhancement,sa-15(13),sa-15,BASE_CONTROL_MATCH
+PR.PS-05,CM-07(02),cm-7.2,True,cm-7.2,Prevent Program Execution,enhancement,cm-7(2),cm-7,EXACT_MATCH
+PR.PS-05,CM-07(04),cm-7.4,True,cm-7.4,Unauthorized Software — Deny-by-exception,enhancement,cm-7(4),cm-7,EXACT_MATCH
+PR.PS-05,CM-07(05),cm-7.5,True,cm-7.5,Authorized Software — Allow-by-exception,enhancement,cm-7(5),cm-7,EXACT_MATCH
+PR.PS-05,SC-34,sc-34,True,sc-34,Non-modifiable Executable Programs,base_control,sc-34,sc-34,EXACT_MATCH
+PR.PS-06,SA-03,sa-3,True,sa-3,System Development Life Cycle,base_control,sa-3,sa-3,EXACT_MATCH
+PR.PS-06,SA-08,sa-8,True,sa-8,Security and Privacy Engineering Principles,base_control,sa-8,sa-8,EXACT_MATCH
+PR.PS-06,SA-10,sa-10,True,sa-10,Developer Configuration Management,base_control,sa-10,sa-10,EXACT_MATCH
+PR.PS-06,SA-11,sa-11,True,sa-11,Developer Testing and Evaluation,base_control,sa-11,sa-11,EXACT_MATCH
+PR.PS-06,SA-15,sa-15,True,sa-15,"Development Process, Standards, and Tools",base_control,sa-15,sa-15,EXACT_MATCH
+PR.PS-06,SA-15(13),sa-15.13,True,sa-15.13,Logging Syntax,enhancement,sa-15(13),sa-15,BASE_CONTROL_MATCH
+PR.PS-06,SA-17,sa-17,True,sa-17,Developer Security and Privacy Architecture and Design,base_control,sa-17,sa-17,EXACT_MATCH
+PR.PS-06,SA-24,sa-24,True,sa-24,Design For Cyber Resiliency,base_control,sa-24,sa-24,NO_MATCH
+PR.IR-01,AC-03,ac-3,True,ac-3,Access Enforcement,base_control,ac-3,ac-3,EXACT_MATCH
+PR.IR-01,AC-04,ac-4,True,ac-4,Information Flow Enforcement,base_control,ac-4,ac-4,EXACT_MATCH
+PR.IR-01,SC-04,sc-4,True,sc-4,Information in Shared System Resources,base_control,sc-4,sc-4,EXACT_MATCH
+PR.IR-01,SC-05,sc-5,True,sc-5,Denial-of-service Protection,base_control,sc-5,sc-5,EXACT_MATCH
+PR.IR-01,SC-07,sc-7,True,sc-7,Boundary Protection,base_control,sc-7,sc-7,EXACT_MATCH
+PR.IR-02,CP-02,cp-2,True,cp-2,Contingency Plan,base_control,cp-2,cp-2,EXACT_MATCH
+PR.IR-02,PE-09,pe-9,True,pe-9,Power Equipment and Cabling,base_control,pe-9,pe-9,EXACT_MATCH
+PR.IR-02,PE-10,pe-10,True,pe-10,Emergency Shutoff,base_control,pe-10,pe-10,EXACT_MATCH
+PR.IR-02,PE-11,pe-11,True,pe-11,Emergency Power,base_control,pe-11,pe-11,EXACT_MATCH
+PR.IR-02,PE-12,pe-12,True,pe-12,Emergency Lighting,base_control,pe-12,pe-12,EXACT_MATCH
+PR.IR-02,PE-13,pe-13,True,pe-13,Fire Protection,base_control,pe-13,pe-13,EXACT_MATCH
+PR.IR-02,PE-14,pe-14,True,pe-14,Environmental Controls,base_control,pe-14,pe-14,EXACT_MATCH
+PR.IR-02,PE-15,pe-15,True,pe-15,Water Damage Protection,base_control,pe-15,pe-15,EXACT_MATCH
+PR.IR-02,PE-18,pe-18,True,pe-18,Location of System Components,base_control,pe-18,pe-18,EXACT_MATCH
+PR.IR-02,PE-23,pe-23,True,pe-23,Facility Location,base_control,pe-23,pe-23,EXACT_MATCH
+PR.IR-03,SA-08,sa-8,True,sa-8,Security and Privacy Engineering Principles,base_control,sa-8,sa-8,EXACT_MATCH
+PR.IR-03,SA-24,sa-24,True,sa-24,Design For Cyber Resiliency,base_control,sa-24,sa-24,NO_MATCH
+PR.IR-03,SC-06,sc-6,True,sc-6,Resource Availability,base_control,sc-6,sc-6,EXACT_MATCH
+PR.IR-03,SC-24,sc-24,True,sc-24,Fail in Known State,base_control,sc-24,sc-24,EXACT_MATCH
+PR.IR-03,SC-36,sc-36,True,sc-36,Distributed Processing and Storage,base_control,sc-36,sc-36,EXACT_MATCH
+PR.IR-03,SC-39,sc-39,True,sc-39,Process Isolation,base_control,sc-39,sc-39,EXACT_MATCH
+PR.IR-03,SI-13,si-13,True,si-13,Predictable Failure Prevention,base_control,si-13,si-13,EXACT_MATCH
+PR.IR-04,CP-06,cp-6,True,cp-6,Alternate Storage Site,base_control,cp-6,cp-6,EXACT_MATCH
+PR.IR-04,CP-07,cp-7,True,cp-7,Alternate Processing Site,base_control,cp-7,cp-7,EXACT_MATCH
+PR.IR-04,CP-08,cp-8,True,cp-8,Telecommunications Services,base_control,cp-8,cp-8,EXACT_MATCH
+PR.IR-04,PM-03,pm-3,True,pm-3,Information Security and Privacy Resources,base_control,pm-3,pm-3,EXACT_MATCH
+PR.IR-04,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+DE.CM-01,AC-02,ac-2,True,ac-2,Account Management,base_control,ac-2,ac-2,EXACT_MATCH
+DE.CM-01,AU-12,au-12,True,au-12,Audit Record Generation,base_control,au-12,au-12,EXACT_MATCH
+DE.CM-01,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+DE.CM-01,CM-03,cm-3,True,cm-3,Configuration Change Control,base_control,cm-3,cm-3,EXACT_MATCH
+DE.CM-01,SC-05,sc-5,True,sc-5,Denial-of-service Protection,base_control,sc-5,sc-5,EXACT_MATCH
+DE.CM-01,SC-07,sc-7,True,sc-7,Boundary Protection,base_control,sc-7,sc-7,EXACT_MATCH
+DE.CM-01,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+DE.CM-02,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+DE.CM-02,PE-03,pe-3,True,pe-3,Physical Access Control,base_control,pe-3,pe-3,EXACT_MATCH
+DE.CM-02,PE-06,pe-6,True,pe-6,Monitoring Physical Access,base_control,pe-6,pe-6,EXACT_MATCH
+DE.CM-02,PE-20,pe-20,True,pe-20,Asset Monitoring and Tracking,base_control,pe-20,pe-20,EXACT_MATCH
+DE.CM-03,AC-02,ac-2,True,ac-2,Account Management,base_control,ac-2,ac-2,EXACT_MATCH
+DE.CM-03,AU-12,au-12,True,au-12,Audit Record Generation,base_control,au-12,au-12,EXACT_MATCH
+DE.CM-03,AU-13,au-13,True,au-13,Monitoring for Information Disclosure,base_control,au-13,au-13,EXACT_MATCH
+DE.CM-03,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+DE.CM-03,CM-10,cm-10,True,cm-10,Software Usage Restrictions,base_control,cm-10,cm-10,EXACT_MATCH
+DE.CM-03,CM-11,cm-11,True,cm-11,User-installed Software,base_control,cm-11,cm-11,EXACT_MATCH
+DE.CM-06,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+DE.CM-06,PS-07,ps-7,True,ps-7,External Personnel Security,base_control,ps-7,ps-7,EXACT_MATCH
+DE.CM-06,SA-04,sa-4,True,sa-4,Acquisition Process,base_control,sa-4,sa-4,EXACT_MATCH
+DE.CM-06,SA-09,sa-9,True,sa-9,External System Services,base_control,sa-9,sa-9,EXACT_MATCH
+DE.CM-06,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+DE.CM-09,AC-04,ac-4,True,ac-4,Information Flow Enforcement,base_control,ac-4,ac-4,EXACT_MATCH
+DE.CM-09,AC-09,ac-9,True,ac-9,Previous Logon Notification,base_control,ac-9,ac-9,EXACT_MATCH
+DE.CM-09,AU-12,au-12,True,au-12,Audit Record Generation,base_control,au-12,au-12,EXACT_MATCH
+DE.CM-09,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+DE.CM-09,CM-03,cm-3,True,cm-3,Configuration Change Control,base_control,cm-3,cm-3,EXACT_MATCH
+DE.CM-09,CM-06,cm-6,True,cm-6,Configuration Settings,base_control,cm-6,cm-6,EXACT_MATCH
+DE.CM-09,CM-10,cm-10,True,cm-10,Software Usage Restrictions,base_control,cm-10,cm-10,EXACT_MATCH
+DE.CM-09,CM-11,cm-11,True,cm-11,User-installed Software,base_control,cm-11,cm-11,EXACT_MATCH
+DE.CM-09,SC-34,sc-34,True,sc-34,Non-modifiable Executable Programs,base_control,sc-34,sc-34,EXACT_MATCH
+DE.CM-09,SC-35,sc-35,True,sc-35,External Malicious Code Identification,base_control,sc-35,sc-35,EXACT_MATCH
+DE.CM-09,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+DE.CM-09,SI-07,si-7,True,si-7,"Software, Firmware, and Information Integrity",base_control,si-7,si-7,EXACT_MATCH
+DE.AE-02,AU-06,au-6,True,au-6,"Audit Record Review, Analysis, and Reporting",base_control,au-6,au-6,EXACT_MATCH
+DE.AE-02,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+DE.AE-02,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+DE.AE-02,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+DE.AE-03,AU-06,au-6,True,au-6,"Audit Record Review, Analysis, and Reporting",base_control,au-6,au-6,EXACT_MATCH
+DE.AE-03,CA-07,ca-7,True,ca-7,Continuous Monitoring,base_control,ca-7,ca-7,EXACT_MATCH
+DE.AE-03,PM-16,pm-16,True,pm-16,Threat Awareness Program,base_control,pm-16,pm-16,EXACT_MATCH
+DE.AE-03,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+DE.AE-03,IR-05,ir-5,True,ir-5,Incident Monitoring,base_control,ir-5,ir-5,EXACT_MATCH
+DE.AE-03,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+DE.AE-03,SI-04,si-4,True,si-4,System Monitoring,base_control,si-4,si-4,EXACT_MATCH
+DE.AE-04,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+DE.AE-04,PM-11,pm-11,True,pm-11,Mission and Business Process Definition,base_control,pm-11,pm-11,EXACT_MATCH
+DE.AE-04,PM-18,pm-18,True,pm-18,Privacy Program Plan,base_control,pm-18,pm-18,EXACT_MATCH
+DE.AE-04,PM-28,pm-28,True,pm-28,Risk Framing,base_control,pm-28,pm-28,EXACT_MATCH
+DE.AE-04,PM-30,pm-30,True,pm-30,Supply Chain Risk Management Strategy,base_control,pm-30,pm-30,EXACT_MATCH
+DE.AE-06,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+DE.AE-06,PM-15,pm-15,True,pm-15,Security and Privacy Groups and Associations,base_control,pm-15,pm-15,EXACT_MATCH
+DE.AE-06,PM-16,pm-16,True,pm-16,Threat Awareness Program,base_control,pm-16,pm-16,EXACT_MATCH
+DE.AE-06,RA-04,ra-4,True,ra-4,Risk Assessment Update,base_control,ra-4,ra-4,EXACT_MATCH
+DE.AE-06,RA-10,ra-10,True,ra-10,Threat Hunting,base_control,ra-10,ra-10,EXACT_MATCH
+DE.AE-07,PM-16,pm-16,True,pm-16,Threat Awareness Program,base_control,pm-16,pm-16,EXACT_MATCH
+DE.AE-07,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+DE.AE-07,RA-10,ra-10,True,ra-10,Threat Hunting,base_control,ra-10,ra-10,EXACT_MATCH
+DE.AE-08,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+DE.AE-08,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+RS.MA-01,IR-06,ir-6,True,ir-6,Incident Reporting,base_control,ir-6,ir-6,EXACT_MATCH
+RS.MA-01,IR-07,ir-7,True,ir-7,Incident Response Assistance,base_control,ir-7,ir-7,EXACT_MATCH
+RS.MA-01,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+RS.MA-01,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+RS.MA-01,SR-08,sr-8,True,sr-8,Notification Agreements,base_control,sr-8,sr-8,EXACT_MATCH
+RS.MA-02,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.MA-02,IR-05,ir-5,True,ir-5,Incident Monitoring,base_control,ir-5,ir-5,EXACT_MATCH
+RS.MA-02,IR-06,ir-6,True,ir-6,Incident Reporting,base_control,ir-6,ir-6,EXACT_MATCH
+RS.MA-03,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.MA-03,IR-05,ir-5,True,ir-5,Incident Monitoring,base_control,ir-5,ir-5,EXACT_MATCH
+RS.MA-03,IR-06,ir-6,True,ir-6,Incident Reporting,base_control,ir-6,ir-6,EXACT_MATCH
+RS.MA-04,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.MA-04,IR-05,ir-5,True,ir-5,Incident Monitoring,base_control,ir-5,ir-5,EXACT_MATCH
+RS.MA-04,IR-06,ir-6,True,ir-6,Incident Reporting,base_control,ir-6,ir-6,EXACT_MATCH
+RS.MA-04,IR-07,ir-7,True,ir-7,Incident Response Assistance,base_control,ir-7,ir-7,EXACT_MATCH
+RS.MA-05,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.MA-05,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+RS.AN-03,AU-07,au-7,True,au-7,Audit Record Reduction and Report Generation,base_control,au-7,au-7,EXACT_MATCH
+RS.AN-03,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.AN-03,SI-02(07),si-2.7,True,si-2.7,Root Cause Analysis,enhancement,si-2(7),si-2,BASE_CONTROL_MATCH
+RS.AN-06,AU-07,au-7,True,au-7,Audit Record Reduction and Report Generation,base_control,au-7,au-7,EXACT_MATCH
+RS.AN-06,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.AN-06,IR-06,ir-6,True,ir-6,Incident Reporting,base_control,ir-6,ir-6,EXACT_MATCH
+RS.AN-07,AU-07,au-7,True,au-7,Audit Record Reduction and Report Generation,base_control,au-7,au-7,EXACT_MATCH
+RS.AN-07,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.AN-07,IR-06,ir-6,True,ir-6,Incident Reporting,base_control,ir-6,ir-6,EXACT_MATCH
+RS.AN-08,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.AN-08,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+RS.AN-08,RA-03,ra-3,True,ra-3,Risk Assessment,base_control,ra-3,ra-3,EXACT_MATCH
+RS.AN-08,RA-07,ra-7,True,ra-7,Risk Response,base_control,ra-7,ra-7,EXACT_MATCH
+RS.CO-02,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.CO-02,IR-06,ir-6,True,ir-6,Incident Reporting,base_control,ir-6,ir-6,EXACT_MATCH
+RS.CO-02,IR-07,ir-7,True,ir-7,Incident Response Assistance,base_control,ir-7,ir-7,EXACT_MATCH
+RS.CO-02,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+RS.CO-02,SR-08,sr-8,True,sr-8,Notification Agreements,base_control,sr-8,sr-8,EXACT_MATCH
+RS.CO-03,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.CO-03,IR-06,ir-6,True,ir-6,Incident Reporting,base_control,ir-6,ir-6,EXACT_MATCH
+RS.CO-03,IR-07,ir-7,True,ir-7,Incident Response Assistance,base_control,ir-7,ir-7,EXACT_MATCH
+RS.CO-03,SR-03,sr-3,True,sr-3,Supply Chain Controls and Processes,base_control,sr-3,sr-3,EXACT_MATCH
+RS.CO-03,SR-08,sr-8,True,sr-8,Notification Agreements,base_control,sr-8,sr-8,EXACT_MATCH
+RS.MI-01,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RS.MI-02,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RC.RP-01,CP-10,cp-10,True,cp-10,System Recovery and Reconstitution,base_control,cp-10,cp-10,EXACT_MATCH
+RC.RP-01,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RC.RP-01,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+RC.RP-02,CP-10,cp-10,True,cp-10,System Recovery and Reconstitution,base_control,cp-10,cp-10,EXACT_MATCH
+RC.RP-02,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RC.RP-02,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+RC.RP-03,CP-02,cp-2,True,cp-2,Contingency Plan,base_control,cp-2,cp-2,EXACT_MATCH
+RC.RP-03,CP-04,cp-4,True,cp-4,Contingency Plan Testing,base_control,cp-4,cp-4,EXACT_MATCH
+RC.RP-03,CP-09,cp-9,True,cp-9,System Backup,base_control,cp-9,cp-9,EXACT_MATCH
+RC.RP-04,PM-08,pm-8,True,pm-8,Critical Infrastructure Plan,base_control,pm-8,pm-8,EXACT_MATCH
+RC.RP-04,PM-09,pm-9,True,pm-9,Risk Management Strategy,base_control,pm-9,pm-9,EXACT_MATCH
+RC.RP-04,PM-11,pm-11,True,pm-11,Mission and Business Process Definition,base_control,pm-11,pm-11,EXACT_MATCH
+RC.RP-04,IR-01,ir-1,True,ir-1,Policy and Procedures,base_control,ir-1,ir-1,EXACT_MATCH
+RC.RP-04,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+RC.RP-05,CP-10,cp-10,True,cp-10,System Recovery and Reconstitution,base_control,cp-10,cp-10,EXACT_MATCH
+RC.RP-06,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RC.RP-06,IR-08,ir-8,True,ir-8,Incident Response Plan,base_control,ir-8,ir-8,EXACT_MATCH
+RC.CO-03,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH
+RC.CO-03,IR-06,ir-6,True,ir-6,Incident Reporting,base_control,ir-6,ir-6,EXACT_MATCH
+RC.CO-03,SR-08,sr-8,True,sr-8,Notification Agreements,base_control,sr-8,sr-8,EXACT_MATCH
+RC.CO-04,CP-02,cp-2,True,cp-2,Contingency Plan,base_control,cp-2,cp-2,EXACT_MATCH
+RC.CO-04,IR-04,ir-4,True,ir-4,Incident Handling,base_control,ir-4,ir-4,EXACT_MATCH

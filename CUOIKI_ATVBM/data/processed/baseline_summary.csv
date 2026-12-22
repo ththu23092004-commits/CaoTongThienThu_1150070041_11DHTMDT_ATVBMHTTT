@@ -1,0 +1,5 @@
+﻿standard,total_processes,mapped_processes,unmapped_processes,coverage_percent
+ISM3,36,23,13,63.89
+ISO_27022,36,12,24,33.33
+NIST_CSF,36,24,12,66.67
+COBIT,36,11,25,30.56

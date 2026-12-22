@@ -1,0 +1,6 @@
+﻿csf_subcategory,sp80053_original,sp80053_normalized,matched,inventory_id,inventory_title,inventory_type,normalized_id,base_id,diagnostic_status
+GV.RM-03,SA-24,sa-24,True,sa-24,Design For Cyber Resiliency,base_control,sa-24,sa-24,NO_MATCH
+PR.AA-04,IA-13,ia-13,True,ia-13,Identity Providers and Authorization Servers,base_control,ia-13,ia-13,NO_MATCH
+PR.AA-05,IA-13,ia-13,True,ia-13,Identity Providers and Authorization Servers,base_control,ia-13,ia-13,NO_MATCH
+PR.PS-06,SA-24,sa-24,True,sa-24,Design For Cyber Resiliency,base_control,sa-24,sa-24,NO_MATCH
+PR.IR-03,SA-24,sa-24,True,sa-24,Design For Cyber Resiliency,base_control,sa-24,sa-24,NO_MATCH

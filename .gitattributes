@@ -1,0 +1,6 @@
+CUOIKI_ATVBM/data/processed/CSMPA_NVD_CVE_2024_2026.csv filter=lfs diff=lfs merge=lfs -text
+CUOIKI_ATVBM/data/processed/CSMPA_NVD_CVE_2026.csv filter=lfs diff=lfs merge=lfs -text
+CUOIKI_ATVBM/results/tables/CSMPA_NVD_CVSS_CIA_Evidence.csv filter=lfs diff=lfs merge=lfs -text
+CUOIKI_ATVBM/results/tables/Table_13_Technology_CVE_Relationships.csv filter=lfs diff=lfs merge=lfs -text
+CUOIKI_ATVBM/results/tables/Table_20_CVSS_CIA_Normalized_Evidence.csv filter=lfs diff=lfs merge=lfs -text
+CUOIKI_ATVBM/results/tables/Table_34_Technology_Attribute_Risk_Input.csv filter=lfs diff=lfs merge=lfs -text

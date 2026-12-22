@@ -1,0 +1,4 @@
+﻿attribute,source_records,matched_technology_records,unmatched_technology_records,br_assessed,rr_assessed,dr_assessed,status
+Confidentiality,522569,522569,0,0,0,0,EVIDENCE_ONLY
+Integrity,522569,522569,0,0,0,0,EVIDENCE_ONLY
+Availability,522569,522569,0,0,0,0,EVIDENCE_ONLY

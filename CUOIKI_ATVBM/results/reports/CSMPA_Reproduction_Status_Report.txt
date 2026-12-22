@@ -1,0 +1,34 @@
+CSMPA REPRODUCTION STATUS REPORT
+========================================================================
+
+INTERPRETATION
+This report separates reproduction of published structure/statistics from
+empirical assessment of an organization. A single overall percentage is
+not defensible because the workstreams have different denominators and
+some original respondent/organizational data were not published.
+
+CONFIRMED COMPLETED WORK
+- 36-process model is present in the project.
+- Appendix A1, C1 and D1 audit previously reported 330/330 matched fields.
+- Delphi Round 3 aggregate statistics are present for 36 processes.
+- Formula engine has 23 synthetic unit tests (verify separately from empirical results).
+
+NOT YET EMPIRICALLY CALCULABLE
+- Overall maturity: process maturity levels (PM) and weights (PW) are blank.
+- Technology risk: assessed BR, RR and valid DR inputs are missing.
+- Service risk: service-technology relationships and DT are missing.
+- Division risk: division-service relationships and assessed service risks are missing.
+- Control effectiveness: control-attribute links, attribute risk and IR are missing.
+- Overall effectiveness: CE and CW are missing.
+- Potential cyber risk cost: SR, SV and BV are missing.
+
+IMPORTANT SOURCE LIMITATIONS
+- The paper reports aggregate Delphi statistics; it does not provide individual expert response records.
+- The Supplementary User Guide describes formulas and assessor-entered fields, but does not provide a complete organization-level assessment dataset.
+- User Guide maturity risk factors list Initial, Informal, Defined, Managed and Optimized. Appendix D includes level 0 Non-existent, for which the guide's risk-factor table does not specify a factor.
+- NVD/CVSS/CIA and enterprise inventory are supplementary evidence, not substitutes for assessor-entered CSMPA values or confirmed business-service relationships.
+- NIST CSF 2.0 -> SP 800-53 is an additional extension, not the original four-framework Appendix C1 mapping.
+
+OUTPUT TABLES
+- Table_63_Final_Reproduction_Status.csv
+- Table_64_User_Guide_Formula_Specification.csv

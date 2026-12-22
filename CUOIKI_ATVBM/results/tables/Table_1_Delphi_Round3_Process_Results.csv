@@ -1,0 +1,37 @@
+﻿process_code,process_name,process_group,mean,median,mode,standard_deviation,iqr,consensus_median,consensus_iqr,validation_status
+SP.1,Executive Governance,Strategic,4.8,5.0,5,0.42,0.0,True,True,ACCEPTED
+SP.2,Cybersecurity Planning,Strategic,4.4,4.5,5,0.7,1.0,True,True,ACCEPTED
+SP.3,Cybersecurity Management System (CSMS) Review,Strategic,4.1,4.0,4,0.32,0.0,True,True,ACCEPTED
+SP.4,Enterprise Security Architecture (ESA) Maintenance,Strategic,3.9,4.0,4,0.74,0.75,True,True,ACCEPTED
+SP.5,Information Sharing,Strategic,3.8,4.0,4,0.79,1.0,True,True,ACCEPTED
+SP.6,Cybersecurity Reporting,Strategic,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED
+TP.1,Security Policy Management,Tactical,3.7,4.0,4,0.48,0.75,True,True,ACCEPTED
+TP.2,Security Resources Management,Tactical,4.4,4.0,4,0.52,1.0,True,True,ACCEPTED
+TP.3,Security Process Management,Tactical,4.3,4.0,4,0.67,1.0,True,True,ACCEPTED
+TP.4,Cyber Risk Management,Tactical,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED
+TP.5,Supply Chain Management,Tactical,4.6,5.0,5,0.52,1.0,True,True,ACCEPTED
+TP.6,Technology Assets Security Records,Tactical,4.2,4.0,4,0.42,0.0,True,True,ACCEPTED
+TP.7,Acquisition Management of Security Products/Services,Tactical,3.9,4.0,4,0.57,0.0,True,True,ACCEPTED
+TP.8,Security Design and Delivery,Tactical,4.3,4.0,4,0.67,1.0,True,True,ACCEPTED
+TP.9,Cybersecurity Audits,Tactical,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED
+TP.10,Identity and Access Management (IAM),Tactical,4.5,4.5,5,0.53,1.0,True,True,ACCEPTED
+TP.11,Awareness and Competence Training,Tactical,4.1,4.0,4,0.74,0.75,True,True,ACCEPTED
+OP.1,Security Monitoring,Operational,5.0,5.0,5,0.0,0.0,True,True,ACCEPTED
+OP.2,Incident Response,Operational,4.9,5.0,5,0.32,0.0,True,True,ACCEPTED
+OP.3,Malware Protection,Operational,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED
+OP.4,Identity Administration,Operational,4.8,5.0,5,0.42,0.0,True,True,ACCEPTED
+OP.5,Access Administration,Operational,4.5,4.5,5,0.53,1.0,True,True,ACCEPTED
+OP.6,Privilege Administration,Operational,4.8,5.0,5,0.42,0.0,True,True,ACCEPTED
+OP.7,Network Zoning,Operational,4.3,4.0,4,0.67,1.0,True,True,ACCEPTED
+OP.8,Security Systems Operation,Operational,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED
+OP.9,Vulnerability Management,Operational,4.6,5.0,5,0.52,1.0,True,True,ACCEPTED
+OP.10,Media Sanitisation,Operational,3.9,4.0,4,0.74,0.75,True,True,ACCEPTED
+OP.11,System Hardening,Operational,4.6,5.0,5,0.52,1.0,True,True,ACCEPTED
+OP.12,Data Forensics,Operational,4.1,4.0,4,0.74,0.75,True,True,ACCEPTED
+OP.13,Maintain Threat Intelligence,Operational,4.3,4.0,4,0.48,0.75,True,True,ACCEPTED
+OP.14,Personnel Administration,Operational,3.7,4.0,4,0.67,1.0,True,True,ACCEPTED
+OP.15,Certificate Administration,Operational,4.5,5.0,5,0.71,1.0,True,True,ACCEPTED
+OP.16,Third Party Remote Access,Operational,4.8,5.0,5,0.42,0.0,True,True,ACCEPTED
+OP.17,Backup and Recovery,Operational,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED
+OP.18,Change Control,Operational,4.8,5.0,5,0.63,0.0,True,True,ACCEPTED
+OP.19,Data Protection,Operational,4.6,5.0,5,0.52,1.0,True,True,ACCEPTED

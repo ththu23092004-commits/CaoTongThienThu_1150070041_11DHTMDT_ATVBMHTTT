@@ -1,0 +1,37 @@
+﻿process_code,process_name,mean,median,mode,standard_deviation,iqr,median_pass,iqr_pass,validation_status,validation_reason
+SP.1,Executive Governance,4.8,5.0,5,0.42,0.0,True,True,ACCEPTED,Meets both criteria
+SP.2,Cybersecurity Planning,4.4,4.5,5,0.7,1.0,True,True,ACCEPTED,Meets both criteria
+SP.3,CSMS Review,4.1,4.0,4,0.32,0.0,True,True,ACCEPTED,Meets both criteria
+SP.4,ESA Maintenance,3.9,4.0,4,0.74,0.75,True,True,ACCEPTED,Meets both criteria
+SP.5,Information Sharing,3.8,4.0,4,0.79,1.0,True,True,ACCEPTED,Meets both criteria
+SP.6,Cybersecurity Reporting,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED,Meets both criteria
+TP.1,Security Policy Management,3.7,4.0,4,0.48,0.75,True,True,ACCEPTED,Meets both criteria
+TP.2,Security Resources Management,4.4,4.0,4,0.52,1.0,True,True,ACCEPTED,Meets both criteria
+TP.3,Security Process Management,4.3,4.0,4,0.67,1.0,True,True,ACCEPTED,Meets both criteria
+TP.4,Cyber Risk Management,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED,Meets both criteria
+TP.5,Supply Chain Management,4.6,5.0,5,0.52,1.0,True,True,ACCEPTED,Meets both criteria
+TP.6,Technology Assets Security Records,4.2,4.0,4,0.42,0.0,True,True,ACCEPTED,Meets both criteria
+TP.7,Acquisition Management of Security Products/Services,3.9,4.0,4,0.57,0.0,True,True,ACCEPTED,Meets both criteria
+TP.8,Security Design and Delivery,4.3,4.0,4,0.67,1.0,True,True,ACCEPTED,Meets both criteria
+TP.9,Cybersecurity Audits,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED,Meets both criteria
+TP.10,Identity and Access Management,4.5,4.5,5,0.53,1.0,True,True,ACCEPTED,Meets both criteria
+TP.11,Awareness and Competence Training,4.1,4.0,4,0.74,0.75,True,True,ACCEPTED,Meets both criteria
+OP.1,Security Monitoring,5.0,5.0,5,0.0,0.0,True,True,ACCEPTED,Meets both criteria
+OP.2,Incident Response,4.9,5.0,5,0.32,0.0,True,True,ACCEPTED,Meets both criteria
+OP.3,Malware Protection,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED,Meets both criteria
+OP.4,Identity Administration,4.8,5.0,5,0.42,0.0,True,True,ACCEPTED,Meets both criteria
+OP.5,Access Administration,4.5,4.5,5,0.53,1.0,True,True,ACCEPTED,Meets both criteria
+OP.6,Privilege Administration,4.8,5.0,5,0.42,0.0,True,True,ACCEPTED,Meets both criteria
+OP.7,Network Zoning,4.3,4.0,4,0.67,1.0,True,True,ACCEPTED,Meets both criteria
+OP.8,Security Systems Operation,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED,Meets both criteria
+OP.9,Vulnerability Management,4.6,5.0,5,0.52,1.0,True,True,ACCEPTED,Meets both criteria
+OP.10,Media Sanitisation,3.9,4.0,4,0.74,0.75,True,True,ACCEPTED,Meets both criteria
+OP.11,System Hardening,4.6,5.0,5,0.52,1.0,True,True,ACCEPTED,Meets both criteria
+OP.12,Data Forensics,4.1,4.0,4,0.74,0.75,True,True,ACCEPTED,Meets both criteria
+OP.13,Maintain Threat Intelligence,4.3,4.0,4,0.48,0.75,True,True,ACCEPTED,Meets both criteria
+OP.14,Personnel Administration,3.7,4.0,4,0.67,1.0,True,True,ACCEPTED,Meets both criteria
+OP.15,Certificate Administration,4.5,5.0,5,0.71,1.0,True,True,ACCEPTED,Meets both criteria
+OP.16,Third Party Remote Access,4.8,5.0,5,0.42,0.0,True,True,ACCEPTED,Meets both criteria
+OP.17,Backup and Recovery,4.7,5.0,5,0.48,0.75,True,True,ACCEPTED,Meets both criteria
+OP.18,Change Control,4.8,5.0,5,0.63,0.0,True,True,ACCEPTED,Meets both criteria
+OP.19,Data Protection,4.6,5.0,5,0.52,1.0,True,True,ACCEPTED,Meets both criteria

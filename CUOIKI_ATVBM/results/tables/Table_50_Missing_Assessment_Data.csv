@@ -1,0 +1,10 @@
+﻿component,required_data,purpose
+Delphi,Raw expert responses,Independent recalculation of statistics
+Maturity,PM; PW,Overall maturity calculation
+Technology,BR; RR; DR,Technology risk calculation
+Service,TR; DT; Service-Technology links,Service risk calculation
+Division,SR; Division-Service links,Division risk calculation
+Attribute,Technology attribute risk,Attribute risk calculation
+Control,AR; IR; Control-Attribute links,Control effectiveness calculation
+Overall Effectiveness,CE; CW,Weighted overall effectiveness
+Cyber Risk Cost,SR; SV; BV,Potential cyber risk cost

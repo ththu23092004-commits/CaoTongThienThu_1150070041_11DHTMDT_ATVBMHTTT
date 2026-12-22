@@ -1,0 +1,741 @@
+﻿csf_subcategory,csf_description,sp80053_control,reference_source
+GV.OC-01,GV.OC-01: The organizational mission is understood and informs cybersecurity risk management,PM-11,NIST CSF 2.0 Reference Tool export
+GV.OC-02,"GV.OC-02: Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered",PM-09,NIST CSF 2.0 Reference Tool export
+GV.OC-02,"GV.OC-02: Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered",PM-18,NIST CSF 2.0 Reference Tool export
+GV.OC-02,"GV.OC-02: Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered",PM-30,NIST CSF 2.0 Reference Tool export
+GV.OC-02,"GV.OC-02: Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered",SR-03,NIST CSF 2.0 Reference Tool export
+GV.OC-02,"GV.OC-02: Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered",SR-05,NIST CSF 2.0 Reference Tool export
+GV.OC-02,"GV.OC-02: Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered",SR-06,NIST CSF 2.0 Reference Tool export
+GV.OC-02,"GV.OC-02: Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered",SR-08,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",AC-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",AT-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",AU-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",CA-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",CM-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",CP-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",IA-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",IR-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",MA-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",MP-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",PE-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",PL-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",PM-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",PS-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",PT-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",RA-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",SA-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",SC-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",SI-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",SR-01,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",PM-28,NIST CSF 2.0 Reference Tool export
+GV.OC-03,"GV.OC-03: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",PT,NIST CSF 2.0 Reference Tool export
+GV.OC-04,"GV.OC-04: Critical objectives, capabilities, and services that external stakeholders depend on or expect from the organization are understood and communicated",PM-08,NIST CSF 2.0 Reference Tool export
+GV.OC-04,"GV.OC-04: Critical objectives, capabilities, and services that external stakeholders depend on or expect from the organization are understood and communicated",PM-11,NIST CSF 2.0 Reference Tool export
+GV.OC-04,"GV.OC-04: Critical objectives, capabilities, and services that external stakeholders depend on or expect from the organization are understood and communicated",CP-02(08),NIST CSF 2.0 Reference Tool export
+GV.OC-04,"GV.OC-04: Critical objectives, capabilities, and services that external stakeholders depend on or expect from the organization are understood and communicated",PM-30(01),NIST CSF 2.0 Reference Tool export
+GV.OC-04,"GV.OC-04: Critical objectives, capabilities, and services that external stakeholders depend on or expect from the organization are understood and communicated",RA-09,NIST CSF 2.0 Reference Tool export
+GV.OC-05,"GV.OC-05: Outcomes, capabilities, and services that the organization depends on are understood and communicated",PM-11,NIST CSF 2.0 Reference Tool export
+GV.OC-05,"GV.OC-05: Outcomes, capabilities, and services that the organization depends on are understood and communicated",PM-30,NIST CSF 2.0 Reference Tool export
+GV.OC-05,"GV.OC-05: Outcomes, capabilities, and services that the organization depends on are understood and communicated",RA-07,NIST CSF 2.0 Reference Tool export
+GV.OC-05,"GV.OC-05: Outcomes, capabilities, and services that the organization depends on are understood and communicated",SA-09,NIST CSF 2.0 Reference Tool export
+GV.OC-05,"GV.OC-05: Outcomes, capabilities, and services that the organization depends on are understood and communicated",SR-05,NIST CSF 2.0 Reference Tool export
+GV.RM-01,GV.RM-01: Risk management objectives are established and agreed to by organizational stakeholders,PM-09,NIST CSF 2.0 Reference Tool export
+GV.RM-01,GV.RM-01: Risk management objectives are established and agreed to by organizational stakeholders,RA-07,NIST CSF 2.0 Reference Tool export
+GV.RM-01,GV.RM-01: Risk management objectives are established and agreed to by organizational stakeholders,SR-02,NIST CSF 2.0 Reference Tool export
+GV.RM-02,"GV.RM-02: Risk appetite and risk tolerance statements are established, communicated, and maintained",PM-09,NIST CSF 2.0 Reference Tool export
+GV.RM-03,GV.RM-03: Cybersecurity risk management activities and outcomes are included in enterprise risk management processes,PM-03,NIST CSF 2.0 Reference Tool export
+GV.RM-03,GV.RM-03: Cybersecurity risk management activities and outcomes are included in enterprise risk management processes,PM-09,NIST CSF 2.0 Reference Tool export
+GV.RM-03,GV.RM-03: Cybersecurity risk management activities and outcomes are included in enterprise risk management processes,PM-30,NIST CSF 2.0 Reference Tool export
+GV.RM-03,GV.RM-03: Cybersecurity risk management activities and outcomes are included in enterprise risk management processes,RA-07,NIST CSF 2.0 Reference Tool export
+GV.RM-03,GV.RM-03: Cybersecurity risk management activities and outcomes are included in enterprise risk management processes,SA-24,NIST CSF 2.0 Reference Tool export
+GV.RM-03,GV.RM-03: Cybersecurity risk management activities and outcomes are included in enterprise risk management processes,SR-02,NIST CSF 2.0 Reference Tool export
+GV.RM-04,GV.RM-04: Strategic direction that describes appropriate risk response options is established and communicated,PM-09,NIST CSF 2.0 Reference Tool export
+GV.RM-04,GV.RM-04: Strategic direction that describes appropriate risk response options is established and communicated,PM-28,NIST CSF 2.0 Reference Tool export
+GV.RM-04,GV.RM-04: Strategic direction that describes appropriate risk response options is established and communicated,PM-30,NIST CSF 2.0 Reference Tool export
+GV.RM-04,GV.RM-04: Strategic direction that describes appropriate risk response options is established and communicated,SR-02,NIST CSF 2.0 Reference Tool export
+GV.RM-05,"GV.RM-05: Lines of communication across the organization are established for cybersecurity risks, including risks from suppliers and other third parties",PM-09,NIST CSF 2.0 Reference Tool export
+GV.RM-05,"GV.RM-05: Lines of communication across the organization are established for cybersecurity risks, including risks from suppliers and other third parties",PM-30,NIST CSF 2.0 Reference Tool export
+GV.RM-06,"GV.RM-06: A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated",PM-09,NIST CSF 2.0 Reference Tool export
+GV.RM-06,"GV.RM-06: A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated",PM-18,NIST CSF 2.0 Reference Tool export
+GV.RM-06,"GV.RM-06: A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated",PM-28,NIST CSF 2.0 Reference Tool export
+GV.RM-06,"GV.RM-06: A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated",PM-30,NIST CSF 2.0 Reference Tool export
+GV.RM-06,"GV.RM-06: A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated",RA-03,NIST CSF 2.0 Reference Tool export
+GV.RM-07,"GV.RM-07: Strategic opportunities (i.e., positive risks) are characterized and are included in organizational cybersecurity risk discussions",PM-09,NIST CSF 2.0 Reference Tool export
+GV.RM-07,"GV.RM-07: Strategic opportunities (i.e., positive risks) are characterized and are included in organizational cybersecurity risk discussions",PM-18,NIST CSF 2.0 Reference Tool export
+GV.RM-07,"GV.RM-07: Strategic opportunities (i.e., positive risks) are characterized and are included in organizational cybersecurity risk discussions",PM-28,NIST CSF 2.0 Reference Tool export
+GV.RM-07,"GV.RM-07: Strategic opportunities (i.e., positive risks) are characterized and are included in organizational cybersecurity risk discussions",PM-30,NIST CSF 2.0 Reference Tool export
+GV.RM-07,"GV.RM-07: Strategic opportunities (i.e., positive risks) are characterized and are included in organizational cybersecurity risk discussions",RA-03,NIST CSF 2.0 Reference Tool export
+GV.RR-01,"GV.RR-01: Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture that is risk-aware, ethical, and continually improving",PM-02,NIST CSF 2.0 Reference Tool export
+GV.RR-01,"GV.RR-01: Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture that is risk-aware, ethical, and continually improving",PM-19,NIST CSF 2.0 Reference Tool export
+GV.RR-01,"GV.RR-01: Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture that is risk-aware, ethical, and continually improving",PM-23,NIST CSF 2.0 Reference Tool export
+GV.RR-01,"GV.RR-01: Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture that is risk-aware, ethical, and continually improving",PM-24,NIST CSF 2.0 Reference Tool export
+GV.RR-01,"GV.RR-01: Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture that is risk-aware, ethical, and continually improving",PM-29,NIST CSF 2.0 Reference Tool export
+GV.RR-02,"GV.RR-02: Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",PM-02,NIST CSF 2.0 Reference Tool export
+GV.RR-02,"GV.RR-02: Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",PM-13,NIST CSF 2.0 Reference Tool export
+GV.RR-02,"GV.RR-02: Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",PM-19,NIST CSF 2.0 Reference Tool export
+GV.RR-02,"GV.RR-02: Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",PM-23,NIST CSF 2.0 Reference Tool export
+GV.RR-02,"GV.RR-02: Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",PM-24,NIST CSF 2.0 Reference Tool export
+GV.RR-02,"GV.RR-02: Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",PM-29,NIST CSF 2.0 Reference Tool export
+GV.RR-03,"GV.RR-03: Adequate resources are allocated commensurate with the cybersecurity risk strategy, roles, responsibilities, and policies",PM-03,NIST CSF 2.0 Reference Tool export
+GV.RR-04,GV.RR-04: Cybersecurity is included in human resources practices,PM-13,NIST CSF 2.0 Reference Tool export
+GV.RR-04,GV.RR-04: Cybersecurity is included in human resources practices,PS-01,NIST CSF 2.0 Reference Tool export
+GV.RR-04,GV.RR-04: Cybersecurity is included in human resources practices,PS-07,NIST CSF 2.0 Reference Tool export
+GV.RR-04,GV.RR-04: Cybersecurity is included in human resources practices,PS-09,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",AC-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",AT-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",AU-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",CA-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",CM-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",CP-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",IA-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",IR-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",MA-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",MP-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",PE-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",PL-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",PM-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",PS-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",PT-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",RA-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",SA-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",SC-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",SI-01,NIST CSF 2.0 Reference Tool export
+GV.PO-01,"GV.PO-01: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",SR-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",AC-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",AT-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",AU-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",CA-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",CM-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",CP-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",IA-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",IR-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",MA-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",MP-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",PE-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",PL-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",PM-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",PS-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",PT-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",RA-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",SA-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",SC-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",SI-01,NIST CSF 2.0 Reference Tool export
+GV.PO-02,"GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",SR-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,AC-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,AT-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,AU-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,CA-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,CM-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,CP-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,IA-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,IR-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,MA-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,MP-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,PE-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,PL-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,PM-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,PS-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,PT-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,RA-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,SA-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,SC-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,SI-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,SR-01,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,PM-09,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,PM-18,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,PM-30,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,PM-31,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,RA-07,NIST CSF 2.0 Reference Tool export
+GV.OV-01,GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction,SR-06,NIST CSF 2.0 Reference Tool export
+GV.OV-02,GV.OV-02: The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks,PM-09,NIST CSF 2.0 Reference Tool export
+GV.OV-02,GV.OV-02: The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks,PM-19,NIST CSF 2.0 Reference Tool export
+GV.OV-02,GV.OV-02: The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks,PM-30,NIST CSF 2.0 Reference Tool export
+GV.OV-02,GV.OV-02: The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks,PM-31,NIST CSF 2.0 Reference Tool export
+GV.OV-02,GV.OV-02: The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks,RA-07,NIST CSF 2.0 Reference Tool export
+GV.OV-02,GV.OV-02: The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks,SR-06,NIST CSF 2.0 Reference Tool export
+GV.OV-03,GV.OV-03: Organizational cybersecurity risk management performance is evaluated and reviewed for adjustments needed,PM-04,NIST CSF 2.0 Reference Tool export
+GV.OV-03,GV.OV-03: Organizational cybersecurity risk management performance is evaluated and reviewed for adjustments needed,PM-06,NIST CSF 2.0 Reference Tool export
+GV.OV-03,GV.OV-03: Organizational cybersecurity risk management performance is evaluated and reviewed for adjustments needed,RA-07,NIST CSF 2.0 Reference Tool export
+GV.OV-03,GV.OV-03: Organizational cybersecurity risk management performance is evaluated and reviewed for adjustments needed,SR-06,NIST CSF 2.0 Reference Tool export
+GV.SC-01,"GV.SC-01: A cybersecurity supply chain risk management program, strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders",PM-30,NIST CSF 2.0 Reference Tool export
+GV.SC-01,"GV.SC-01: A cybersecurity supply chain risk management program, strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders",SR-02,NIST CSF 2.0 Reference Tool export
+GV.SC-01,"GV.SC-01: A cybersecurity supply chain risk management program, strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders",SR-03,NIST CSF 2.0 Reference Tool export
+GV.SC-02,"GV.SC-02: Cybersecurity roles and responsibilities for suppliers, customers, and partners are established, communicated, and coordinated internally and externally",SR-02,NIST CSF 2.0 Reference Tool export
+GV.SC-02,"GV.SC-02: Cybersecurity roles and responsibilities for suppliers, customers, and partners are established, communicated, and coordinated internally and externally",SR-03,NIST CSF 2.0 Reference Tool export
+GV.SC-02,"GV.SC-02: Cybersecurity roles and responsibilities for suppliers, customers, and partners are established, communicated, and coordinated internally and externally",SR-05,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",AC-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",AT-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",AU-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",CA-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",CM-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",CP-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",IA-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",IR-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",MA-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",MP-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",PE-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",PL-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",PM-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",PS-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",PT-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",RA-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",SA-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",SC-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",SI-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",SR-01,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",PM-09,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",PM-18,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",PM-30,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",PM-31,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",SR-02,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",SR-03,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",RA-03,NIST CSF 2.0 Reference Tool export
+GV.SC-03,"GV.SC-03: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",RA-07,NIST CSF 2.0 Reference Tool export
+GV.SC-04,GV.SC-04: Suppliers are known and prioritized by criticality,RA-09,NIST CSF 2.0 Reference Tool export
+GV.SC-04,GV.SC-04: Suppliers are known and prioritized by criticality,SA-09,NIST CSF 2.0 Reference Tool export
+GV.SC-04,GV.SC-04: Suppliers are known and prioritized by criticality,SR-06,NIST CSF 2.0 Reference Tool export
+GV.SC-05,"GV.SC-05: Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties",SA-04,NIST CSF 2.0 Reference Tool export
+GV.SC-05,"GV.SC-05: Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties",SA-09,NIST CSF 2.0 Reference Tool export
+GV.SC-05,"GV.SC-05: Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties",SR-03,NIST CSF 2.0 Reference Tool export
+GV.SC-05,"GV.SC-05: Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties",SR-05,NIST CSF 2.0 Reference Tool export
+GV.SC-05,"GV.SC-05: Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties",SR-06,NIST CSF 2.0 Reference Tool export
+GV.SC-05,"GV.SC-05: Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties",SR-10,NIST CSF 2.0 Reference Tool export
+GV.SC-06,GV.SC-06: Planning and due diligence are performed to reduce risks before entering into formal supplier or other third-party relationships,SA-04,NIST CSF 2.0 Reference Tool export
+GV.SC-06,GV.SC-06: Planning and due diligence are performed to reduce risks before entering into formal supplier or other third-party relationships,SA-09,NIST CSF 2.0 Reference Tool export
+GV.SC-06,GV.SC-06: Planning and due diligence are performed to reduce risks before entering into formal supplier or other third-party relationships,SR-05,NIST CSF 2.0 Reference Tool export
+GV.SC-06,GV.SC-06: Planning and due diligence are performed to reduce risks before entering into formal supplier or other third-party relationships,SR-06,NIST CSF 2.0 Reference Tool export
+GV.SC-07,"GV.SC-07: The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship",RA-09,NIST CSF 2.0 Reference Tool export
+GV.SC-07,"GV.SC-07: The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship",SA-04,NIST CSF 2.0 Reference Tool export
+GV.SC-07,"GV.SC-07: The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship",SA-09,NIST CSF 2.0 Reference Tool export
+GV.SC-07,"GV.SC-07: The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship",SR-03,NIST CSF 2.0 Reference Tool export
+GV.SC-07,"GV.SC-07: The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship",SR-06,NIST CSF 2.0 Reference Tool export
+GV.SC-08,"GV.SC-08: Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",SA-04,NIST CSF 2.0 Reference Tool export
+GV.SC-08,"GV.SC-08: Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",SA-09,NIST CSF 2.0 Reference Tool export
+GV.SC-08,"GV.SC-08: Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",SR-02,NIST CSF 2.0 Reference Tool export
+GV.SC-08,"GV.SC-08: Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",SR-03,NIST CSF 2.0 Reference Tool export
+GV.SC-08,"GV.SC-08: Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",SR-08,NIST CSF 2.0 Reference Tool export
+GV.SC-08,"GV.SC-08: Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",CP-01,NIST CSF 2.0 Reference Tool export
+GV.SC-08,"GV.SC-08: Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",IR-01,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",PM-09,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",PM-19,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",PM-28,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",PM-30,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",PM-31,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",RA-03,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",RA-07,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",SA-04,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",SA-09,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",SR-02,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",SR-03,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",SR-05,NIST CSF 2.0 Reference Tool export
+GV.SC-09,"GV.SC-09: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",SR-06,NIST CSF 2.0 Reference Tool export
+GV.SC-10,GV.SC-10: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement,PM-31,NIST CSF 2.0 Reference Tool export
+GV.SC-10,GV.SC-10: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement,RA-03,NIST CSF 2.0 Reference Tool export
+GV.SC-10,GV.SC-10: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement,RA-05,NIST CSF 2.0 Reference Tool export
+GV.SC-10,GV.SC-10: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement,RA-07,NIST CSF 2.0 Reference Tool export
+GV.SC-10,GV.SC-10: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement,SA-04,NIST CSF 2.0 Reference Tool export
+GV.SC-10,GV.SC-10: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement,SA-09,NIST CSF 2.0 Reference Tool export
+GV.SC-10,GV.SC-10: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement,SR-02,NIST CSF 2.0 Reference Tool export
+GV.SC-10,GV.SC-10: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement,SR-03,NIST CSF 2.0 Reference Tool export
+GV.SC-10,GV.SC-10: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement,SR-05,NIST CSF 2.0 Reference Tool export
+GV.SC-10,GV.SC-10: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement,SR-06,NIST CSF 2.0 Reference Tool export
+ID.AM-01,ID.AM-01: Inventories of hardware managed by the organization are maintained,CM-08,NIST CSF 2.0 Reference Tool export
+ID.AM-01,ID.AM-01: Inventories of hardware managed by the organization are maintained,PM-05,NIST CSF 2.0 Reference Tool export
+ID.AM-02,"ID.AM-02: Inventories of software, services, and systems managed by the organization are maintained",AC-20,NIST CSF 2.0 Reference Tool export
+ID.AM-02,"ID.AM-02: Inventories of software, services, and systems managed by the organization are maintained",CM-08,NIST CSF 2.0 Reference Tool export
+ID.AM-02,"ID.AM-02: Inventories of software, services, and systems managed by the organization are maintained",PM-05,NIST CSF 2.0 Reference Tool export
+ID.AM-02,"ID.AM-02: Inventories of software, services, and systems managed by the organization are maintained",SA-05,NIST CSF 2.0 Reference Tool export
+ID.AM-02,"ID.AM-02: Inventories of software, services, and systems managed by the organization are maintained",SA-09,NIST CSF 2.0 Reference Tool export
+ID.AM-03,ID.AM-03: Representations of the organization's authorized network communication and internal and external network data flows are maintained,AC-04,NIST CSF 2.0 Reference Tool export
+ID.AM-03,ID.AM-03: Representations of the organization's authorized network communication and internal and external network data flows are maintained,CA-03,NIST CSF 2.0 Reference Tool export
+ID.AM-03,ID.AM-03: Representations of the organization's authorized network communication and internal and external network data flows are maintained,CA-09,NIST CSF 2.0 Reference Tool export
+ID.AM-03,ID.AM-03: Representations of the organization's authorized network communication and internal and external network data flows are maintained,PL-02,NIST CSF 2.0 Reference Tool export
+ID.AM-03,ID.AM-03: Representations of the organization's authorized network communication and internal and external network data flows are maintained,PL-08,NIST CSF 2.0 Reference Tool export
+ID.AM-03,ID.AM-03: Representations of the organization's authorized network communication and internal and external network data flows are maintained,PM-07,NIST CSF 2.0 Reference Tool export
+ID.AM-04,ID.AM-04: Inventories of services provided by suppliers are maintained,AC-20,NIST CSF 2.0 Reference Tool export
+ID.AM-04,ID.AM-04: Inventories of services provided by suppliers are maintained,SA-09,NIST CSF 2.0 Reference Tool export
+ID.AM-04,ID.AM-04: Inventories of services provided by suppliers are maintained,SR-02,NIST CSF 2.0 Reference Tool export
+ID.AM-05,"ID.AM-05: Assets are prioritized based on classification, criticality, resources, and impact on the mission",RA-03,NIST CSF 2.0 Reference Tool export
+ID.AM-05,"ID.AM-05: Assets are prioritized based on classification, criticality, resources, and impact on the mission",RA-09,NIST CSF 2.0 Reference Tool export
+ID.AM-05,"ID.AM-05: Assets are prioritized based on classification, criticality, resources, and impact on the mission",RA-02,NIST CSF 2.0 Reference Tool export
+ID.AM-07,ID.AM-07: Inventories of data and corresponding metadata for designated data types are maintained,CM-12,NIST CSF 2.0 Reference Tool export
+ID.AM-07,ID.AM-07: Inventories of data and corresponding metadata for designated data types are maintained,CM-13,NIST CSF 2.0 Reference Tool export
+ID.AM-07,ID.AM-07: Inventories of data and corresponding metadata for designated data types are maintained,SI-12,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",CM-09,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",CM-13,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",MA-02,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",MA-06,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",PL-02,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",PM-22,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",PM-23,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",SA-03,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",SA-04,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",SA-08,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",SA-22,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",SI-12,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",SI-18,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",SR-05,NIST CSF 2.0 Reference Tool export
+ID.AM-08,"ID.AM-08: Systems, hardware, software, services, and data are managed throughout their life cycles",SR-12,NIST CSF 2.0 Reference Tool export
+ID.RA-01,"ID.RA-01: Vulnerabilities in assets are identified, validated, and recorded",CA-02,NIST CSF 2.0 Reference Tool export
+ID.RA-01,"ID.RA-01: Vulnerabilities in assets are identified, validated, and recorded",CA-07,NIST CSF 2.0 Reference Tool export
+ID.RA-01,"ID.RA-01: Vulnerabilities in assets are identified, validated, and recorded",CA-08,NIST CSF 2.0 Reference Tool export
+ID.RA-01,"ID.RA-01: Vulnerabilities in assets are identified, validated, and recorded",RA-03,NIST CSF 2.0 Reference Tool export
+ID.RA-01,"ID.RA-01: Vulnerabilities in assets are identified, validated, and recorded",RA-05,NIST CSF 2.0 Reference Tool export
+ID.RA-01,"ID.RA-01: Vulnerabilities in assets are identified, validated, and recorded",SA-11(02),NIST CSF 2.0 Reference Tool export
+ID.RA-01,"ID.RA-01: Vulnerabilities in assets are identified, validated, and recorded",SA-15(07),NIST CSF 2.0 Reference Tool export
+ID.RA-01,"ID.RA-01: Vulnerabilities in assets are identified, validated, and recorded",SA-15(08),NIST CSF 2.0 Reference Tool export
+ID.RA-01,"ID.RA-01: Vulnerabilities in assets are identified, validated, and recorded",SI-04,NIST CSF 2.0 Reference Tool export
+ID.RA-01,"ID.RA-01: Vulnerabilities in assets are identified, validated, and recorded",SI-05,NIST CSF 2.0 Reference Tool export
+ID.RA-02,ID.RA-02: Cyber threat intelligence is received from information sharing forums and sources,SI-05,NIST CSF 2.0 Reference Tool export
+ID.RA-02,ID.RA-02: Cyber threat intelligence is received from information sharing forums and sources,PM-15,NIST CSF 2.0 Reference Tool export
+ID.RA-02,ID.RA-02: Cyber threat intelligence is received from information sharing forums and sources,PM-16,NIST CSF 2.0 Reference Tool export
+ID.RA-03,ID.RA-03: Internal and external threats to the organization are identified and recorded,PM-12,NIST CSF 2.0 Reference Tool export
+ID.RA-03,ID.RA-03: Internal and external threats to the organization are identified and recorded,PM-16,NIST CSF 2.0 Reference Tool export
+ID.RA-03,ID.RA-03: Internal and external threats to the organization are identified and recorded,RA-03,NIST CSF 2.0 Reference Tool export
+ID.RA-03,ID.RA-03: Internal and external threats to the organization are identified and recorded,SI-05,NIST CSF 2.0 Reference Tool export
+ID.RA-04,ID.RA-04: Potential impacts and likelihoods of threats exploiting vulnerabilities are identified and recorded,PM-09,NIST CSF 2.0 Reference Tool export
+ID.RA-04,ID.RA-04: Potential impacts and likelihoods of threats exploiting vulnerabilities are identified and recorded,PM-11,NIST CSF 2.0 Reference Tool export
+ID.RA-04,ID.RA-04: Potential impacts and likelihoods of threats exploiting vulnerabilities are identified and recorded,RA-02,NIST CSF 2.0 Reference Tool export
+ID.RA-04,ID.RA-04: Potential impacts and likelihoods of threats exploiting vulnerabilities are identified and recorded,RA-03,NIST CSF 2.0 Reference Tool export
+ID.RA-04,ID.RA-04: Potential impacts and likelihoods of threats exploiting vulnerabilities are identified and recorded,RA-08,NIST CSF 2.0 Reference Tool export
+ID.RA-04,ID.RA-04: Potential impacts and likelihoods of threats exploiting vulnerabilities are identified and recorded,RA-09,NIST CSF 2.0 Reference Tool export
+ID.RA-05,"ID.RA-05: Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response prioritization",PM-16,NIST CSF 2.0 Reference Tool export
+ID.RA-05,"ID.RA-05: Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response prioritization",RA-02,NIST CSF 2.0 Reference Tool export
+ID.RA-05,"ID.RA-05: Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response prioritization",RA-03,NIST CSF 2.0 Reference Tool export
+ID.RA-05,"ID.RA-05: Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response prioritization",RA-07,NIST CSF 2.0 Reference Tool export
+ID.RA-06,"ID.RA-06: Risk responses are chosen, prioritized, planned, tracked, and communicated",PM-09,NIST CSF 2.0 Reference Tool export
+ID.RA-06,"ID.RA-06: Risk responses are chosen, prioritized, planned, tracked, and communicated",PM-18,NIST CSF 2.0 Reference Tool export
+ID.RA-06,"ID.RA-06: Risk responses are chosen, prioritized, planned, tracked, and communicated",PM-30,NIST CSF 2.0 Reference Tool export
+ID.RA-06,"ID.RA-06: Risk responses are chosen, prioritized, planned, tracked, and communicated",RA-07,NIST CSF 2.0 Reference Tool export
+ID.RA-07,"ID.RA-07: Changes and exceptions are managed, assessed for risk impact, recorded, and tracked",CA-07,NIST CSF 2.0 Reference Tool export
+ID.RA-07,"ID.RA-07: Changes and exceptions are managed, assessed for risk impact, recorded, and tracked",CM-03,NIST CSF 2.0 Reference Tool export
+ID.RA-07,"ID.RA-07: Changes and exceptions are managed, assessed for risk impact, recorded, and tracked",CM-04,NIST CSF 2.0 Reference Tool export
+ID.RA-08,"ID.RA-08: Processes for receiving, analyzing, and responding to vulnerability disclosures are established",RA-05,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SA-04,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SA-05,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SA-10,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SA-11,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SA-15,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SA-17,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SI-07,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SR-05,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SR-06,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SR-10,NIST CSF 2.0 Reference Tool export
+ID.RA-09,ID.RA-09: The authenticity and integrity of hardware and software are assessed prior to acquisition and use,SR-11,NIST CSF 2.0 Reference Tool export
+ID.RA-10,ID.RA-10: Critical suppliers are assessed prior to acquisition,SR-06,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,AC-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,AT-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,AU-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,CA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,CM-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,CP-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,IA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,IR-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,MA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,MP-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,PE-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,PL-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,PM-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,PS-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,PT-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,RA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,SA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,SC-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,SI-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,SR-01,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,CA-02,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,CA-05,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,CA-07,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,CA-08,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,CP-02,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,IR-04,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,IR-08,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,PL-02,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,RA-03,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,RA-05,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,RA-07,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,SA-08,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,SA-11,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,SA-17(06),NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,SI-02,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,SI-04,NIST CSF 2.0 Reference Tool export
+ID.IM-01,ID.IM-01: Improvements are identified from evaluations,SR-05,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",AC-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",AT-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",AU-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",CA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",CM-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",CP-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",IA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",IR-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",MA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",MP-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",PE-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",PL-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",PM-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",PS-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",PT-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",RA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",SA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",SC-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",SI-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",SR-01,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",CA-02,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",CA-05,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",CA-07,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",CA-08,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",CP-02,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",CP-04,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",IR-03,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",IR-04,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",IR-08,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",PL-02,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",PM-04,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",PM-31,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",RA-03,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",RA-05,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",RA-07,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",SA-08,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",SA-11,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",SI-02,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",SI-04,NIST CSF 2.0 Reference Tool export
+ID.IM-02,"ID.IM-02: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",SR-05,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",AC-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",AT-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",AU-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",CA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",CM-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",CP-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",IA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",IR-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",MA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",MP-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",PE-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",PL-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",PM-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",PS-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",PT-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",RA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",SA-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",SC-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",SI-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",SR-01,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",CA-02,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",CA-05,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",CA-07,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",CA-08,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",CP-02,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",IR-04,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",IR-08,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",PL-02,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",PM-04,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",PM-31,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",RA-03,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",RA-05,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",RA-07,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",SA-04,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",SA-08,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",SA-11,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",SI-02,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",SI-04,NIST CSF 2.0 Reference Tool export
+ID.IM-03,"ID.IM-03: Improvements are identified from execution of operational processes, procedures, and activities",SR-05,NIST CSF 2.0 Reference Tool export
+ID.IM-04,"ID.IM-04: Incident response plans and other cybersecurity plans that affect operations are established, communicated, maintained, and improved",CP-02,NIST CSF 2.0 Reference Tool export
+ID.IM-04,"ID.IM-04: Incident response plans and other cybersecurity plans that affect operations are established, communicated, maintained, and improved",IR-08,NIST CSF 2.0 Reference Tool export
+ID.IM-04,"ID.IM-04: Incident response plans and other cybersecurity plans that affect operations are established, communicated, maintained, and improved",PL-02,NIST CSF 2.0 Reference Tool export
+ID.IM-04,"ID.IM-04: Incident response plans and other cybersecurity plans that affect operations are established, communicated, maintained, and improved",SR-02,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",AC-01,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",AC-02,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",AC-14,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-01,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-02,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-03,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-04,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-05,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-06,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-07,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-08,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-09,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-10,NIST CSF 2.0 Reference Tool export
+PR.AA-01,"PR.AA-01: Identities and credentials for authorized users, services, and hardware are managed by the organization",IA-11,NIST CSF 2.0 Reference Tool export
+PR.AA-02,PR.AA-02: Identities are proofed and bound to credentials based on the context of interactions,IA-12,NIST CSF 2.0 Reference Tool export
+PR.AA-03,"PR.AA-03: Users, services, and hardware are authenticated",AC-07,NIST CSF 2.0 Reference Tool export
+PR.AA-03,"PR.AA-03: Users, services, and hardware are authenticated",AC-12,NIST CSF 2.0 Reference Tool export
+PR.AA-03,"PR.AA-03: Users, services, and hardware are authenticated",IA-02,NIST CSF 2.0 Reference Tool export
+PR.AA-03,"PR.AA-03: Users, services, and hardware are authenticated",IA-03,NIST CSF 2.0 Reference Tool export
+PR.AA-03,"PR.AA-03: Users, services, and hardware are authenticated",IA-05,NIST CSF 2.0 Reference Tool export
+PR.AA-03,"PR.AA-03: Users, services, and hardware are authenticated",IA-07,NIST CSF 2.0 Reference Tool export
+PR.AA-03,"PR.AA-03: Users, services, and hardware are authenticated",IA-08,NIST CSF 2.0 Reference Tool export
+PR.AA-03,"PR.AA-03: Users, services, and hardware are authenticated",IA-09,NIST CSF 2.0 Reference Tool export
+PR.AA-03,"PR.AA-03: Users, services, and hardware are authenticated",IA-10,NIST CSF 2.0 Reference Tool export
+PR.AA-03,"PR.AA-03: Users, services, and hardware are authenticated",IA-11,NIST CSF 2.0 Reference Tool export
+PR.AA-04,"PR.AA-04: Identity assertions are protected, conveyed, and verified",IA-13,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-01,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-02,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-03,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-05,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-06,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-10,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-16,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-17,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-18,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-19,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",AC-24,NIST CSF 2.0 Reference Tool export
+PR.AA-05,"PR.AA-05: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",IA-13,NIST CSF 2.0 Reference Tool export
+PR.AA-06,"PR.AA-06: Physical access to assets is managed, monitored, and enforced commensurate with risk",PE-02,NIST CSF 2.0 Reference Tool export
+PR.AA-06,"PR.AA-06: Physical access to assets is managed, monitored, and enforced commensurate with risk",PE-03,NIST CSF 2.0 Reference Tool export
+PR.AA-06,"PR.AA-06: Physical access to assets is managed, monitored, and enforced commensurate with risk",PE-04,NIST CSF 2.0 Reference Tool export
+PR.AA-06,"PR.AA-06: Physical access to assets is managed, monitored, and enforced commensurate with risk",PE-05,NIST CSF 2.0 Reference Tool export
+PR.AA-06,"PR.AA-06: Physical access to assets is managed, monitored, and enforced commensurate with risk",PE-06,NIST CSF 2.0 Reference Tool export
+PR.AA-06,"PR.AA-06: Physical access to assets is managed, monitored, and enforced commensurate with risk",PE-08,NIST CSF 2.0 Reference Tool export
+PR.AA-06,"PR.AA-06: Physical access to assets is managed, monitored, and enforced commensurate with risk",PE-18,NIST CSF 2.0 Reference Tool export
+PR.AA-06,"PR.AA-06: Physical access to assets is managed, monitored, and enforced commensurate with risk",PE-19,NIST CSF 2.0 Reference Tool export
+PR.AA-06,"PR.AA-06: Physical access to assets is managed, monitored, and enforced commensurate with risk",PE-20,NIST CSF 2.0 Reference Tool export
+PR.AT-01,PR.AT-01: Personnel are provided with awareness and training so that they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind,AT-02,NIST CSF 2.0 Reference Tool export
+PR.AT-01,PR.AT-01: Personnel are provided with awareness and training so that they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind,AT-03,NIST CSF 2.0 Reference Tool export
+PR.AT-02,PR.AT-02: Individuals in specialized roles are provided with awareness and training so that they possess the knowledge and skills to perform relevant tasks with cybersecurity risks in mind,AT-03,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",CA-03,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",CP-09,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",MP-08,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SC-04,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SC-07,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SC-12,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SC-13,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SC-28,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SC-32,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SC-39,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SC-43,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SI-03,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SI-04,NIST CSF 2.0 Reference Tool export
+PR.DS-01,"PR.DS-01: The confidentiality, integrity, and availability of data-at-rest are protected",SI-07,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",AU-16,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",CA-03,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SC-04,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SC-07,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SC-08,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SC-11,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SC-12,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SC-13,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SC-16,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SC-40,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SC-43,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SI-03,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SI-04,NIST CSF 2.0 Reference Tool export
+PR.DS-02,"PR.DS-02: The confidentiality, integrity, and availability of data-in-transit are protected",SI-07,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",AC-02,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",AC-03,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",AC-04,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",AU-09,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",AU-13,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",CA-03,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",CP-09,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SA-08,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SC-04,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SC-07,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SC-11,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SC-13,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SC-24,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SC-32,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SC-39,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SC-40,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SC-43,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SI-03,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SI-04,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SI-07,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SI-10,NIST CSF 2.0 Reference Tool export
+PR.DS-10,"PR.DS-10: The confidentiality, integrity, and availability of data-in-use are protected",SI-16,NIST CSF 2.0 Reference Tool export
+PR.DS-11,"PR.DS-11: Backups of data are created, protected, maintained, and tested",CP-06,NIST CSF 2.0 Reference Tool export
+PR.DS-11,"PR.DS-11: Backups of data are created, protected, maintained, and tested",CP-09,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-01,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-02,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-03,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-04,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-05,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-06,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-07,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-08,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-09,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-10,NIST CSF 2.0 Reference Tool export
+PR.PS-01,PR.PS-01: Configuration management practices are established and applied,CM-11,NIST CSF 2.0 Reference Tool export
+PR.PS-02,"PR.PS-02: Software is maintained, replaced, and removed commensurate with risk",CM-11,NIST CSF 2.0 Reference Tool export
+PR.PS-02,"PR.PS-02: Software is maintained, replaced, and removed commensurate with risk",MA-03(06),NIST CSF 2.0 Reference Tool export
+PR.PS-02,"PR.PS-02: Software is maintained, replaced, and removed commensurate with risk",SA-10(01),NIST CSF 2.0 Reference Tool export
+PR.PS-02,"PR.PS-02: Software is maintained, replaced, and removed commensurate with risk",SI-02,NIST CSF 2.0 Reference Tool export
+PR.PS-02,"PR.PS-02: Software is maintained, replaced, and removed commensurate with risk",SI-07,NIST CSF 2.0 Reference Tool export
+PR.PS-03,"PR.PS-03: Hardware is maintained, replaced, and removed commensurate with risk",CM-07(09),NIST CSF 2.0 Reference Tool export
+PR.PS-03,"PR.PS-03: Hardware is maintained, replaced, and removed commensurate with risk",SA-10(03),NIST CSF 2.0 Reference Tool export
+PR.PS-03,"PR.PS-03: Hardware is maintained, replaced, and removed commensurate with risk",SC-03(01),NIST CSF 2.0 Reference Tool export
+PR.PS-03,"PR.PS-03: Hardware is maintained, replaced, and removed commensurate with risk",SC-39(01),NIST CSF 2.0 Reference Tool export
+PR.PS-03,"PR.PS-03: Hardware is maintained, replaced, and removed commensurate with risk",SC-49,NIST CSF 2.0 Reference Tool export
+PR.PS-03,"PR.PS-03: Hardware is maintained, replaced, and removed commensurate with risk",SC-51,NIST CSF 2.0 Reference Tool export
+PR.PS-04,PR.PS-04: Log records are generated and made available for continuous monitoring,AU-02,NIST CSF 2.0 Reference Tool export
+PR.PS-04,PR.PS-04: Log records are generated and made available for continuous monitoring,AU-03,NIST CSF 2.0 Reference Tool export
+PR.PS-04,PR.PS-04: Log records are generated and made available for continuous monitoring,AU-06,NIST CSF 2.0 Reference Tool export
+PR.PS-04,PR.PS-04: Log records are generated and made available for continuous monitoring,AU-07,NIST CSF 2.0 Reference Tool export
+PR.PS-04,PR.PS-04: Log records are generated and made available for continuous monitoring,AU-11,NIST CSF 2.0 Reference Tool export
+PR.PS-04,PR.PS-04: Log records are generated and made available for continuous monitoring,AU-12,NIST CSF 2.0 Reference Tool export
+PR.PS-04,PR.PS-04: Log records are generated and made available for continuous monitoring,SA-15(13),NIST CSF 2.0 Reference Tool export
+PR.PS-05,PR.PS-05: Installation and execution of unauthorized software are prevented,CM-07(02),NIST CSF 2.0 Reference Tool export
+PR.PS-05,PR.PS-05: Installation and execution of unauthorized software are prevented,CM-07(04),NIST CSF 2.0 Reference Tool export
+PR.PS-05,PR.PS-05: Installation and execution of unauthorized software are prevented,CM-07(05),NIST CSF 2.0 Reference Tool export
+PR.PS-05,PR.PS-05: Installation and execution of unauthorized software are prevented,SC-34,NIST CSF 2.0 Reference Tool export
+PR.PS-06,"PR.PS-06: Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",SA-03,NIST CSF 2.0 Reference Tool export
+PR.PS-06,"PR.PS-06: Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",SA-08,NIST CSF 2.0 Reference Tool export
+PR.PS-06,"PR.PS-06: Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",SA-10,NIST CSF 2.0 Reference Tool export
+PR.PS-06,"PR.PS-06: Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",SA-11,NIST CSF 2.0 Reference Tool export
+PR.PS-06,"PR.PS-06: Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",SA-15,NIST CSF 2.0 Reference Tool export
+PR.PS-06,"PR.PS-06: Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",SA-15(13),NIST CSF 2.0 Reference Tool export
+PR.PS-06,"PR.PS-06: Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",SA-17,NIST CSF 2.0 Reference Tool export
+PR.PS-06,"PR.PS-06: Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",SA-24,NIST CSF 2.0 Reference Tool export
+PR.IR-01,PR.IR-01: Networks and environments are protected from unauthorized logical access and usage,AC-03,NIST CSF 2.0 Reference Tool export
+PR.IR-01,PR.IR-01: Networks and environments are protected from unauthorized logical access and usage,AC-04,NIST CSF 2.0 Reference Tool export
+PR.IR-01,PR.IR-01: Networks and environments are protected from unauthorized logical access and usage,SC-04,NIST CSF 2.0 Reference Tool export
+PR.IR-01,PR.IR-01: Networks and environments are protected from unauthorized logical access and usage,SC-05,NIST CSF 2.0 Reference Tool export
+PR.IR-01,PR.IR-01: Networks and environments are protected from unauthorized logical access and usage,SC-07,NIST CSF 2.0 Reference Tool export
+PR.IR-02,PR.IR-02: The organization's technology assets are protected from environmental threats,CP-02,NIST CSF 2.0 Reference Tool export
+PR.IR-02,PR.IR-02: The organization's technology assets are protected from environmental threats,PE-09,NIST CSF 2.0 Reference Tool export
+PR.IR-02,PR.IR-02: The organization's technology assets are protected from environmental threats,PE-10,NIST CSF 2.0 Reference Tool export
+PR.IR-02,PR.IR-02: The organization's technology assets are protected from environmental threats,PE-11,NIST CSF 2.0 Reference Tool export
+PR.IR-02,PR.IR-02: The organization's technology assets are protected from environmental threats,PE-12,NIST CSF 2.0 Reference Tool export
+PR.IR-02,PR.IR-02: The organization's technology assets are protected from environmental threats,PE-13,NIST CSF 2.0 Reference Tool export
+PR.IR-02,PR.IR-02: The organization's technology assets are protected from environmental threats,PE-14,NIST CSF 2.0 Reference Tool export
+PR.IR-02,PR.IR-02: The organization's technology assets are protected from environmental threats,PE-15,NIST CSF 2.0 Reference Tool export
+PR.IR-02,PR.IR-02: The organization's technology assets are protected from environmental threats,PE-18,NIST CSF 2.0 Reference Tool export
+PR.IR-02,PR.IR-02: The organization's technology assets are protected from environmental threats,PE-23,NIST CSF 2.0 Reference Tool export
+PR.IR-03,PR.IR-03: Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,CP,NIST CSF 2.0 Reference Tool export
+PR.IR-03,PR.IR-03: Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,IR,NIST CSF 2.0 Reference Tool export
+PR.IR-03,PR.IR-03: Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,SA-08,NIST CSF 2.0 Reference Tool export
+PR.IR-03,PR.IR-03: Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,SA-24,NIST CSF 2.0 Reference Tool export
+PR.IR-03,PR.IR-03: Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,SC-06,NIST CSF 2.0 Reference Tool export
+PR.IR-03,PR.IR-03: Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,SC-24,NIST CSF 2.0 Reference Tool export
+PR.IR-03,PR.IR-03: Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,SC-36,NIST CSF 2.0 Reference Tool export
+PR.IR-03,PR.IR-03: Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,SC-39,NIST CSF 2.0 Reference Tool export
+PR.IR-03,PR.IR-03: Mechanisms are implemented to achieve resilience requirements in normal and adverse situations,SI-13,NIST CSF 2.0 Reference Tool export
+PR.IR-04,PR.IR-04: Adequate resource capacity to ensure availability is maintained,CP-06,NIST CSF 2.0 Reference Tool export
+PR.IR-04,PR.IR-04: Adequate resource capacity to ensure availability is maintained,CP-07,NIST CSF 2.0 Reference Tool export
+PR.IR-04,PR.IR-04: Adequate resource capacity to ensure availability is maintained,CP-08,NIST CSF 2.0 Reference Tool export
+PR.IR-04,PR.IR-04: Adequate resource capacity to ensure availability is maintained,PM-03,NIST CSF 2.0 Reference Tool export
+PR.IR-04,PR.IR-04: Adequate resource capacity to ensure availability is maintained,PM-09,NIST CSF 2.0 Reference Tool export
+DE.CM-01,DE.CM-01: Networks and network services are monitored to find potentially adverse events,AC-02,NIST CSF 2.0 Reference Tool export
+DE.CM-01,DE.CM-01: Networks and network services are monitored to find potentially adverse events,AU-12,NIST CSF 2.0 Reference Tool export
+DE.CM-01,DE.CM-01: Networks and network services are monitored to find potentially adverse events,CA-07,NIST CSF 2.0 Reference Tool export
+DE.CM-01,DE.CM-01: Networks and network services are monitored to find potentially adverse events,CM-03,NIST CSF 2.0 Reference Tool export
+DE.CM-01,DE.CM-01: Networks and network services are monitored to find potentially adverse events,SC-05,NIST CSF 2.0 Reference Tool export
+DE.CM-01,DE.CM-01: Networks and network services are monitored to find potentially adverse events,SC-07,NIST CSF 2.0 Reference Tool export
+DE.CM-01,DE.CM-01: Networks and network services are monitored to find potentially adverse events,SI-04,NIST CSF 2.0 Reference Tool export
+DE.CM-02,DE.CM-02: The physical environment is monitored to find potentially adverse events,CA-07,NIST CSF 2.0 Reference Tool export
+DE.CM-02,DE.CM-02: The physical environment is monitored to find potentially adverse events,PE-03,NIST CSF 2.0 Reference Tool export
+DE.CM-02,DE.CM-02: The physical environment is monitored to find potentially adverse events,PE-06,NIST CSF 2.0 Reference Tool export
+DE.CM-02,DE.CM-02: The physical environment is monitored to find potentially adverse events,PE-20,NIST CSF 2.0 Reference Tool export
+DE.CM-03,DE.CM-03: Personnel activity and technology usage are monitored to find potentially adverse events,AC-02,NIST CSF 2.0 Reference Tool export
+DE.CM-03,DE.CM-03: Personnel activity and technology usage are monitored to find potentially adverse events,AU-12,NIST CSF 2.0 Reference Tool export
+DE.CM-03,DE.CM-03: Personnel activity and technology usage are monitored to find potentially adverse events,AU-13,NIST CSF 2.0 Reference Tool export
+DE.CM-03,DE.CM-03: Personnel activity and technology usage are monitored to find potentially adverse events,CA-07,NIST CSF 2.0 Reference Tool export
+DE.CM-03,DE.CM-03: Personnel activity and technology usage are monitored to find potentially adverse events,CM-10,NIST CSF 2.0 Reference Tool export
+DE.CM-03,DE.CM-03: Personnel activity and technology usage are monitored to find potentially adverse events,CM-11,NIST CSF 2.0 Reference Tool export
+DE.CM-06,DE.CM-06: External service provider activities and services are monitored to find potentially adverse events,CA-07,NIST CSF 2.0 Reference Tool export
+DE.CM-06,DE.CM-06: External service provider activities and services are monitored to find potentially adverse events,PS-07,NIST CSF 2.0 Reference Tool export
+DE.CM-06,DE.CM-06: External service provider activities and services are monitored to find potentially adverse events,SA-04,NIST CSF 2.0 Reference Tool export
+DE.CM-06,DE.CM-06: External service provider activities and services are monitored to find potentially adverse events,SA-09,NIST CSF 2.0 Reference Tool export
+DE.CM-06,DE.CM-06: External service provider activities and services are monitored to find potentially adverse events,SI-04,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",AC-04,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",AC-09,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",AU-12,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",CA-07,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",CM-03,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",CM-06,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",CM-10,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",CM-11,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",SC-34,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",SC-35,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",SI-04,NIST CSF 2.0 Reference Tool export
+DE.CM-09,"DE.CM-09: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",SI-07,NIST CSF 2.0 Reference Tool export
+DE.AE-02,DE.AE-02: Potentially adverse events are analyzed to better understand associated activities,AU-06,NIST CSF 2.0 Reference Tool export
+DE.AE-02,DE.AE-02: Potentially adverse events are analyzed to better understand associated activities,CA-07,NIST CSF 2.0 Reference Tool export
+DE.AE-02,DE.AE-02: Potentially adverse events are analyzed to better understand associated activities,IR-04,NIST CSF 2.0 Reference Tool export
+DE.AE-02,DE.AE-02: Potentially adverse events are analyzed to better understand associated activities,SI-04,NIST CSF 2.0 Reference Tool export
+DE.AE-03,DE.AE-03: Information is correlated from multiple sources,AU-06,NIST CSF 2.0 Reference Tool export
+DE.AE-03,DE.AE-03: Information is correlated from multiple sources,CA-07,NIST CSF 2.0 Reference Tool export
+DE.AE-03,DE.AE-03: Information is correlated from multiple sources,PM-16,NIST CSF 2.0 Reference Tool export
+DE.AE-03,DE.AE-03: Information is correlated from multiple sources,IR-04,NIST CSF 2.0 Reference Tool export
+DE.AE-03,DE.AE-03: Information is correlated from multiple sources,IR-05,NIST CSF 2.0 Reference Tool export
+DE.AE-03,DE.AE-03: Information is correlated from multiple sources,IR-08,NIST CSF 2.0 Reference Tool export
+DE.AE-03,DE.AE-03: Information is correlated from multiple sources,SI-04,NIST CSF 2.0 Reference Tool export
+DE.AE-04,DE.AE-04: The estimated impact and scope of adverse events are understood,PM-09,NIST CSF 2.0 Reference Tool export
+DE.AE-04,DE.AE-04: The estimated impact and scope of adverse events are understood,PM-11,NIST CSF 2.0 Reference Tool export
+DE.AE-04,DE.AE-04: The estimated impact and scope of adverse events are understood,PM-18,NIST CSF 2.0 Reference Tool export
+DE.AE-04,DE.AE-04: The estimated impact and scope of adverse events are understood,PM-28,NIST CSF 2.0 Reference Tool export
+DE.AE-04,DE.AE-04: The estimated impact and scope of adverse events are understood,PM-30,NIST CSF 2.0 Reference Tool export
+DE.AE-06,DE.AE-06: Information on adverse events is provided to authorized staff and tools,IR-04,NIST CSF 2.0 Reference Tool export
+DE.AE-06,DE.AE-06: Information on adverse events is provided to authorized staff and tools,PM-15,NIST CSF 2.0 Reference Tool export
+DE.AE-06,DE.AE-06: Information on adverse events is provided to authorized staff and tools,PM-16,NIST CSF 2.0 Reference Tool export
+DE.AE-06,DE.AE-06: Information on adverse events is provided to authorized staff and tools,RA-04,NIST CSF 2.0 Reference Tool export
+DE.AE-06,DE.AE-06: Information on adverse events is provided to authorized staff and tools,RA-10,NIST CSF 2.0 Reference Tool export
+DE.AE-07,DE.AE-07: Cyber threat intelligence and other contextual information are integrated into the analysis,PM-16,NIST CSF 2.0 Reference Tool export
+DE.AE-07,DE.AE-07: Cyber threat intelligence and other contextual information are integrated into the analysis,RA-03,NIST CSF 2.0 Reference Tool export
+DE.AE-07,DE.AE-07: Cyber threat intelligence and other contextual information are integrated into the analysis,RA-10,NIST CSF 2.0 Reference Tool export
+DE.AE-08,DE.AE-08: Incidents are declared when adverse events meet the defined incident criteria,IR-04,NIST CSF 2.0 Reference Tool export
+DE.AE-08,DE.AE-08: Incidents are declared when adverse events meet the defined incident criteria,IR-08,NIST CSF 2.0 Reference Tool export
+RS.MA-01,RS.MA-01: The incident response plan is executed in coordination with relevant third parties once an incident is declared,IR-06,NIST CSF 2.0 Reference Tool export
+RS.MA-01,RS.MA-01: The incident response plan is executed in coordination with relevant third parties once an incident is declared,IR-07,NIST CSF 2.0 Reference Tool export
+RS.MA-01,RS.MA-01: The incident response plan is executed in coordination with relevant third parties once an incident is declared,IR-08,NIST CSF 2.0 Reference Tool export
+RS.MA-01,RS.MA-01: The incident response plan is executed in coordination with relevant third parties once an incident is declared,SR-03,NIST CSF 2.0 Reference Tool export
+RS.MA-01,RS.MA-01: The incident response plan is executed in coordination with relevant third parties once an incident is declared,SR-08,NIST CSF 2.0 Reference Tool export
+RS.MA-02,RS.MA-02: Incident reports are triaged and validated,IR-04,NIST CSF 2.0 Reference Tool export
+RS.MA-02,RS.MA-02: Incident reports are triaged and validated,IR-05,NIST CSF 2.0 Reference Tool export
+RS.MA-02,RS.MA-02: Incident reports are triaged and validated,IR-06,NIST CSF 2.0 Reference Tool export
+RS.MA-03,RS.MA-03: Incidents are categorized and prioritized,IR-04,NIST CSF 2.0 Reference Tool export
+RS.MA-03,RS.MA-03: Incidents are categorized and prioritized,IR-05,NIST CSF 2.0 Reference Tool export
+RS.MA-03,RS.MA-03: Incidents are categorized and prioritized,IR-06,NIST CSF 2.0 Reference Tool export
+RS.MA-04,RS.MA-04: Incidents are escalated or elevated as needed,IR-04,NIST CSF 2.0 Reference Tool export
+RS.MA-04,RS.MA-04: Incidents are escalated or elevated as needed,IR-05,NIST CSF 2.0 Reference Tool export
+RS.MA-04,RS.MA-04: Incidents are escalated or elevated as needed,IR-06,NIST CSF 2.0 Reference Tool export
+RS.MA-04,RS.MA-04: Incidents are escalated or elevated as needed,IR-07,NIST CSF 2.0 Reference Tool export
+RS.MA-05,RS.MA-05: The criteria for initiating incident recovery are applied,IR-04,NIST CSF 2.0 Reference Tool export
+RS.MA-05,RS.MA-05: The criteria for initiating incident recovery are applied,IR-08,NIST CSF 2.0 Reference Tool export
+RS.AN-03,RS.AN-03: Analysis is performed to establish what has taken place during an incident and the root cause of the incident,AU-07,NIST CSF 2.0 Reference Tool export
+RS.AN-03,RS.AN-03: Analysis is performed to establish what has taken place during an incident and the root cause of the incident,IR-04,NIST CSF 2.0 Reference Tool export
+RS.AN-03,RS.AN-03: Analysis is performed to establish what has taken place during an incident and the root cause of the incident,SI-02(07),NIST CSF 2.0 Reference Tool export
+RS.AN-06,"RS.AN-06: Actions performed during an investigation are recorded, and the records' integrity and provenance are preserved",AU-07,NIST CSF 2.0 Reference Tool export
+RS.AN-06,"RS.AN-06: Actions performed during an investigation are recorded, and the records' integrity and provenance are preserved",IR-04,NIST CSF 2.0 Reference Tool export
+RS.AN-06,"RS.AN-06: Actions performed during an investigation are recorded, and the records' integrity and provenance are preserved",IR-06,NIST CSF 2.0 Reference Tool export
+RS.AN-07,"RS.AN-07: Incident data and metadata are collected, and their integrity and provenance are preserved",AU-07,NIST CSF 2.0 Reference Tool export
+RS.AN-07,"RS.AN-07: Incident data and metadata are collected, and their integrity and provenance are preserved",IR-04,NIST CSF 2.0 Reference Tool export
+RS.AN-07,"RS.AN-07: Incident data and metadata are collected, and their integrity and provenance are preserved",IR-06,NIST CSF 2.0 Reference Tool export
+RS.AN-08,RS.AN-08: An incident's magnitude is estimated and validated,IR-04,NIST CSF 2.0 Reference Tool export
+RS.AN-08,RS.AN-08: An incident's magnitude is estimated and validated,IR-08,NIST CSF 2.0 Reference Tool export
+RS.AN-08,RS.AN-08: An incident's magnitude is estimated and validated,RA-03,NIST CSF 2.0 Reference Tool export
+RS.AN-08,RS.AN-08: An incident's magnitude is estimated and validated,RA-07,NIST CSF 2.0 Reference Tool export
+RS.CO-02,RS.CO-02: Internal and external stakeholders are notified of incidents,IR-04,NIST CSF 2.0 Reference Tool export
+RS.CO-02,RS.CO-02: Internal and external stakeholders are notified of incidents,IR-06,NIST CSF 2.0 Reference Tool export
+RS.CO-02,RS.CO-02: Internal and external stakeholders are notified of incidents,IR-07,NIST CSF 2.0 Reference Tool export
+RS.CO-02,RS.CO-02: Internal and external stakeholders are notified of incidents,SR-03,NIST CSF 2.0 Reference Tool export
+RS.CO-02,RS.CO-02: Internal and external stakeholders are notified of incidents,SR-08,NIST CSF 2.0 Reference Tool export
+RS.CO-03,RS.CO-03: Information is shared with designated internal and external stakeholders,IR-04,NIST CSF 2.0 Reference Tool export
+RS.CO-03,RS.CO-03: Information is shared with designated internal and external stakeholders,IR-06,NIST CSF 2.0 Reference Tool export
+RS.CO-03,RS.CO-03: Information is shared with designated internal and external stakeholders,IR-07,NIST CSF 2.0 Reference Tool export
+RS.CO-03,RS.CO-03: Information is shared with designated internal and external stakeholders,SR-03,NIST CSF 2.0 Reference Tool export
+RS.CO-03,RS.CO-03: Information is shared with designated internal and external stakeholders,SR-08,NIST CSF 2.0 Reference Tool export
+RS.MI-01,RS.MI-01: Incidents are contained,IR-04,NIST CSF 2.0 Reference Tool export
+RS.MI-02,RS.MI-02: Incidents are eradicated,IR-04,NIST CSF 2.0 Reference Tool export
+RC.RP-01,RC.RP-01: The recovery portion of the incident response plan is executed once initiated from the incident response process,CP-10,NIST CSF 2.0 Reference Tool export
+RC.RP-01,RC.RP-01: The recovery portion of the incident response plan is executed once initiated from the incident response process,IR-04,NIST CSF 2.0 Reference Tool export
+RC.RP-01,RC.RP-01: The recovery portion of the incident response plan is executed once initiated from the incident response process,IR-08,NIST CSF 2.0 Reference Tool export
+RC.RP-02,"RC.RP-02: Recovery actions are selected, scoped, prioritized, and performed",CP-10,NIST CSF 2.0 Reference Tool export
+RC.RP-02,"RC.RP-02: Recovery actions are selected, scoped, prioritized, and performed",IR-04,NIST CSF 2.0 Reference Tool export
+RC.RP-02,"RC.RP-02: Recovery actions are selected, scoped, prioritized, and performed",IR-08,NIST CSF 2.0 Reference Tool export
+RC.RP-03,RC.RP-03: The integrity of backups and other restoration assets is verified before using them for restoration,CP-02,NIST CSF 2.0 Reference Tool export
+RC.RP-03,RC.RP-03: The integrity of backups and other restoration assets is verified before using them for restoration,CP-04,NIST CSF 2.0 Reference Tool export
+RC.RP-03,RC.RP-03: The integrity of backups and other restoration assets is verified before using them for restoration,CP-09,NIST CSF 2.0 Reference Tool export
+RC.RP-04,RC.RP-04: Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms,PM-08,NIST CSF 2.0 Reference Tool export
+RC.RP-04,RC.RP-04: Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms,PM-09,NIST CSF 2.0 Reference Tool export
+RC.RP-04,RC.RP-04: Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms,PM-11,NIST CSF 2.0 Reference Tool export
+RC.RP-04,RC.RP-04: Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms,IR-01,NIST CSF 2.0 Reference Tool export
+RC.RP-04,RC.RP-04: Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms,IR-08,NIST CSF 2.0 Reference Tool export
+RC.RP-05,"RC.RP-05: The integrity of restored assets is verified, systems and services are restored, and normal operating status is confirmed",CP-10,NIST CSF 2.0 Reference Tool export
+RC.RP-06,"RC.RP-06: The end of incident recovery is declared based on criteria, and incident-related documentation is completed",IR-04,NIST CSF 2.0 Reference Tool export
+RC.RP-06,"RC.RP-06: The end of incident recovery is declared based on criteria, and incident-related documentation is completed",IR-08,NIST CSF 2.0 Reference Tool export
+RC.CO-03,RC.CO-03: Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders,IR-04,NIST CSF 2.0 Reference Tool export
+RC.CO-03,RC.CO-03: Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders,IR-06,NIST CSF 2.0 Reference Tool export
+RC.CO-03,RC.CO-03: Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders,SR-08,NIST CSF 2.0 Reference Tool export
+RC.CO-04,RC.CO-04: Public updates on incident recovery are shared using approved methods and messaging,CP-02,NIST CSF 2.0 Reference Tool export
+RC.CO-04,RC.CO-04: Public updates on incident recovery are shared using approved methods and messaging,IR-04,NIST CSF 2.0 Reference Tool export

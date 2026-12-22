@@ -1,0 +1,11 @@
+﻿attribute,value,records,percentage
+cvss_version,3.1,430283,82.34
+cvss_version,4.0,90857,17.39
+cvss_version,3.0,1428,0.27
+cvss_version,Missing,1,0.0
+cvss_severity,HIGH,258291,49.43
+cvss_severity,MEDIUM,208524,39.9
+cvss_severity,CRITICAL,39511,7.56
+cvss_severity,LOW,16067,3.07
+cvss_severity,NONE,175,0.03
+cvss_severity,NOT_REPORTED,1,0.0

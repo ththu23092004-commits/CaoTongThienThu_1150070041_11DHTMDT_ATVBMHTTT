@@ -1,0 +1,34 @@
+﻿process_code,process_name,csf_code,found,csf_title,csf_type
+SP.1,Executive Governance,GV.OV,True,Oversight,category
+SP.1,Executive Governance,GV.RR,True,"Roles, Responsibilities, and Authorities",category
+SP.4,ESA Maintenance,PR.IR,True,Technology Infrastructure Resilience,category
+SP.5,Information Sharing,RS.CO,True,Incident Response Reporting and Communication,category
+TP.1,Security Policy Management,GV.PO,True,Policy,category
+TP.2,Security Resources Management,GV.RR,True,"Roles, Responsibilities, and Authorities",category
+TP.3,Security Process Management,ID.IM,True,Improvement,category
+TP.4,Cyber Risk Management,ID.RA,True,Risk Assessment,category
+TP.4,Cyber Risk Management,GV.RM,True,Risk Management Strategy,category
+TP.5,Supply Chain Management,GV.SC,True,Cybersecurity Supply Chain Risk Management,category
+TP.8,Security Design and Delivery,PR.PS,True,Platform Security,category
+TP.10,Identity and Access Management,PR.AA,True,"Identity Management, Authentication, and Access Control",category
+TP.11,Awareness and Competence Training,PR.AT,True,Awareness and Training,category
+OP.1,Security Monitoring,DE.AE,True,Adverse Event Analysis,category
+OP.1,Security Monitoring,DE.CM,True,Continuous Monitoring,category
+OP.2,Incident Response,RS.MA,True,Incident Management,category
+OP.2,Incident Response,RS.CO,True,Incident Response Reporting and Communication,category
+OP.2,Incident Response,RS.MI,True,Incident Mitigation,category
+OP.2,Incident Response,RS.AN,True,Incident Analysis,category
+OP.2,Incident Response,RC.RP,True,Incident Recovery Plan Execution,category
+OP.2,Incident Response,RC.CO,True,Incident Recovery Communication,category
+OP.4,Identity Administration,PR.AA,True,"Identity Management, Authentication, and Access Control",category
+OP.5,Access Administration,PR.AA,True,"Identity Management, Authentication, and Access Control",category
+OP.6,Privilege Administration,PR.AA,True,"Identity Management, Authentication, and Access Control",category
+OP.8,Security Systems Operation,PR.PS,True,Platform Security,category
+OP.9,Vulnerability Management,ID.RA,True,Risk Assessment,category
+OP.12,Data Forensics,RS.AN,True,Incident Analysis,category
+OP.13,Threat Intelligence Maintenance,ID.RA,True,Risk Assessment,category
+OP.16,Third Party Remote Access,PR.AA,True,"Identity Management, Authentication, and Access Control",category
+OP.17,Backup and Recovery,PR.DS,True,Data Security,category
+OP.17,Backup and Recovery,RC.RP,True,Incident Recovery Plan Execution,category
+OP.18,Change Control,ID.RA,True,Risk Assessment,category
+OP.19,Data Protection,PR.DS,True,Data Security,category

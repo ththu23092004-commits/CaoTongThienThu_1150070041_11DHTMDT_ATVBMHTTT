@@ -1,0 +1,4 @@
+﻿attribute,technology_count,evidence_records,unique_cves,assessed_records,unassessed_records,readiness_status
+Availability,21865,522569,248961,0,21865,NOT_CALCULABLE
+Confidentiality,21865,522569,248961,0,21865,NOT_CALCULABLE
+Integrity,21865,522569,248961,0,21865,NOT_CALCULABLE

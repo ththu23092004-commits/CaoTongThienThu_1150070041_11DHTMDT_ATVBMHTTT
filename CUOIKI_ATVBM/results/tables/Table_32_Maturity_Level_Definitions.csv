@@ -1,0 +1,7 @@
+﻿level,maturity_name,description
+0,Non-existent,No process exists.
+1,Initial,An unpredictable environment in which the process is ad hoc and case-by-case.
+2,Informal,"Similar processes and procedures exist, but there are no formal standardised procedures, no policy, and responsibility for the process is not clearly defined. There is a high degree of reliance on the knowledge of individuals and the sustainability of consistency is doubtful."
+3,Defined,Processes are standardised and documented. It is left to the individuals to follow the processes and deviations are unlikely to be detected.
+4,Managed and Measurable,Performance of the process is monitored and measured through-life and reported back to appropriate authorities within a clear governance framework.
+5,Optimized,"The process is refined through continuous improvement. There is an enterprise-wide, integrated, highly automated approach to monitoring and reporting, and the governance framework enables systemic understanding and communication of risks and opportunities. The process has high vitality and can adapt to changes in a cohesive, holistic manner, integrated and aligned with changing business activities."

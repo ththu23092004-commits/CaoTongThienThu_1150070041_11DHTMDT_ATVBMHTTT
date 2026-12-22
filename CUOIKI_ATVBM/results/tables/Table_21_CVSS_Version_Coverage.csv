@@ -1,0 +1,5 @@
+﻿cvss_version,cia_source_format,records,unique_cves,complete_cia
+3.0,CVSS_V2_V3,1428,850,1428
+3.1,CVSS_V2_V3,430283,74992,430283
+4.0,CVSS_V4,90857,20793,90857
+,NO_CIA_METRICS,1,1,0

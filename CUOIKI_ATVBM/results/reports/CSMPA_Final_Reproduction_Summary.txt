@@ -1,0 +1,90 @@
+CSMPA FINAL REPRODUCTION SUMMARY
+======================================================================
+
+Reference:
+Liu et al. (2025). Toward effective cybersecurity
+management: a hierarchical process model
+with performance assessment.
+DOI: 10.1093/cybsec/tyaf020
+
+FINAL METRICS
+              section                            metric      value
+                Model                   Total processes      36.00
+                Model                         Strategic       6.00
+                Model                          Tactical      11.00
+                Model                       Operational      19.00
+               Delphi Published Round 3 process records      36.00
+    Standards Mapping             ISM3 mapped processes      23.00
+    Standards Mapping             ISM3 coverage percent      63.89
+    Standards Mapping        ISO_27022 mapped processes      12.00
+    Standards Mapping        ISO_27022 coverage percent      33.33
+    Standards Mapping         NIST_CSF mapped processes      24.00
+    Standards Mapping         NIST_CSF coverage percent      66.67
+    Standards Mapping            COBIT mapped processes      11.00
+    Standards Mapping            COBIT coverage percent      30.56
+  Appendix Validation                 Total comparisons     330.00
+  Appendix Validation                    Matched fields     330.00
+  Appendix Validation       Different or missing fields       0.00
+ Formula Verification             Total synthetic tests      23.00
+ Formula Verification                      Passed tests      23.00
+ Formula Verification                      Failed tests       0.00
+             Maturity           Defined maturity levels       6.00
+             Maturity                Defined DR factors       5.00
+             Maturity                      PM available       0.00
+             Maturity                      PW available       0.00
+  Technology Evidence               Technology products   21865.00
+  Technology Evidence      Technology-attribute records   65595.00
+  Technology Evidence         Expanded evidence records 1567707.00
+Technology Assessment                      BR available       0.00
+Technology Assessment                      RR available       0.00
+Technology Assessment                      DR available       0.00
+         Service Risk      Calculated service risk rows       0.00
+        Division Risk     Calculated division risk rows       0.00
+       Attribute Risk    Calculated attribute risk rows       0.00
+Control Effectiveness               Calculated controls       0.00
+       NIST Extension                 Crosswalk records     737.00
+       NIST Extension           Exact procedure matches     729.00
+        Visualization                 Generated figures       6.00
+
+REPRODUCTION STATUS
+                 component             reproduction_status                                                                     explanation
+            Delphi Round 3 PUBLISHED_STATISTICS_REPRODUCED               Published statistics reproduced; raw expert responses unavailable
+Hierarchical Process Model            STRUCTURE_REPRODUCED                                                36 processes across three levels
+                Appendix B             PARTIALLY_VALIDATED         Full process descriptions and categories require independent comparison
+         Standards Mapping                       VALIDATED                                       Cell-level comparison against Appendix C1
+Maturity Level Definitions             PARTIALLY_VALIDATED Level numbers and names validated; full descriptions not independently compared
+   Risk Adjustment Factors                      REPRODUCED                                      Five factors from Supplementary User Guide
+      CSMPA Formula Engine                     UNIT_TESTED                                  Synthetic unit tests, not empirical validation
+     NIST and NVD Evidence         SUPPLEMENTARY_EXTENSION           Additional technical evidence, not original Delphi or assessment data
+          Overall Maturity                  NOT_CALCULABLE                                                      Missing assessed PM and PW
+           Technology Risk                  NOT_CALCULABLE                                                  Missing BR, RR and assessed DR
+              Service Risk                  NOT_CALCULABLE                                     Missing TR, DT and service-technology links
+             Division Risk                  NOT_CALCULABLE                                           Missing SR and division-service links
+            Attribute Risk                  NOT_CALCULABLE                                     Missing assessed technology attribute risks
+     Control Effectiveness                  NOT_CALCULABLE                                      Missing AR, IR and control-attribute links
+     Overall Effectiveness                  NOT_CALCULABLE                                                               Missing CE and CW
+ Potential Cyber Risk Cost                  NOT_CALCULABLE                                       Missing SR, service value and breach cost
+       Original CSMPA Tool                     UNAVAILABLE                                        Original download link returned HTTP 404
+            Visualizations                       GENERATED                                         Reconstructed and supplementary figures
+
+MISSING DATA
+            component                    required_data                                 purpose
+               Delphi             Raw expert responses Independent recalculation of statistics
+             Maturity                           PM; PW            Overall maturity calculation
+           Technology                       BR; RR; DR             Technology risk calculation
+              Service TR; DT; Service-Technology links                Service risk calculation
+             Division       SR; Division-Service links               Division risk calculation
+            Attribute        Technology attribute risk              Attribute risk calculation
+              Control  AR; IR; Control-Attribute links       Control effectiveness calculation
+Overall Effectiveness                           CE; CW          Weighted overall effectiveness
+      Cyber Risk Cost                       SR; SV; BV               Potential cyber risk cost
+
+CONCLUSION
+Published results and selected model structures
+were reproduced and checked.
+Formula implementation passed synthetic unit tests.
+NVD and NIST provide supplementary evidence.
+Complete empirical reproduction was not achieved
+because organizational assessment data and raw
+Delphi responses were unavailable.
+No empirical assessment values were fabricated.

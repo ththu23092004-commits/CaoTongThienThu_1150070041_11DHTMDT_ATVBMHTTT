@@ -1,0 +1,19 @@
+﻿component,reproduction_status,explanation
+Delphi Round 3,PUBLISHED_STATISTICS_REPRODUCED,Published statistics reproduced; raw expert responses unavailable
+Hierarchical Process Model,STRUCTURE_REPRODUCED,36 processes across three levels
+Appendix B,PARTIALLY_VALIDATED,Full process descriptions and categories require independent comparison
+Standards Mapping,VALIDATED,Cell-level comparison against Appendix C1
+Maturity Level Definitions,PARTIALLY_VALIDATED,Level numbers and names validated; full descriptions not independently compared
+Risk Adjustment Factors,REPRODUCED,Five factors from Supplementary User Guide
+CSMPA Formula Engine,UNIT_TESTED,"Synthetic unit tests, not empirical validation"
+NIST and NVD Evidence,SUPPLEMENTARY_EXTENSION,"Additional technical evidence, not original Delphi or assessment data"
+Overall Maturity,NOT_CALCULABLE,Missing assessed PM and PW
+Technology Risk,NOT_CALCULABLE,"Missing BR, RR and assessed DR"
+Service Risk,NOT_CALCULABLE,"Missing TR, DT and service-technology links"
+Division Risk,NOT_CALCULABLE,Missing SR and division-service links
+Attribute Risk,NOT_CALCULABLE,Missing assessed technology attribute risks
+Control Effectiveness,NOT_CALCULABLE,"Missing AR, IR and control-attribute links"
+Overall Effectiveness,NOT_CALCULABLE,Missing CE and CW
+Potential Cyber Risk Cost,NOT_CALCULABLE,"Missing SR, service value and breach cost"
+Original CSMPA Tool,UNAVAILABLE,Original download link returned HTTP 404
+Visualizations,GENERATED,Reconstructed and supplementary figures

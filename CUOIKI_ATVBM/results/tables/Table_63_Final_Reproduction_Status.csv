@@ -1,0 +1,13 @@
+﻿component,source_records,status,evidence_and_limitation
+Original process model,36,STRUCTURE_REPRODUCED,36 process records are present; compare group counts against paper (6/11/19).
+Delphi Round 3 published statistics,36,PUBLISHED_SUMMARY_REPRODUCED,36 rows with published aggregate statistics; respondent-level raw answers are not available.
+Appendix A1/C1/D1 validation,330,CELL_LEVEL_VALIDATED,Existing audit reports 330/330 matched fields; this is not whole-paper reproduction.
+Process Maturity empirical assessment,36,NOT_CALCULABLE,36 process templates exist but maturity_level and process_weight are not assessed.
+Control-Attribute empirical assessment,0,NOT_CALCULABLE,No control-attribute assessment links/impact/weights in the current input.
+Technology risk empirical assessment,0,NOT_CALCULABLE,"Technology assessment template lacks assessed BR/RR/DR inputs; NVD is evidence, not assessor ratings."
+Service risk empirical assessment,0,NOT_CALCULABLE,No service-technology assessment links and assessed DT values.
+Division risk empirical assessment,0,NOT_CALCULABLE,No division-service assessment links and assessed service risks.
+NVD technical evidence extension,522569,SUPPLEMENTARY_EVIDENCE_AVAILABLE,"NVD/CVSS/CIA evidence is an extension; it does not automatically establish BR, RR or assessor impact."
+Enterprise application inventory extension,206,SUPPLEMENTARY_INVENTORY_AVAILABLE,"Inventory describes applications, vendors and departments; it does not prove technology deployment or CSMPA service mappings."
+Formula engine verification,23,UNIT_TESTED_NOT_EMPIRICALLY_VALIDATED,"Synthetic unit tests verify code paths, not original organization assessment scores."
+NIST CSF 2.0 -> SP 800-53 extension,737,SUPPLEMENTARY_CROSSWALK,"This is an additional extension, not original Appendix C1's four standards."

@@ -1,0 +1,38 @@
+﻿process_code,csf_subcategory,original_control,normalized_control,inventory_status,inventory_title,inventory_type,parent_control
+OP.12,RS.AN-03,si-2.7,si-2.7,EXISTS_IN_INVENTORY,Root Cause Analysis,enhancement,si-2
+OP.13,ID.RA-01,sa-11.2,sa-11.2,EXISTS_IN_INVENTORY,Threat Modeling and Vulnerability Analyses,enhancement,sa-11
+OP.13,ID.RA-01,sa-15.7,sa-15.7,EXISTS_IN_INVENTORY,Automated Vulnerability Analysis,enhancement,sa-15
+OP.13,ID.RA-01,sa-15.8,sa-15.8,EXISTS_IN_INVENTORY,Reuse of Threat and Vulnerability Information,enhancement,sa-15
+OP.18,ID.RA-01,sa-11.2,sa-11.2,EXISTS_IN_INVENTORY,Threat Modeling and Vulnerability Analyses,enhancement,sa-11
+OP.18,ID.RA-01,sa-15.7,sa-15.7,EXISTS_IN_INVENTORY,Automated Vulnerability Analysis,enhancement,sa-15
+OP.18,ID.RA-01,sa-15.8,sa-15.8,EXISTS_IN_INVENTORY,Reuse of Threat and Vulnerability Information,enhancement,sa-15
+OP.2,RS.AN-03,si-2.7,si-2.7,EXISTS_IN_INVENTORY,Root Cause Analysis,enhancement,si-2
+OP.8,PR.PS-02,ma-3.6,ma-3.6,EXISTS_IN_INVENTORY,Software Updates and Patches,enhancement,ma-3
+OP.8,PR.PS-02,sa-10.1,sa-10.1,EXISTS_IN_INVENTORY,Software and Firmware Integrity Verification,enhancement,sa-10
+OP.8,PR.PS-03,cm-7.9,cm-7.9,EXISTS_IN_INVENTORY,Prohibiting The Use of Unauthorized Hardware,enhancement,cm-7
+OP.8,PR.PS-03,sa-10.3,sa-10.3,EXISTS_IN_INVENTORY,Hardware Integrity Verification,enhancement,sa-10
+OP.8,PR.PS-03,sc-3.1,sc-3.1,EXISTS_IN_INVENTORY,Hardware Separation,enhancement,sc-3
+OP.8,PR.PS-03,sc-39.1,sc-39.1,EXISTS_IN_INVENTORY,Hardware Separation,enhancement,sc-39
+OP.8,PR.PS-04,sa-15.13,sa-15.13,EXISTS_IN_INVENTORY,Logging Syntax,enhancement,sa-15
+OP.8,PR.PS-05,cm-7.2,cm-7.2,EXISTS_IN_INVENTORY,Prevent Program Execution,enhancement,cm-7
+OP.8,PR.PS-05,cm-7.4,cm-7.4,EXISTS_IN_INVENTORY,Unauthorized Software — Deny-by-exception,enhancement,cm-7
+OP.8,PR.PS-05,cm-7.5,cm-7.5,EXISTS_IN_INVENTORY,Authorized Software — Allow-by-exception,enhancement,cm-7
+OP.8,PR.PS-06,sa-15.13,sa-15.13,EXISTS_IN_INVENTORY,Logging Syntax,enhancement,sa-15
+OP.9,ID.RA-01,sa-11.2,sa-11.2,EXISTS_IN_INVENTORY,Threat Modeling and Vulnerability Analyses,enhancement,sa-11
+OP.9,ID.RA-01,sa-15.7,sa-15.7,EXISTS_IN_INVENTORY,Automated Vulnerability Analysis,enhancement,sa-15
+OP.9,ID.RA-01,sa-15.8,sa-15.8,EXISTS_IN_INVENTORY,Reuse of Threat and Vulnerability Information,enhancement,sa-15
+TP.3,ID.IM-01,sa-17.6,sa-17.6,EXISTS_IN_INVENTORY,Structure for Testing,enhancement,sa-17
+TP.4,ID.RA-01,sa-11.2,sa-11.2,EXISTS_IN_INVENTORY,Threat Modeling and Vulnerability Analyses,enhancement,sa-11
+TP.4,ID.RA-01,sa-15.7,sa-15.7,EXISTS_IN_INVENTORY,Automated Vulnerability Analysis,enhancement,sa-15
+TP.4,ID.RA-01,sa-15.8,sa-15.8,EXISTS_IN_INVENTORY,Reuse of Threat and Vulnerability Information,enhancement,sa-15
+TP.8,PR.PS-02,ma-3.6,ma-3.6,EXISTS_IN_INVENTORY,Software Updates and Patches,enhancement,ma-3
+TP.8,PR.PS-02,sa-10.1,sa-10.1,EXISTS_IN_INVENTORY,Software and Firmware Integrity Verification,enhancement,sa-10
+TP.8,PR.PS-03,cm-7.9,cm-7.9,EXISTS_IN_INVENTORY,Prohibiting The Use of Unauthorized Hardware,enhancement,cm-7
+TP.8,PR.PS-03,sa-10.3,sa-10.3,EXISTS_IN_INVENTORY,Hardware Integrity Verification,enhancement,sa-10
+TP.8,PR.PS-03,sc-3.1,sc-3.1,EXISTS_IN_INVENTORY,Hardware Separation,enhancement,sc-3
+TP.8,PR.PS-03,sc-39.1,sc-39.1,EXISTS_IN_INVENTORY,Hardware Separation,enhancement,sc-39
+TP.8,PR.PS-04,sa-15.13,sa-15.13,EXISTS_IN_INVENTORY,Logging Syntax,enhancement,sa-15
+TP.8,PR.PS-05,cm-7.2,cm-7.2,EXISTS_IN_INVENTORY,Prevent Program Execution,enhancement,cm-7
+TP.8,PR.PS-05,cm-7.4,cm-7.4,EXISTS_IN_INVENTORY,Unauthorized Software — Deny-by-exception,enhancement,cm-7
+TP.8,PR.PS-05,cm-7.5,cm-7.5,EXISTS_IN_INVENTORY,Authorized Software — Allow-by-exception,enhancement,cm-7
+TP.8,PR.PS-06,sa-15.13,sa-15.13,EXISTS_IN_INVENTORY,Logging Syntax,enhancement,sa-15

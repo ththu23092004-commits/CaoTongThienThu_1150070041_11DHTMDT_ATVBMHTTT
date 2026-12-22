@@ -1,0 +1,39 @@
+﻿process_code,process_name,category_code,category_title,subcategory_code,subcategory_title,sp80053_controls,control_count,semantic_relevance,review_decision,review_notes,subcategory_statement,lifecycle_status,incorporated_into
+OP.1,Security Monitoring,DE.AE,Adverse Event Analysis,DE.AE-01,DE.AE-01,,0,,PENDING,,A baseline of network operations and expected data flows for users and systems is established and managed,withdrawn,ID.AM-03
+OP.1,Security Monitoring,DE.AE,Adverse Event Analysis,DE.AE-05,DE.AE-05,,0,,PENDING,,Incident alert thresholds are established,withdrawn,
+OP.1,Security Monitoring,DE.CM,Continuous Monitoring,DE.CM-04,DE.CM-04,,0,,PENDING,,Malicious code is detected,withdrawn,DE.CM-09
+OP.1,Security Monitoring,DE.CM,Continuous Monitoring,DE.CM-05,DE.CM-05,,0,,PENDING,,Unauthorized mobile code is detected,withdrawn,DE.CM-09
+OP.1,Security Monitoring,DE.CM,Continuous Monitoring,DE.CM-07,DE.CM-07,,0,,PENDING,,"Monitoring for unauthorized personnel, connections, devices, and software is performed",withdrawn,DE.CM-09
+OP.1,Security Monitoring,DE.CM,Continuous Monitoring,DE.CM-08,DE.CM-08,,0,,PENDING,,Vulnerability scans are performed,withdrawn,ID.RA-01
+OP.12,Data Forensics,RS.AN,Incident Analysis,RS.AN-01,RS.AN-01,,0,,PENDING,,Notifications from detection systems are investigated,withdrawn,RS.MA-02
+OP.12,Data Forensics,RS.AN,Incident Analysis,RS.AN-02,RS.AN-02,,0,,PENDING,,The impact of the incident is understood,withdrawn,RS.MA-04
+OP.12,Data Forensics,RS.AN,Incident Analysis,RS.AN-04,RS.AN-04,,0,,PENDING,,Incidents are categorized consistent with response plans,withdrawn,
+OP.12,Data Forensics,RS.AN,Incident Analysis,RS.AN-05,RS.AN-05,,0,,PENDING,,"Processes are established to receive, analyze and respond to vulnerabilities disclosed to the organization from internal and external sources (e.g. internal testing, security bulletins, or security researchers)",withdrawn,
+OP.17,Backup and Recovery,PR.DS,Data Security,PR.DS-03,PR.DS-03,,0,,PENDING,,"Assets are formally managed throughout removal, transfers, and disposition",withdrawn,PR.PS-03
+OP.17,Backup and Recovery,PR.DS,Data Security,PR.DS-04,PR.DS-04,,0,,PENDING,,Adequate capacity to ensure availability is maintained,withdrawn,
+OP.17,Backup and Recovery,PR.DS,Data Security,PR.DS-05,PR.DS-05,,0,,PENDING,,Protections against data leaks are implemented,withdrawn,PR.DS-10
+OP.17,Backup and Recovery,PR.DS,Data Security,PR.DS-06,PR.DS-06,,0,,PENDING,,"Integrity checking mechanisms are used to verify software, firmware, and information integrity",withdrawn,DE.CM-09
+OP.17,Backup and Recovery,PR.DS,Data Security,PR.DS-07,PR.DS-07,,0,,PENDING,,The development and testing environment(s) are separate from the production environment,withdrawn,PR.IR-01
+OP.17,Backup and Recovery,PR.DS,Data Security,PR.DS-08,PR.DS-08,,0,,PENDING,,Integrity checking mechanisms are used to verify hardware integrity,withdrawn,DE.CM-09
+OP.19,Data Protection,PR.DS,Data Security,PR.DS-03,PR.DS-03,,0,,PENDING,,"Assets are formally managed throughout removal, transfers, and disposition",withdrawn,PR.PS-03
+OP.19,Data Protection,PR.DS,Data Security,PR.DS-04,PR.DS-04,,0,,PENDING,,Adequate capacity to ensure availability is maintained,withdrawn,
+OP.19,Data Protection,PR.DS,Data Security,PR.DS-05,PR.DS-05,,0,,PENDING,,Protections against data leaks are implemented,withdrawn,PR.DS-10
+OP.19,Data Protection,PR.DS,Data Security,PR.DS-06,PR.DS-06,,0,,PENDING,,"Integrity checking mechanisms are used to verify software, firmware, and information integrity",withdrawn,DE.CM-09
+OP.19,Data Protection,PR.DS,Data Security,PR.DS-07,PR.DS-07,,0,,PENDING,,The development and testing environment(s) are separate from the production environment,withdrawn,PR.IR-01
+OP.19,Data Protection,PR.DS,Data Security,PR.DS-08,PR.DS-08,,0,,PENDING,,Integrity checking mechanisms are used to verify hardware integrity,withdrawn,DE.CM-09
+OP.2,Incident Response,RC.CO,Incident Recovery Communication,RC.CO-01,RC.CO-01,,0,,PENDING,,Public relations are managed,withdrawn,RC.CO-04
+OP.2,Incident Response,RC.CO,Incident Recovery Communication,RC.CO-02,RC.CO-02,,0,,PENDING,,Reputation is repaired after an incident,withdrawn,RC.CO-04
+OP.2,Incident Response,RS.AN,Incident Analysis,RS.AN-01,RS.AN-01,,0,,PENDING,,Notifications from detection systems are investigated,withdrawn,RS.MA-02
+OP.2,Incident Response,RS.AN,Incident Analysis,RS.AN-02,RS.AN-02,,0,,PENDING,,The impact of the incident is understood,withdrawn,RS.MA-04
+OP.2,Incident Response,RS.AN,Incident Analysis,RS.AN-04,RS.AN-04,,0,,PENDING,,Incidents are categorized consistent with response plans,withdrawn,
+OP.2,Incident Response,RS.AN,Incident Analysis,RS.AN-05,RS.AN-05,,0,,PENDING,,"Processes are established to receive, analyze and respond to vulnerabilities disclosed to the organization from internal and external sources (e.g. internal testing, security bulletins, or security researchers)",withdrawn,
+OP.2,Incident Response,RS.CO,Incident Response Reporting and Communication,RS.CO-01,RS.CO-01,,0,,PENDING,,Personnel know their roles and order of operations when a response is needed,withdrawn,PR.AT-01
+OP.2,Incident Response,RS.CO,Incident Response Reporting and Communication,RS.CO-04,RS.CO-04,,0,,PENDING,,Coordination with stakeholders occurs consistent with response plans,withdrawn,RS.MA-04
+OP.2,Incident Response,RS.CO,Incident Response Reporting and Communication,RS.CO-05,RS.CO-05,,0,,PENDING,,Voluntary information sharing occurs with external stakeholders to achieve broader cybersecurity situational awareness,withdrawn,RS.CO-03
+OP.2,Incident Response,RS.MI,Incident Mitigation,RS.MI-03,RS.MI-03,,0,,PENDING,,Newly identified vulnerabilities are mitigated or documented as accepted risks,withdrawn,ID.RA-06
+SP.5,Information Sharing,RS.CO,Incident Response Reporting and Communication,RS.CO-01,RS.CO-01,,0,,PENDING,,Personnel know their roles and order of operations when a response is needed,withdrawn,PR.AT-01
+SP.5,Information Sharing,RS.CO,Incident Response Reporting and Communication,RS.CO-04,RS.CO-04,,0,,PENDING,,Coordination with stakeholders occurs consistent with response plans,withdrawn,RS.MA-04
+SP.5,Information Sharing,RS.CO,Incident Response Reporting and Communication,RS.CO-05,RS.CO-05,,0,,PENDING,,Voluntary information sharing occurs with external stakeholders to achieve broader cybersecurity situational awareness,withdrawn,RS.CO-03
+TP.11,Awareness and Competence Training,PR.AT,Awareness and Training,PR.AT-03,PR.AT-03,,0,,PENDING,,"Third-party stakeholders (e.g., suppliers, customers, partners) understand their roles and responsibilities",withdrawn,PR.AT-02
+TP.11,Awareness and Competence Training,PR.AT,Awareness and Training,PR.AT-04,PR.AT-04,,0,,PENDING,,Senior executives understand their roles and responsibilities,withdrawn,PR.AT-02
+TP.11,Awareness and Competence Training,PR.AT,Awareness and Training,PR.AT-05,PR.AT-05,,0,,PENDING,,Physical and cybersecurity personnel understand their roles and responsibilities,withdrawn,PR.AT-02
