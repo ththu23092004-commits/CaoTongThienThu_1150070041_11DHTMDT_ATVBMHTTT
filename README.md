@@ -1,4 +1,4 @@
-# Đánh giá mô hình quản lý an ninh phân cấp
+# Hướng tới quản lý an ninh mạng hiệu quả: Mô hình quy trình phân cấp kết hợp đánh giá hiệu suất
 ## 1. Thông tin sinh viên
 Họ và tên: Cao Tống Thiên Thư
 Mã số sinh viên: 1150070041
